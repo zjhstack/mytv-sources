@@ -7020,9 +7020,15 @@
   ],
   "lives": [
     {
-      "name": "MediaTV 直播",
+      "name": "MediaTV 直播·探活可用6522",
       "type": 0,
       "url": "file:///sdcard/Download/MediaTV-Live.m3u",
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "MediaTV 直播·全量21695",
+      "type": 0,
+      "url": "file:///sdcard/Download/MediaTV-Live-All.m3u",
       "ua": "okhttp/3.15"
     }
   ],
