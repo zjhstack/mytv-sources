@@ -2049,6 +2049,36 @@
       "quickSearch": 1,
       "filterable": 1,
       "playerType": 0
+    },
+    {
+      "key": "s206",
+      "name": "【TY】美少女",
+      "type": 1,
+      "api": "https://tyue.cc.cd/?url=https%3A%2F%2Fwww.msnii.com%2Fapi%2Fjson.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s207",
+      "name": "【TY】白嫖资源",
+      "type": 1,
+      "api": "https://tyue.cc.cd/?url=https%3A%2F%2Fwww.kxgav.com%2Fapi%2Fjson.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s208",
+      "name": "【TY】黄AVZY",
+      "type": 1,
+      "api": "https://tyue.cc.cd/?url=https%3A%2F%2Fwww.pgxdy.com%2Fapi%2Fjson.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
     }
   ],
   "lives": [
