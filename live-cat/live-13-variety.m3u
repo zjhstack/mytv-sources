@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-# MediaTV 直播分类 · 13-综艺娱乐 · 53 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
+# 13-综艺娱乐 · 55 条 · 2026-12-26
 #EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
 http://218.77.84.102:85/tsfile/live/151/2007_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="广东综艺(4k)" group-title="13-综艺娱乐",广东综艺(4k)
@@ -88,12 +88,16 @@ http://173.208.212.130:8181/720p/hnyla.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/hnyla.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
 http://198.204.228.26/live/hnyla.m3u8
+#EXTINF:-1 tvg-name="World Entertainment TV 42" group-title="13-综艺娱乐",World Entertainment TV 42
+http://3bb.engatetv.com:25461/hstn/line/147
 #EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
 http://8.138.7.223/so/tool/live/20261205082325_00022.m3u8
 #EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
 http://38.75.136.137:98/gslb/dsdqpub/hnyl.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnyl
+#EXTINF:-1 tvg-name="CTi Entertainment" group-title="13-综艺娱乐",CTi Entertainment
+http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
 #EXTINF:-1 tvg-name="石家庄文化娱乐" group-title="13-综艺娱乐",石家庄文化娱乐
 https://live.sjzntv.cn/rftlive/849ad206f7744df093416f1f546d370a/849ad206f7744df093416f1f546d370a.m3u8
 #EXTINF:-1 tvg-name="滨海综艺" group-title="13-综艺娱乐",滨海综艺

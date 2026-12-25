@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-# MediaTV 直播分类 · 12-购物 · 20 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
+# 12-购物 · 22 条 · 2026-12-26
 #EXTINF:-1 tvg-name="快乐购" group-title="12-购物",快乐购
 http://218.77.84.102:85/tsfile/live/155/2010_1.m3u8?key=txiptv$湖南/永州/电信
 #EXTINF:-1 tvg-name="电视指南" group-title="12-购物",电视指南
@@ -38,5 +38,9 @@ http://stream1.shopch.jp/HLS/out3/prog_index.m3u8
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=dszn
 #EXTINF:-1 tvg-name="东方购物" group-title="12-购物",东方购物
 http://ocj2.kksmg.com/ocj1/ocj1.m3u8
+#EXTINF:-1 tvg-name="Shop LC (1080p)" group-title="12-购物",Shop LC (1080p)
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel%28ott%29/index.m3u8
+#EXTINF:-1 tvg-name="The Shopping Channel (720p)" group-title="12-购物",The Shopping Channel (720p)
+https://tscstreaming-lh.akamaihd.net/i/TSCLiveStreaming_1@91031/master.m3u8
 #EXTINF:-1 tvg-name="电视指南" group-title="12-购物",电视指南
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=dszn

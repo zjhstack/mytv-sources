@@ -1,17 +1,17 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-# MediaTV 直播分类 · 05-少儿动画 · 264 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
-#EXTINF:-1 tvg-name="金鹰卡通" group-title="05-少儿动画",金鹰卡通
-http://183.62.8.58:50085/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+# 05-少儿动画 · 273 条 · 2026-12-26
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="05-少儿动画",金鹰卡通
 http://218.77.84.102:85/tsfile/live/153/2009_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="05-少儿动画",金鹰卡通
 http://183.11.239.36:808/hls/69/index.m3u8
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="05-少儿动画",金鹰卡通
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JINYING/G_JINYING.m3u8
-#EXTINF:-1 tvg-name="金鹰纪实" group-title="05-少儿动画",金鹰纪实
-http://183.11.239.36:808/hls/171/index.m3u8
+#EXTINF:-1 tvg-name="金鹰卡通" group-title="05-少儿动画",金鹰卡通
+http://183.62.8.58:50085/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="05-少儿动画",金鹰卡通
 http://218.77.84.102:85/tsfile/live/153/2009_1.m3u8?key=txiptv$湖南/永州/电信
+#EXTINF:-1 tvg-name="金鹰纪实" group-title="05-少儿动画",金鹰纪实
+http://183.11.239.36:808/hls/171/index.m3u8
 #EXTINF:-1 tvg-name="广东少儿" group-title="05-少儿动画",广东少儿
 http://183.11.239.36:808/hls/175/index.m3u8
 #EXTINF:-1 tvg-name="金鹰纪实" group-title="05-少儿动画",金鹰纪实
@@ -26,42 +26,42 @@ http://125.42.151.37:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
 http://183.237.71.182:40000/hls/71/index.m3u8
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="05-少儿动画",金鹰卡通
 http://125.42.151.102:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东少儿" group-title="05-少儿动画",广东少儿
-http://112.92.129.96:9898/hls/131/index.m3u8
-#EXTINF:-1 tvg-name="嘉佳卡通" group-title="05-少儿动画",嘉佳卡通
-http://39.165.39.49:85/tsfile/live/1157_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="福建少儿" group-title="05-少儿动画",福建少儿
 http://183.250.156.180:9999/newlive/live/hls/26/live.m3u8
+#EXTINF:-1 tvg-name="嘉佳卡通" group-title="05-少儿动画",嘉佳卡通
+http://39.165.39.49:85/tsfile/live/1157_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="广东少儿" group-title="05-少儿动画",广东少儿
+http://112.92.129.96:9898/hls/131/index.m3u8
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="05-少儿动画",金鹰卡通
 http://106.115.27.119:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="浙江少儿" group-title="05-少儿动画",浙江少儿
 http://124.90.45.52:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="卡酷少儿" group-title="05-少儿动画",卡酷少儿
-http://125.42.151.37:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="05-少儿动画",金鹰卡通
 http://124.90.45.52:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="卡酷少儿" group-title="05-少儿动画",卡酷少儿
+http://125.42.151.37:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东少儿" group-title="05-少儿动画",广东少儿
+http://120.198.84.146:9901/tsfile/live/1011_1.m3u8
+#EXTINF:-1 tvg-name="金鹰卡通" group-title="05-少儿动画",金鹰卡通
+http://120.198.84.146:9901/tsfile/live/1040_1.m3u8
+#EXTINF:-1 tvg-name="卡酷少儿" group-title="05-少儿动画",卡酷少儿
+http://120.198.84.146:9901/tsfile/live/1062_1.m3u8
 #EXTINF:-1 tvg-name="哈哈炫动" group-title="05-少儿动画",哈哈炫动
 http://120.196.235.42:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="05-少儿动画",金鹰卡通
 http://125.43.247.137:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="卡酷少儿" group-title="05-少儿动画",卡酷少儿
-http://120.198.84.146:9901/tsfile/live/1062_1.m3u8
-#EXTINF:-1 tvg-name="金鹰卡通" group-title="05-少儿动画",金鹰卡通
-http://120.198.84.146:9901/tsfile/live/1040_1.m3u8
-#EXTINF:-1 tvg-name="广东少儿" group-title="05-少儿动画",广东少儿
-http://120.198.84.146:9901/tsfile/live/1011_1.m3u8
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="05-少儿动画",金鹰卡通
 http://39.165.39.49:85/tsfile/live/1156_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="嘉佳卡通" group-title="05-少儿动画",嘉佳卡通
 http://120.198.84.146:9901/tsfile/live/1070_1.m3u8
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="05-少儿动画",金鹰卡通
 http://120.198.95.220:9901/tsfile/live/1033_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="金鹰纪实" group-title="05-少儿动画",金鹰纪实
+http://120.198.84.146:9901/tsfile/live/1065_1.m3u8
 #EXTINF:-1 tvg-name="云南少儿" group-title="05-少儿动画",云南少儿
 http://119.62.24.75:50085/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="卡酷少儿" group-title="05-少儿动画",卡酷少儿
 http://125.42.151.102:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="金鹰纪实" group-title="05-少儿动画",金鹰纪实
-http://120.198.84.146:9901/tsfile/live/1065_1.m3u8
 #EXTINF:-1 tvg-name="嘉佳卡通" group-title="05-少儿动画",嘉佳卡通
 http://120.196.235.42:9901/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="金鹰纪实" group-title="05-少儿动画",金鹰纪实
@@ -74,10 +74,10 @@ http://58.57.40.22:9901/tsfile/live/1060_1.m3u8
 http://121.19.134.146:808/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="深圳少儿频道" group-title="05-少儿动画",深圳少儿频道
 http://120.198.95.220:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="卡酷动画" group-title="05-少儿动画",卡酷动画
-http://121.19.134.146:808/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="05-少儿动画",金鹰卡通
 http://121.19.134.146:808/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="卡酷动画" group-title="05-少儿动画",卡酷动画
+http://121.19.134.146:808/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="卡酷少儿" group-title="05-少儿动画",卡酷少儿
 http://106.115.27.119:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="金鹰纪实" group-title="05-少儿动画",金鹰纪实
@@ -132,16 +132,16 @@ http://114.242.62.109:888/hls/26/index.m3u8
 http://120.238.85.131:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="05-少儿动画",金鹰卡通
 http://125.43.240.182:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="黑龙江少儿" group-title="05-少儿动画",黑龙江少儿
-http://ls.qingting.fm/live/4972/64k.m3u8#https://idclive.hljtv.com:4430/live/hljse_hd.m3u8
 #EXTINF:-1 tvg-name="卡酷少儿" group-title="05-少儿动画",卡酷少儿
 http://120.198.84.146:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="黑龙江少儿" group-title="05-少儿动画",黑龙江少儿
+http://ls.qingting.fm/live/4972/64k.m3u8#https://idclive.hljtv.com:4430/live/hljse_hd.m3u8
 #EXTINF:-1 tvg-name="金鹰纪实" group-title="05-少儿动画",金鹰纪实
 http://121.19.134.70:808/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="内蒙少儿" group-title="05-少儿动画",内蒙少儿
-http://61.138.99.166:10080/hls/36/index.m3u8
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="05-少儿动画",金鹰卡通
 http://124.228.160.201:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="内蒙少儿" group-title="05-少儿动画",内蒙少儿
+http://61.138.99.166:10080/hls/36/index.m3u8
 #EXTINF:-1 tvg-name="少儿科教" group-title="05-少儿动画",少儿科教
 http://121.19.134.246:808/hls/23/index.m3u8
 #EXTINF:-1 tvg-name="炫动卡通" group-title="05-少儿动画",炫动卡通
@@ -150,10 +150,10 @@ http://120.198.95.220:9901/tsfile/live/1034_1.m3u8?key=txiptv
 http://play1-qk.nmtv.cn/live/1769652083789030.m3u8
 #EXTINF:-1 tvg-name="优漫卡通" group-title="05-少儿动画",优漫卡通
 http://120.198.84.146:9901/tsfile/live/1067_1.m3u8
-#EXTINF:-1 tvg-name="嘉佳卡通" group-title="05-少儿动画",嘉佳卡通
-http://125.42.151.102:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="卡酷少儿" group-title="05-少儿动画",卡酷少儿
 http://8.138.7.223/so/tool/live/20261201111421_00028.m3u8
+#EXTINF:-1 tvg-name="嘉佳卡通" group-title="05-少儿动画",嘉佳卡通
+http://125.42.151.102:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="少儿动画" group-title="05-少儿动画",少儿动画
 http://120.196.235.42:9901/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="05-少儿动画",金鹰卡通
@@ -172,10 +172,10 @@ http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_KAKU/G_KAKU.m3u8
 https://ls.qingting.fm/live/4972/64k.m3u8
 #EXTINF:-1 tvg-name="广东少儿" group-title="05-少儿动画",广东少儿
 http://mg.hmysapp.cn:177/gdtv.php?id=54
-#EXTINF:-1 tvg-name="哈哈炫动" group-title="05-少儿动画",哈哈炫动
-http://49.234.31.101:7316/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="甘肃少儿" group-title="05-少儿动画",甘肃少儿
 http://8.138.7.223/so/tool/live/20261108220615_00003.m3u8
+#EXTINF:-1 tvg-name="哈哈炫动" group-title="05-少儿动画",哈哈炫动
+http://49.234.31.101:7316/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="嘉佳卡通" group-title="05-少儿动画",嘉佳卡通
 http://120.198.95.220:9901/tsfile/live/1031_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="浙江少儿" group-title="05-少儿动画",浙江少儿
@@ -244,14 +244,14 @@ http://192.151.150.154/live/hnjyjsa.m3u8
 http://192.187.124.34:81/live/hnjyjsa.m3u8
 #EXTINF:-1 tvg-name="湖南金鹰纪实" group-title="05-少儿动画",湖南金鹰纪实
 http://173.208.212.130:8181/720p/hnjyjs.m3u8
-#EXTINF:-1 tvg-name="嘉佳卡通" group-title="05-少儿动画",嘉佳卡通
-http://198.204.228.26/live/gdjjkt.m3u8
 #EXTINF:-1 tvg-name="哈哈炫动" group-title="05-少儿动画",哈哈炫动
 http://173.208.212.130:8181/720p/xdkthd.m3u8
-#EXTINF:-1 tvg-name="卡酷少儿" group-title="05-少儿动画",卡酷少儿
-http://173.208.212.130:8181/720p/btvkk.m3u8
+#EXTINF:-1 tvg-name="嘉佳卡通" group-title="05-少儿动画",嘉佳卡通
+http://198.204.228.26/live/gdjjkt.m3u8
 #EXTINF:-1 tvg-name="嘉佳卡通" group-title="05-少儿动画",嘉佳卡通
 http://173.208.212.130:8181/720p/gdjjkt.m3u8
+#EXTINF:-1 tvg-name="卡酷少儿" group-title="05-少儿动画",卡酷少儿
+http://173.208.212.130:8181/720p/btvkk.m3u8
 #EXTINF:-1 tvg-name="哈哈炫动" group-title="05-少儿动画",哈哈炫动
 http://198.204.228.26/live/xdkthd.m3u8
 #EXTINF:-1 tvg-name="湖南金鹰纪实" group-title="05-少儿动画",湖南金鹰纪实
@@ -382,6 +382,10 @@ http://8.138.7.223/so/tool/live/20261205082215_00013.m3u8
 http://49.234.31.101:7316/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="金鹰卡通" group-title="05-少儿动画",金鹰卡通
 http://49.234.31.101:7316/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="Cartoon Network MENA (720p)" group-title="05-少儿动画",Cartoon Network MENA (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_cartoon_network_hd/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network Latin America South Atlantic (1080p)" group-title="05-少儿动画",Cartoon Network Latin America South Atlantic (1080p)
+http://158.172.217.18:8000/play/a03a/index.m3u8
 #EXTINF:-1 tvg-name="少儿动漫" group-title="05-少儿动画",少儿动漫
 http://107.150.60.122/live/hssedm.m3u8
 #EXTINF:-1 tvg-name="Baby Shark TV" group-title="05-少儿动画",Baby Shark TV
@@ -426,6 +430,8 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xdkthd
 http://38.75.136.137:98/gslb/dsdqbv/fjse.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="Baby Einstein (720p)" group-title="05-少儿动画",Baby Einstein (720p)
 https://ds25p79iq4576.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-name="Cartoonito CEE Bulgary" group-title="05-少儿动画",Cartoonito CEE Bulgary
+http://213.91.179.28:8000/play/a0c7
 #EXTINF:-1 tvg-name="卡酷少儿" group-title="05-少儿动画",卡酷少儿
 http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s10.m3u8
 #EXTINF:-1 tvg-name="靖天卡通" group-title="05-少儿动画",靖天卡通
@@ -450,6 +456,12 @@ http://186.33.0.57:8000/play/a02s/index.m3u8
 https://satellitepull.cnr.cn/live/wx32955/playlist.m3u8
 #EXTINF:-1 tvg-name="海南少儿" group-title="05-少儿动画",海南少儿
 http://123.207.224.130:123/hainan/hainan.php?id=sepd
+#EXTINF:-1 tvg-name="Cartoon Network CEE Bulgary" group-title="05-少儿动画",Cartoon Network CEE Bulgary
+http://213.91.179.28:8000/play/a08g
+#EXTINF:-1 tvg-name="Cartoon Network Latin America South Pacific (576p)" group-title="05-少儿动画",Cartoon Network Latin America South Pacific (576p)
+http://45.167.1.138:8000/play/a00w
+#EXTINF:-1 tvg-name="Cartoon Classics" group-title="05-少儿动画",Cartoon Classics
+http://88.218.242.237:8001/Cartoon_Classics
 #EXTINF:-1 tvg-name="甜崽Babys-能来看看窝吗？" group-title="05-少儿动画",甜崽Babys-能来看看窝吗？
 https://astar.cc.cd/bilibili/24858427
 #EXTINF:-1 tvg-name="黑龙江老年少儿广播·爱家调频" group-title="05-少儿动画",黑龙江老年少儿广播·爱家调频
@@ -486,6 +498,8 @@ http://206.187.210.30/sf/yt.php?l=1&type=play&id=gdszse
 https://hainaniptv.pages.dev/play?id=7
 #EXTINF:-1 tvg-name="Baby Shark TV" group-title="05-少儿动画",Baby Shark TV
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=US17000208H&channel_id=newid_346&tp=samsung_tvplus
+#EXTINF:-1 tvg-name="Cartoon Network Latin America Brazil" group-title="05-少儿动画",Cartoon Network Latin America Brazil
+https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="嘉佳卡通" group-title="05-少儿动画",嘉佳卡通
 http://112.92.129.96:9898/hls/12/index.m3u8
 #EXTINF:-1 tvg-name="福建少儿" group-title="05-少儿动画",福建少儿
@@ -504,27 +518,31 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btvkk
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=gdszse
 #EXTINF:-1 tvg-name="金鹰纪实" group-title="05-少儿动画",金鹰纪实
 http://218.77.84.102:85/tsfile/live/152/2008_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="韩国EBS少儿" group-title="05-少儿动画",韩国EBS少儿
-http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
-#EXTINF:-1 tvg-name="江西少儿" group-title="05-少儿动画",江西少儿
-http://115.150.63.77:85/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="深圳少儿" group-title="05-少儿动画",深圳少儿
 http://183.11.239.36:808/hls/157/index.m3u8
+#EXTINF:-1 tvg-name="江西少儿" group-title="05-少儿动画",江西少儿
+http://115.150.63.77:85/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="韩国EBS少儿" group-title="05-少儿动画",韩国EBS少儿
+http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
 #EXTINF:-1 tvg-name="山东少儿" group-title="05-少儿动画",山东少儿
 http://223.78.65.165:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="BABY SHARK TV (ES)" group-title="05-少儿动画",BABY SHARK TV (ES)
 https://jmp2.uk/stvp-ES17000065P
 #EXTINF:-1 tvg-name="Baby Time (576p)" group-title="05-少儿动画",Baby Time (576p)
 https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-name="国际少儿" group-title="05-少儿动画",国际少儿
-http://110.42.62.252:8080/live/sews.m3u8
 #EXTINF:-1 tvg-name="北京卡酷少儿" group-title="05-少儿动画",北京卡酷少儿
 http://107.150.60.122/live/btvkk.m3u8
+#EXTINF:-1 tvg-name="国际少儿" group-title="05-少儿动画",国际少儿
+http://110.42.62.252:8080/live/sews.m3u8
 #EXTINF:-1 tvg-name="BabyFirst Spanish (480p)" group-title="05-少儿动画",BabyFirst Spanish (480p)
 http://181.78.106.127:5000/play/a0sa/index.m3u8
 #EXTINF:-1 tvg-name="福州少儿" group-title="05-少儿动画",福州少儿
 http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 #EXTINF:-1 tvg-name="Baby TV [Opción 2]" group-title="05-少儿动画",Baby TV [Opción 2]
 http://181.224.255.210:8001/play/a0pz/index.m3u8?hls
+#EXTINF:-1 tvg-name="4 Fun Kids" group-title="05-少儿动画",4 Fun Kids
+https://stream.4fun.tv:8889/hd/kids_hd_high.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Kids" group-title="05-少儿动画",ANTENNA Kids
+https://live.antenna-tv.com/detskoe/index.m3u8
 #EXTINF:-1 tvg-name="BabyTV Latin America (720p)" group-title="05-少儿动画",BabyTV Latin America (720p)
 http://138.121.15.230:9002/BABY-TV/index.m3u8

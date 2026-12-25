@@ -1,19 +1,19 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-# MediaTV 直播分类 · 04-体育 · 134 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
-#EXTINF:-1 tvg-name="体育休闲" group-title="04-体育",体育休闲
-http://gxlive.snrtv.com/sx7-SD.m3u8
+# 04-体育 · 153 条 · 2026-12-26
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://183.62.8.58:50085/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0$广东电信
+#EXTINF:-1 tvg-name="体育休闲" group-title="04-体育",体育休闲
+http://gxlive.snrtv.com/sx7-SD.m3u8
 #EXTINF:-1 tvg-name="风云足球" group-title="04-体育",风云足球
 http://183.11.239.36:808/hls/133/index.m3u8
 #EXTINF:-1 tvg-name="高尔夫，网球" group-title="04-体育",高尔夫，网球
 http://183.11.239.36:808/hls/174/index.m3u8
 #EXTINF:-1 tvg-name="风云足球" group-title="04-体育",风云足球
 http://120.76.248.139/live/bfgd/4200000225.m3u8
-#EXTINF:-1 tvg-name="环球旅游" group-title="04-体育",环球旅游
-http://120.76.248.139/live/bfgd/4200000147.m3u8
 #EXTINF:-1 tvg-name="辽宁体育" group-title="04-体育",辽宁体育
 http://120.76.248.139/live/bfgd/4200000611.m3u8
+#EXTINF:-1 tvg-name="环球旅游" group-title="04-体育",环球旅游
+http://120.76.248.139/live/bfgd/4200000147.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://xhyx.gz.cn:1698/hls/4/index.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
@@ -26,16 +26,16 @@ http://112.92.129.96:9898/hls/5/index.m3u8
 http://115.150.63.77:9902/tsfile/live/1030_1.m3u8
 #EXTINF:-1 tvg-name="足球" group-title="04-体育",足球
 http://120.196.235.42:9901/tsfile/live/1109_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
-http://120.196.235.42:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="风云足球" group-title="04-体育",风云足球
 http://120.196.235.42:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
+http://120.196.235.42:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="IPTV5体育" group-title="04-体育",IPTV5体育
 http://60.13.52.236:65500/newlive/live/hls/5/live.m3u8
-#EXTINF:-1 tvg-name="劲爆体育" group-title="04-体育",劲爆体育
-http://120.238.94.82:9901/tsfile/live/1086_1.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://120.238.94.82:9901/tsfile/live/1012_1.m3u8
+#EXTINF:-1 tvg-name="劲爆体育" group-title="04-体育",劲爆体育
+http://120.238.94.82:9901/tsfile/live/1086_1.m3u8
 #EXTINF:-1 tvg-name="风云足球" group-title="04-体育",风云足球
 http://120.198.84.146:9901/tsfile/live/1086_1.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
@@ -56,10 +56,10 @@ https://p2hs.vzan.com/slowlive/899255696274582649/live.m3u8
 http://120.238.94.82:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="辽宁体育" group-title="04-体育",辽宁体育
 http://dassby.qqff.top:99/live/辽宁体育/index.m3u8
-#EXTINF:-1 tvg-name="南京体育广播" group-title="04-体育",南京体育广播
-http://hls.njgb.com/live_hls/3/playlist.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://120.237.39.10:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="南京体育广播" group-title="04-体育",南京体育广播
+http://hls.njgb.com/live_hls/3/playlist.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://tv.8610000.cn:555/gdtv/gdtv.php?id=47
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
@@ -102,10 +102,10 @@ http://38.75.136.137:98/gslb/dsdqbv/jbtyhd.m3u8?auth=test20251009
 http://38.75.136.137:98/gslb/dsdqbv/jclq.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="NewTV睛彩篮球" group-title="04-体育",NewTV睛彩篮球
 http://192.151.150.154/live/jclq.m3u8
-#EXTINF:-1 tvg-name="睛彩篮球" group-title="04-体育",睛彩篮球
-http://107.150.60.122/live/jclq.m3u8
 #EXTINF:-1 tvg-name="环球旅游" group-title="04-体育",环球旅游
 http://107.150.60.122/live/hqly.m3u8
+#EXTINF:-1 tvg-name="睛彩篮球" group-title="04-体育",睛彩篮球
+http://107.150.60.122/live/jclq.m3u8
 #EXTINF:-1 tvg-name="高尔夫网球" group-title="04-体育",高尔夫网球
 http://198.204.228.26/live/gefwq.m3u8
 #EXTINF:-1 tvg-name="环球旅游" group-title="04-体育",环球旅游
@@ -128,8 +128,14 @@ http://173.208.212.130:8181/1080p/gefwq.m3u8
 http://r.jdshipin.com/LiYdg
 #EXTINF:-1 tvg-name="劲爆体育" group-title="04-体育",劲爆体育
 http://120.238.84.45:9901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="Tigo Sports (1080p)" group-title="04-体育",Tigo Sports (1080p)
+http://186.33.57.100:8000/play/a1az/index.m3u8
+#EXTINF:-1 tvg-name="Tigo Sports (1080p)" group-title="04-体育",Tigo Sports (1080p)
+http://186.33.57.100:8000/play/a2dt/index.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://107.150.60.122/live/gdty.m3u8
+#EXTINF:-1 tvg-name="Tigo Sports (1080p)" group-title="04-体育",Tigo Sports (1080p)
+http://186.33.57.100:8000/play/a1vl/index.m3u8
 #EXTINF:-1 tvg-name="环球旅游" group-title="04-体育",环球旅游
 http://173.208.212.130:8181/720p/hqly.m3u8
 #EXTINF:-1 tvg-name="CC V-5 体育" group-title="04-体育",CC V-5 体育
@@ -148,8 +154,16 @@ http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8
 http://50.7.38.210:8072/bositennis_twn/playlist.m3u8?tid=11171012&ct=18052&tsum=60e34d4c4a30c521cd539b83697dfb0f
 #EXTINF:-1 tvg-name="NewTV睛彩篮球" group-title="04-体育",NewTV睛彩篮球
 http://198.204.228.26/live/jclq.m3u8
+#EXTINF:-1 tvg-name="Max Sport 3 (720p)" group-title="04-体育",Max Sport 3 (720p)
+http://213.91.179.28:8000/play/a0ar
+#EXTINF:-1 tvg-name="Max Sport 4" group-title="04-体育",Max Sport 4
+http://213.91.179.28:8000/play/a05n
+#EXTINF:-1 tvg-name="Max Sport 2 (720p)" group-title="04-体育",Max Sport 2 (720p)
+http://213.91.179.28:8000/play/a0at
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://198.204.228.26/live/gdty.m3u8
+#EXTINF:-1 tvg-name="Max Sport 1 (720p)" group-title="04-体育",Max Sport 1 (720p)
+http://213.91.179.28:8000/play/a0as
 #EXTINF:-1 tvg-name="北京体育休闲" group-title="04-体育",北京体育休闲
 http://107.150.60.122/live/btv6.m3u8
 #EXTINF:-1 tvg-name="NewTV睛彩篮球" group-title="04-体育",NewTV睛彩篮球
@@ -162,6 +176,8 @@ https://hami.gxdx.org/hami/1745.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sntv7
 #EXTINF:-1 tvg-name="睛彩篮球" group-title="04-体育",睛彩篮球
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jclq
+#EXTINF:-1 tvg-name="ESPN HD (720p)" group-title="04-体育",ESPN HD (720p)
+http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://192.151.150.154/live/gdty.m3u8
 #EXTINF:-1 tvg-name="NewTV睛彩篮球" group-title="04-体育",NewTV睛彩篮球
@@ -174,14 +190,22 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hqly
 http://173.208.212.130:8181/720p/sntv7.m3u8
 #EXTINF:-1 tvg-name="山东体育" group-title="04-体育",山东体育
 http://222.134.245.16:9901/tsfile/live/1006_1.m3u8
+#EXTINF:-1 tvg-name="TNT Sports Premium ArgentinaHD (1080p)" group-title="04-体育",TNT Sports Premium ArgentinaHD (1080p)
+http://181.78.79.131:8000/play/a0q9
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://38.75.136.137:98/gslb/dsdqbv/gdty.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 https://2.fast.hidns.vip/163189/gdty
+#EXTINF:-1 tvg-name="Eurosport 2 Czechia" group-title="04-体育",Eurosport 2 Czechia
+http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="Eurosport 1 Bulgaria" group-title="04-体育",Eurosport 1 Bulgaria
+http://213.91.179.28:8000/play/a05y
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 https://tv.ygo233.top/relay/gdtv-47.m3u8
+#EXTINF:-1 tvg-name="Eurosport 2 Bulgaria" group-title="04-体育",Eurosport 2 Bulgaria
+http://213.91.179.28:8000/play/a04b
 #EXTINF:-1 tvg-name="陕西体育休闲" group-title="04-体育",陕西体育休闲
 http://107.150.60.122/live/sntv7.m3u8
 #EXTINF:-1 tvg-name="陕西体育休闲" group-title="04-体育",陕西体育休闲
@@ -204,6 +228,10 @@ http://47.97.252.137:8088/daili/gefwq.m3u8?line=0
 http://198.204.228.26/live/sntv7.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdty
+#EXTINF:-1 tvg-name="Prima Sport Czechia" group-title="04-体育",Prima Sport Czechia
+http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
+#EXTINF:-1 tvg-name="MEGOGO Sport" group-title="04-体育",MEGOGO Sport
+http://194.213.121.1:4321/udp/228.0.0.19:1234
 #EXTINF:-1 tvg-name="睛彩篮球" group-title="04-体育",睛彩篮球
 http://192.187.124.34:81/live/jclq.m3u8
 #EXTINF:-1 tvg-name="劲爆体育" group-title="04-体育",劲爆体育
@@ -250,21 +278,31 @@ https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8
 http://223.78.65.165:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="睛彩篮球" group-title="04-体育",睛彩篮球
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=jclq
+#EXTINF:-1 tvg-name="NRT Sport" group-title="04-体育",NRT Sport
+https://andam.uk/ytlive/nrtsport/index.m3u8
 #EXTINF:-1 tvg-name="五星体育" group-title="04-体育",五星体育
 http://180.165.12.42:50001/tsfile/live/0001_41.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="环球电视" group-title="04-体育",环球电视
 http://utv1.hqtvzb.com:9999/hls/world.m3u8
+#EXTINF:-1 tvg-name="DD Sports (576p)" group-title="04-体育",DD Sports (576p)
+https://fta.ektv.in/live/64/64_0.m3u8
 #EXTINF:-1 tvg-name="高尔夫网球" group-title="04-体育",高尔夫网球
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=gefwq
+#EXTINF:-1 tvg-name="QazSport (480p) [Geo-blocked]" group-title="04-体育",QazSport (480p) [Geo-blocked]
+https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
 #EXTINF:-1 tvg-name="山东体育" group-title="04-体育",山东体育
 http://218.56.123.244:85/tsfile/live/1005_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="北京体育" group-title="04-体育",北京体育
 http://114.242.62.109:888/hls/22/index.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://116.77.33.98:44330/tsfile/live/1004_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
-http://61.143.43.2:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="高尔夫网球" group-title="04-体育",高尔夫网球
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gefwq
+#EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
+http://61.143.43.2:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="劲爆体育HD" group-title="04-体育",劲爆体育HD
 http://107.150.60.122/live/jbtyhd.m3u8
+#EXTINF:-1 tvg-name="Eurosport 1 UK (720p)" group-title="04-体育",Eurosport 1 UK (720p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Africa 24 Sport (1080p)" group-title="04-体育",Africa 24 Sport (1080p)
+https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
