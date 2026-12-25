@@ -1,15 +1,15 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-# MediaTV 直播分类 · 06-纪录人文 · 75 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
+# MediaTV 直播分类 · 06-纪录人文 · 65 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
 #EXTINF:-1 tvg-name="纪实科教" group-title="06-纪录人文",纪实科教
 http://120.76.248.139/live/bfgd/4200000113.m3u8
 #EXTINF:-1 tvg-name="世界地理" group-title="06-纪录人文",世界地理
 http://120.76.248.139/live/bfgd/4200000177.m3u8
 #EXTINF:-1 tvg-name="北京纪实8K" group-title="06-纪录人文",北京纪实8K
 http://112.92.129.96:9898/hls/50/index.m3u8
-#EXTINF:-1 tvg-name="全纪实" group-title="06-纪录人文",全纪实
-http://39.165.39.49:85/tsfile/live/1126_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="世界地理" group-title="06-纪录人文",世界地理
 http://120.196.235.42:9901/tsfile/live/1095_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="全纪实" group-title="06-纪录人文",全纪实
+http://39.165.39.49:85/tsfile/live/1126_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="上海纪实" group-title="06-纪录人文",上海纪实
 http://120.196.235.42:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="世界地理" group-title="06-纪录人文",世界地理
@@ -44,10 +44,6 @@ http://mg.hmysapp.cn:177/gdtv.php?id=94
 https://ali-xwl.cztv.com/live/channel121080Plxw.m3u8
 #EXTINF:-1 tvg-name="吉林纪录片" group-title="06-纪录人文",吉林纪录片
 http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/da805d8d77a24db8aaa62328eb6d874e/index.m3u8
-#EXTINF:-1 tvg-name="Pluto TV·纪录片" group-title="06-纪录人文",Pluto TV·纪录片
-https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa8a5709d6b0007b132fe/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
-#EXTINF:-1 tvg-name="Pluto TV·历史" group-title="06-纪录人文",Pluto TV·历史
-https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/65253fdf3fd33c00080214a3/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="RT Documentary（英语纪录）" group-title="06-纪录人文",RT Documentary（英语纪录）
 https://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m3u8
 #EXTINF:-1 tvg-name="纪录片" group-title="06-纪录人文",纪录片
@@ -56,12 +52,10 @@ http://120.76.248.139/live/bfgd/4200000615.m3u8
 http://45.192.97.170:8880/play/1850.m3u8
 #EXTINF:-1 tvg-name="纪录片" group-title="06-纪录人文",纪录片
 http://120.76.248.139/live/bfgd/4200000287.m3u8
-#EXTINF:-1 tvg-name="Pluto TV·纪录片之家" group-title="06-纪录人文",Pluto TV·纪录片之家
-https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6536608b4f123d000876b78b/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
-#EXTINF:-1 tvg-name="纪录片" group-title="06-纪录人文",纪录片
-http://120.76.248.139/live/bfgd/4200000286.m3u8
 #EXTINF:-1 tvg-name="之江纪录" group-title="06-纪录人文",之江纪录
 http://8.138.7.223/so/tool/live/20261205081440_00002.m3u8
+#EXTINF:-1 tvg-name="纪录片" group-title="06-纪录人文",纪录片
+http://120.76.248.139/live/bfgd/4200000286.m3u8
 #EXTINF:-1 tvg-name="世界地理" group-title="06-纪录人文",世界地理
 http://49.234.31.101:7033/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="发现之旅" group-title="06-纪录人文",发现之旅
@@ -120,32 +114,18 @@ http://110.53.235.13:19901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sjdl
 #EXTINF:-1 tvg-name="世界地理" group-title="06-纪录人文",世界地理
 http://173.208.212.130:8181/1080p/sjdl.m3u8
-#EXTINF:-1 tvg-name="探索频道 (美国) (1080p) [Geo-blocked] (Discovery Channel (United States))" group-title="06-纪录人文",探索频道 (美国) (1080p) [Geo-blocked] (Discovery Channel (United States))
-http://212.5.144.156:8080/discovery/index.m3u8
 #EXTINF:-1 tvg-name="中央新影-发现之旅" group-title="06-纪录人文",中央新影-发现之旅
 http://198.204.228.26/live/fxzl.m3u8
 #EXTINF:-1 tvg-name="世界地理" group-title="06-纪录人文",世界地理
 http://47.97.252.137:8088/daili/sjdl.m3u8?line=0
-#EXTINF:-1 tvg-name="国家地理频道 (美国) (720p) (National Geographic (United States))" group-title="06-纪录人文",国家地理频道 (美国) (720p) (National Geographic (United States))
-http://212.5.144.156:8080/natgeo/index.m3u8
-#EXTINF:-1 tvg-name="历史 拉丁美洲 (1080p) (History Latin America)" group-title="06-纪录人文",历史 拉丁美洲 (1080p) (History Latin America)
-http://15.204.246.24:8080/HistoryHD/index.m3u8
-#EXTINF:-1 tvg-name="CNA Originals 亚洲纪实" group-title="06-纪录人文",CNA Originals 亚洲纪实
-https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist480p.m3u8
-#EXTINF:-1 tvg-name="历史频道 (美国) (720p) (History (United States))" group-title="06-纪录人文",历史频道 (美国) (720p) (History (United States))
-http://212.5.144.156:8080/history/index.m3u8
 #EXTINF:-1 tvg-name="求索纪录" group-title="06-纪录人文",求索纪录
 http://107.150.60.122/live/qsjl.m3u8
 #EXTINF:-1 tvg-name="ANTENNA 历史 电影 (ANTENNA History Movies)" group-title="06-纪录人文",ANTENNA 历史 电影 (ANTENNA History Movies)
 https://live.antenna-tv.com/istoriya/index.m3u8
-#EXTINF:-1 tvg-name="世界地理" group-title="06-纪录人文",世界地理
-http://sagrad.org:8181/3m1080p/sjdl.m3u8
 #EXTINF:-1 tvg-name="求索纪录" group-title="06-纪录人文",求索纪录
 http://192.187.124.34:81/live/qsjl.m3u8
 #EXTINF:-1 tvg-name="探索纪录" group-title="06-纪录人文",探索纪录
 http://192.187.124.34:81/live/hstsjl.m3u8
-#EXTINF:-1 tvg-name="Pluto TV纪录片" group-title="06-纪录人文",Pluto TV纪录片
-http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5b85a7582921777994caea63/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=91&deviceId=5b85a7582921777994caea63&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
 #EXTINF:-1 tvg-name="求索纪录" group-title="06-纪录人文",求索纪录
 http://38.75.136.137:98/gslb/dsdqbv/qsjl.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="求索纪录" group-title="06-纪录人文",求索纪录
