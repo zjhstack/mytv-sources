@@ -2039,20 +2039,106 @@
       "quickSearch": 1,
       "filterable": 1,
       "playerType": 2
+    },
+    {
+      "key": "s205",
+      "name": "Zitv 资源",
+      "type": 1,
+      "api": "http://www.zitv.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 0
     }
   ],
   "lives": [
     {
-      "name": "MediaTV 直播·探活可用6522",
-      "type": 0,
-      "url": "file:///sdcard/Download/MediaTV-Live.m3u",
-      "ua": "okhttp/3.15"
+      "name": "分类·中文全类 10547 台",
+      "url": "file:///sdcard/Download/MediaTV-分类/live-00-cn-all.m3u"
     },
     {
-      "name": "MediaTV 直播·全量21695",
-      "type": 0,
-      "url": "file:///sdcard/Download/MediaTV-Live-All.m3u",
-      "ua": "okhttp/3.15"
+      "name": "分类·央视 1900 台",
+      "url": "file:///sdcard/Download/MediaTV-分类/live-01-cctv.m3u"
+    },
+    {
+      "name": "分类·港台 247 台",
+      "url": "file:///sdcard/Download/MediaTV-分类/live-02-hktw.m3u"
+    },
+    {
+      "name": "分类·卫视 2124 台",
+      "url": "file:///sdcard/Download/MediaTV-分类/live-03-satellite.m3u"
+    },
+    {
+      "name": "分类·体育 141 台",
+      "url": "file:///sdcard/Download/MediaTV-分类/live-04-sports.m3u"
+    },
+    {
+      "name": "分类·少儿动画 242 台",
+      "url": "file:///sdcard/Download/MediaTV-分类/live-05-kids.m3u"
+    },
+    {
+      "name": "分类·纪录人文 63 台",
+      "url": "file:///sdcard/Download/MediaTV-分类/live-06-doc.m3u"
+    },
+    {
+      "name": "分类·新闻财经 777 台",
+      "url": "file:///sdcard/Download/MediaTV-分类/live-07-news.m3u"
+    },
+    {
+      "name": "分类·影视剧场 423 台",
+      "url": "file:///sdcard/Download/MediaTV-分类/live-08-movie.m3u"
+    },
+    {
+      "name": "分类·音乐戏曲 156 台",
+      "url": "file:///sdcard/Download/MediaTV-分类/live-09-music.m3u"
+    },
+    {
+      "name": "分类·地方综合 2076 台",
+      "url": "file:///sdcard/Download/MediaTV-分类/live-10-local.m3u"
+    },
+    {
+      "name": "分类·教育 111 台",
+      "url": "file:///sdcard/Download/MediaTV-分类/live-11-edu.m3u"
+    },
+    {
+      "name": "分类·购物 21 台",
+      "url": "file:///sdcard/Download/MediaTV-分类/live-12-shop.m3u"
+    },
+    {
+      "name": "分类·综艺娱乐 51 台",
+      "url": "file:///sdcard/Download/MediaTV-分类/live-13-variety.m3u"
+    },
+    {
+      "name": "分类·广播电台 1143 台",
+      "url": "file:///sdcard/Download/MediaTV-分类/live-14-radio.m3u"
+    },
+    {
+      "name": "分类·海外频道 12214 台",
+      "url": "file:///sdcard/Download/MediaTV-分类/live-15-overseas.m3u"
+    },
+    {
+      "name": "分类·未归类 1072 台",
+      "url": "file:///sdcard/Download/MediaTV-分类/live-99-other.m3u"
+    },
+    {
+      "url": "file:///sdcard/Download/MediaTV/live-all-22761.m3u",
+      "name": "MediaTV 全库 22761 台(已去重去假)"
+    },
+    {
+      "url": "file:///sdcard/Download/MediaTV/live-tv-4180.m3u",
+      "name": "MediaTV 央视卫视精选 4180 台"
+    },
+    {
+      "url": "file:///sdcard/Download/MediaTV/live-fast-22761.m3u",
+      "name": "MediaTV 极速档 8695 台(≤1000ms)"
+    },
+    {
+      "url": "file:///sdcard/Download/MediaTV/live-normal-22761.m3u",
+      "name": "MediaTV 普通档 6244 台(1000-3000ms)"
+    },
+    {
+      "url": "file:///sdcard/Download/MediaTV/live-slow-22761.m3u",
+      "name": "MediaTV 慢速档 7822 台(>3000ms)"
     }
   ],
   "flags": [],
