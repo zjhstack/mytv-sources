@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-# MediaTV 直播分类 · 08-影视剧场 · 423 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
+# MediaTV 直播分类 · 08-影视剧场 · 426 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
 #EXTINF:-1 tvg-name="湖南电视剧" group-title="08-影视剧场",湖南电视剧
 http://218.77.84.102:85/tsfile/live/148/2004_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="深圳电视剧频道" group-title="08-影视剧场",深圳电视剧频道
@@ -32,14 +32,14 @@ http://36.110.54.118:866/hls/21/index.m3u8
 http://120.196.235.42:9901/tsfile/live/1098_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="影迷电影" group-title="08-影视剧场",影迷电影
 http://113.195.172.192:1808/hls/14/index.m3u8
-#EXTINF:-1 tvg-name="北京影视" group-title="08-影视剧场",北京影视
-http://114.242.62.109:888/hls/20/index.m3u8
-#EXTINF:-1 tvg-name="淘剧场" group-title="08-影视剧场",淘剧场
-http://36.110.54.118:866/hls/20/index.m3u8
 #EXTINF:-1 tvg-name="湖南电视剧" group-title="08-影视剧场",湖南电视剧
 http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5NzkzNzI2MSZ1dWlkPWVjZjZjM2Y2NDA5YjRlNzI4OWJmOWJhMzdiNDczY2QzJnM9Yzg0MmJlN2IyOGJlZTZmMDAyYWYwZmM2YmI4MzIxYTgmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSJMPP360.m3u8
 #EXTINF:-1 tvg-name="北京剧场" group-title="08-影视剧场",北京剧场
 http://114.242.62.109:888/hls/49/index.m3u8
+#EXTINF:-1 tvg-name="淘剧场" group-title="08-影视剧场",淘剧场
+http://36.110.54.118:866/hls/20/index.m3u8
+#EXTINF:-1 tvg-name="北京影视" group-title="08-影视剧场",北京影视
+http://114.242.62.109:888/hls/20/index.m3u8
 #EXTINF:-1 tvg-name="谍战剧场" group-title="08-影视剧场",谍战剧场
 http://120.196.235.42:9901/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="风云剧场" group-title="08-影视剧场",风云剧场
@@ -48,34 +48,34 @@ http://120.196.235.42:9901/tsfile/live/1097_1.m3u8?key=txiptv&playlive=1&authid=
 http://113.195.172.192:1808/hls/16/index.m3u8
 #EXTINF:-1 tvg-name="经典电影" group-title="08-影视剧场",经典电影
 http://120.198.84.146:9901/tsfile/live/1016_1.m3u8
-#EXTINF:-1 tvg-name="河南电视剧" group-title="08-影视剧场",河南电视剧
-http://39.165.39.49:85/tsfile/live/1111_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="家庭影院" group-title="08-影视剧场",家庭影院
 http://112.92.129.96:9898/hls/118/index.m3u8
-#EXTINF:-1 tvg-name="怀旧剧场" group-title="08-影视剧场",怀旧剧场
-http://120.198.84.146:9901/tsfile/live/1001_1.m3u8
+#EXTINF:-1 tvg-name="河南电视剧" group-title="08-影视剧场",河南电视剧
+http://39.165.39.49:85/tsfile/live/1111_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CHC动作电影" group-title="08-影视剧场",CHC动作电影
 http://120.238.94.82:9901/tsfile/live/1052_1.m3u8
-#EXTINF:-1 tvg-name="谍战剧场" group-title="08-影视剧场",谍战剧场
-http://120.198.84.146:9901/tsfile/live/1076_1.m3u8
+#EXTINF:-1 tvg-name="怀旧剧场" group-title="08-影视剧场",怀旧剧场
+http://120.198.84.146:9901/tsfile/live/1001_1.m3u8
 #EXTINF:-1 tvg-name="CHC动作电影" group-title="08-影视剧场",CHC动作电影
 http://120.198.84.146:9901/tsfile/live/1018_1.m3u8
 #EXTINF:-1 tvg-name="广东影视" group-title="08-影视剧场",广东影视
 http://120.196.235.42:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东影视" group-title="08-影视剧场",广东影视
-http://120.198.84.146:9901/tsfile/live/1010_1.m3u8
+#EXTINF:-1 tvg-name="谍战剧场" group-title="08-影视剧场",谍战剧场
+http://120.198.84.146:9901/tsfile/live/1076_1.m3u8
 #EXTINF:-1 tvg-name="谍战剧场" group-title="08-影视剧场",谍战剧场
 http://120.237.39.10:9901/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="广东影视" group-title="08-影视剧场",广东影视
+http://120.198.84.146:9901/tsfile/live/1010_1.m3u8
+#EXTINF:-1 tvg-name="广东影视" group-title="08-影视剧场",广东影视
 http://120.198.86.186:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广东影视" group-title="08-影视剧场",广东影视
-http://120.198.86.186:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路8
+http://218.13.138.139:59901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路9
 #EXTINF:-1 tvg-name="CHC动作电影" group-title="08-影视剧场",CHC动作电影
 http://120.198.84.146:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东影视" group-title="08-影视剧场",广东影视
-http://218.13.138.139:59901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路9
 #EXTINF:-1 tvg-name="CHC高清电影" group-title="08-影视剧场",CHC高清电影
 http://120.198.95.220:9901/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="广东影视" group-title="08-影视剧场",广东影视
+http://120.198.86.186:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路8
 #EXTINF:-1 tvg-name="CHC动作电影" group-title="08-影视剧场",CHC动作电影
 http://120.198.86.186:9901/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CHC高清电影" group-title="08-影视剧场",CHC高清电影
@@ -84,18 +84,18 @@ http://120.198.95.220:9901/tsfile/live/1038_1.m3u8?key=txiptv
 http://120.198.95.220:9901/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山西影视" group-title="08-影视剧场",山西影视
 http://113.26.251.182:8009/hls/21/index.m3u8
-#EXTINF:-1 tvg-name="湖南电视剧" group-title="08-影视剧场",湖南电视剧
-http://218.77.84.102:85/tsfile/live/148/2004_1.m3u8?key=txiptv$湖南/永州/电信
 #EXTINF:-1 tvg-name="CHC家庭影院" group-title="08-影视剧场",CHC家庭影院
 http://dassby.qqff.top:99/live/CHC家庭影院/index.m3u8
+#EXTINF:-1 tvg-name="湖南电视剧" group-title="08-影视剧场",湖南电视剧
+http://218.77.84.102:85/tsfile/live/148/2004_1.m3u8?key=txiptv$湖南/永州/电信
 #EXTINF:-1 tvg-name="CHC 影迷电影" group-title="08-影视剧场",CHC 影迷电影
 http://dassby.qqff.top:99/live/CHC高清/index.m3u8
 #EXTINF:-1 tvg-name="CHC动作电影" group-title="08-影视剧场",CHC动作电影
 http://dassby.qqff.top:99/live/CHC动作电影/index.m3u8
-#EXTINF:-1 tvg-name="湖南电影" group-title="08-影视剧场",湖南电影
-http://110.53.235.13:19901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="影迷电影" group-title="08-影视剧场",影迷电影
 http://112.92.129.96:9898/hls/53/index.m3u8
+#EXTINF:-1 tvg-name="湖南电影" group-title="08-影视剧场",湖南电影
+http://110.53.235.13:19901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="五师双河影视" group-title="08-影视剧场",五师双河影视
 http://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8
 #EXTINF:-1 tvg-name="CHC动作电影" group-title="08-影视剧场",CHC动作电影
@@ -110,22 +110,22 @@ http://120.238.94.82:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0
 http://183.239.108.37:1698/hls/94/index.m3u8
 #EXTINF:-1 tvg-name="黑龙江影视" group-title="08-影视剧场",黑龙江影视
 http://112.99.193.34:9901/tsfile/live/1025_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
-#EXTINF:-1 tvg-name="欢笑剧场" group-title="08-影视剧场",欢笑剧场
-http://116.228.170.214:9003/hls/20/index.m3u8
 #EXTINF:-1 tvg-name="重温经典" group-title="08-影视剧场",重温经典
 http://8.138.7.223/tv/cwjd.php
-#EXTINF:-1 tvg-name="华数爱电影" group-title="08-影视剧场",华数爱电影
-http://60.13.52.236:65500/newlive/live/hls/6/live.m3u8
 #EXTINF:-1 tvg-name="湖南电影" group-title="08-影视剧场",湖南电影
 http://218.77.84.102:85/tsfile/live/149/2005_1.m3u8?key=txiptv$湖南/永州/电信
+#EXTINF:-1 tvg-name="华数爱电影" group-title="08-影视剧场",华数爱电影
+http://60.13.52.236:65500/newlive/live/hls/6/live.m3u8
+#EXTINF:-1 tvg-name="欢笑剧场" group-title="08-影视剧场",欢笑剧场
+http://116.228.170.214:9003/hls/20/index.m3u8
 #EXTINF:-1 tvg-name="重温经典" group-title="08-影视剧场",重温经典
 http://183.129.255.66:8480/hls/50/index.m3u8
 #EXTINF:-1 tvg-name="CHC家庭影院" group-title="08-影视剧场",CHC家庭影院
 http://120.238.94.82:9901/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="都市剧场" group-title="08-影视剧场",都市剧场
-http://116.228.170.214:9003/hls/22/index.m3u8
 #EXTINF:-1 tvg-name="家庭影院" group-title="08-影视剧场",家庭影院
 http://116.228.170.214:9003/hls/50/index.m3u8
+#EXTINF:-1 tvg-name="都市剧场" group-title="08-影视剧场",都市剧场
+http://116.228.170.214:9003/hls/22/index.m3u8
 #EXTINF:-1 tvg-name="动作电影" group-title="08-影视剧场",动作电影
 http://116.228.170.214:9003/hls/51/index.m3u8
 #EXTINF:-1 tvg-name="经典电影" group-title="08-影视剧场",经典电影
@@ -134,14 +134,16 @@ http://120.196.235.42:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=
 http://112.99.193.34:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="经典电影" group-title="08-影视剧场",经典电影
 http://120.198.84.146:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="四川影视" group-title="08-影视剧场",四川影视
-http://175.154.151.98:808/hls/21/index.m3u8
 #EXTINF:-1 tvg-name="辽宁影视" group-title="08-影视剧场",辽宁影视
 http://dassby.qqff.top:99/live/辽宁影视剧/index.m3u8
+#EXTINF:-1 tvg-name="四川影视" group-title="08-影视剧场",四川影视
+http://175.154.151.98:808/hls/21/index.m3u8
 #EXTINF:-1 tvg-name="上虞文化影院" group-title="08-影视剧场",上虞文化影院
 http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
 #EXTINF:-1 tvg-name="保定经典964汽车音乐广播[0*0]" group-title="08-影视剧场",保定经典964汽车音乐广播[0*0]
 http://ls.qingting.fm/live/2227017.m3u8
+#EXTINF:-1 tvg-name="河北影视" group-title="08-影视剧场",河北影视
+http://121.19.134.246:808/hls/22/index.m3u8
 #EXTINF:-1 tvg-name="北京影视" group-title="08-影视剧场",北京影视
 http://223.70.234.222:20080/hls/20/index.m3u8
 #EXTINF:-1 tvg-name="珠江电影" group-title="08-影视剧场",珠江电影
@@ -150,6 +152,8 @@ http://120.238.94.82:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0
 http://ls.qingting.fm/live/4911.m3u8
 #EXTINF:-1 tvg-name="江苏经典流行音乐广播" group-title="08-影视剧场",江苏经典流行音乐广播
 http://lzlive.vojs.cn/2wtSfrS/92/live.m3u8
+#EXTINF:-1 tvg-name="上虞文化影院" group-title="08-影视剧场",上虞文化影院
+http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8#http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="经典电影" group-title="08-影视剧场",经典电影
 http://120.238.85.131:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="重温经典" group-title="08-影视剧场",重温经典
@@ -180,6 +184,8 @@ http://120.76.248.139/live/bfgd/4200000070.m3u8
 http://111.61.236.247:9081/hls/67/index.m3u8
 #EXTINF:-1 tvg-name="浙江教科影视" group-title="08-影视剧场",浙江教科影视
 https://ali-xwl.cztv.com/live/channel041080Plxw.m3u8
+#EXTINF:-1 tvg-name="苏州电影娱乐" group-title="08-影视剧场",苏州电影娱乐
+http://live-auth.51kandianshi.com/szgd/csztv4.m3u8
 #EXTINF:-1 tvg-name="华数动作影院" group-title="08-影视剧场",华数动作影院
 http://113.25.252.226:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="怀旧剧场" group-title="08-影视剧场",怀旧剧场
@@ -258,14 +264,14 @@ http://120.238.84.45:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 http://38.75.136.137:98/gslb/dsdqbv/shdsjhd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="经典FM" group-title="08-影视剧场",经典FM
 http://stream3.hndt.com/now/C5NvUpwy/playlist.m3u8
-#EXTINF:-1 tvg-name="都市剧场" group-title="08-影视剧场",都市剧场
-http://38.75.136.137:98/gslb/dsdqbv/dsjchd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="CHC家庭影院" group-title="08-影视剧场",CHC家庭影院
 http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="东方影视" group-title="08-影视剧场",东方影视
-http://38.75.136.137:98/gslb/dsdqpub/shdsjhd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="都市剧场" group-title="08-影视剧场",都市剧场
+http://38.75.136.137:98/gslb/dsdqbv/dsjchd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="福建电视剧" group-title="08-影视剧场",福建电视剧
 http://38.75.136.137:98/gslb/dsdqpub/fjds.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="东方影视" group-title="08-影视剧场",东方影视
+http://38.75.136.137:98/gslb/dsdqpub/shdsjhd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CHC动作电影" group-title="08-影视剧场",CHC动作电影
 http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="重温经典" group-title="08-影视剧场",重温经典
@@ -290,32 +296,32 @@ http://107.150.60.122/live/lblzy.m3u8
 http://120.198.84.146:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="深圳电视剧" group-title="08-影视剧场",深圳电视剧
 http://116.77.33.98:44330/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="怀旧剧场" group-title="08-影视剧场",怀旧剧场
-http://107.150.60.122/live/hjjc.m3u8
 #EXTINF:-1 tvg-name="成龙电影" group-title="08-影视剧场",成龙电影
 http://107.150.60.122/live/lbcl.m3u8
+#EXTINF:-1 tvg-name="怀旧剧场" group-title="08-影视剧场",怀旧剧场
+http://107.150.60.122/live/hjjc.m3u8
 #EXTINF:-1 tvg-name="CHC动作电影" group-title="08-影视剧场",CHC动作电影
 http://192.151.150.154/live/chcdz.m3u8
 #EXTINF:-1 tvg-name="都市剧场" group-title="08-影视剧场",都市剧场
 http://192.151.150.154/live/dsjchd.m3u8
 #EXTINF:-1 tvg-name="重温经典" group-title="08-影视剧场",重温经典
 http://173.208.212.130:8181/720p/cwjd.m3u8
-#EXTINF:-1 tvg-name="重温经典" group-title="08-影视剧场",重温经典
-http://107.150.60.122/live/cwjd.m3u8
 #EXTINF:-1 tvg-name="福建电视剧" group-title="08-影视剧场",福建电视剧
 http://173.208.212.130:8181/720p/fjds.m3u8
+#EXTINF:-1 tvg-name="重温经典" group-title="08-影视剧场",重温经典
+http://107.150.60.122/live/cwjd.m3u8
 #EXTINF:-1 tvg-name="林正英影院" group-title="08-影视剧场",林正英影院
 http://192.151.150.154/live/lblzy.m3u8
 #EXTINF:-1 tvg-name="重温经典高清" group-title="08-影视剧场",重温经典高清
 http://113.26.251.182:8009/hls/59/index.m3u8#udp://113.26.251.182:8009:10001
-#EXTINF:-1 tvg-name="CHC影迷电影" group-title="08-影视剧场",CHC影迷电影
-http://198.204.228.26/live/chchd.m3u8
 #EXTINF:-1 tvg-name="亚洲影院" group-title="08-影视剧场",亚洲影院
 http://107.150.60.122/live/hsyzyy.m3u8
-#EXTINF:-1 tvg-name="欧美影院" group-title="08-影视剧场",欧美影院
-http://107.150.60.122/live/hsomyy.m3u8
+#EXTINF:-1 tvg-name="CHC影迷电影" group-title="08-影视剧场",CHC影迷电影
+http://198.204.228.26/live/chchd.m3u8
 #EXTINF:-1 tvg-name="风云剧场" group-title="08-影视剧场",风云剧场
 http://173.208.212.130:8181/720p/fyjc.m3u8
+#EXTINF:-1 tvg-name="欧美影院" group-title="08-影视剧场",欧美影院
+http://107.150.60.122/live/hsomyy.m3u8
 #EXTINF:-1 tvg-name="CHC动作电影" group-title="08-影视剧场",CHC动作电影
 http://198.204.228.26/live/chcdz.m3u8
 #EXTINF:-1 tvg-name="第一剧场" group-title="08-影视剧场",第一剧场
@@ -326,10 +332,10 @@ http://192.187.124.34:81/live/hsyzyy.m3u8
 http://183.129.255.66:8480/hls/22/index.m3u8
 #EXTINF:-1 tvg-name="CHC动作电影高清" group-title="08-影视剧场",CHC动作电影高清
 http://113.26.251.182:8009/hls/83/index.m3u8#udp://113.26.251.182:8009:10001
-#EXTINF:-1 tvg-name="欧美影院" group-title="08-影视剧场",欧美影院
-http://192.187.124.34:81/live/hsomyy.m3u8
 #EXTINF:-1 tvg-name="欢笑剧场HD" group-title="08-影视剧场",欢笑剧场HD
 http://107.150.60.122/live/hxjchd.m3u8
+#EXTINF:-1 tvg-name="欧美影院" group-title="08-影视剧场",欧美影院
+http://192.187.124.34:81/live/hsomyy.m3u8
 #EXTINF:-1 tvg-name="辽宁影视剧" group-title="08-影视剧场",辽宁影视剧
 http://8.138.7.223/so/tool/live/20261205081956_00017.m3u8
 #EXTINF:-1 tvg-name="周星驰电影" group-title="08-影视剧场",周星驰电影
@@ -365,9 +371,9 @@ http://185.227.34.179:8080/hbo-3-hd/index.m3u8
 #EXTINF:-1 tvg-name="HBO 2 (Poland) (1080p)" group-title="08-影视剧场",HBO 2 (Poland) (1080p)
 http://185.227.34.179:8080/hbo-2-hd/index.m3u8
 #EXTINF:-1 tvg-name="浙江教科影视" group-title="08-影视剧场",浙江教科影视
-https://ali-xwl.cztv.com/live/channel041080Pnew.m3u8
-#EXTINF:-1 tvg-name="浙江教科影视" group-title="08-影视剧场",浙江教科影视
 https://ali-xwl.cztv.com/live/channel04720Pnew.m3u8
+#EXTINF:-1 tvg-name="浙江教科影视" group-title="08-影视剧场",浙江教科影视
+https://ali-xwl.cztv.com/live/channel041080Pnew.m3u8
 #EXTINF:-1 tvg-name="都市剧场" group-title="08-影视剧场",都市剧场
 http://173.208.212.130:8181/1080p/dsjchd.m3u8
 #EXTINF:-1 tvg-name="福建电视剧" group-title="08-影视剧场",福建电视剧
@@ -386,18 +392,18 @@ http://173.208.212.130:8181/720p/dsjchd.m3u8
 http://107.150.60.122/live/chcdz.m3u8
 #EXTINF:-1 tvg-name="湖南电影" group-title="08-影视剧场",湖南电影
 http://38.75.136.137:98/gslb/dsdqbv/hndy.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="湖南电影" group-title="08-影视剧场",湖南电影
-http://38.75.136.137:98/gslb/dsdqpub/hndy.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="浙江教科影视" group-title="08-影视剧场",浙江教科影视
 http://8.138.7.223/so/tool/live/20261103204729_00004.m3u8
+#EXTINF:-1 tvg-name="湖南电影" group-title="08-影视剧场",湖南电影
+http://38.75.136.137:98/gslb/dsdqpub/hndy.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="广东影视" group-title="08-影视剧场",广东影视
 http://120.238.85.131:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="经典电影" group-title="08-影视剧场",经典电影
 http://120.238.84.45:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="重温经典" group-title="08-影视剧场",重温经典
-http://192.151.150.154/live/cwjd.m3u8
 #EXTINF:-1 tvg-name="CHC影迷电影" group-title="08-影视剧场",CHC影迷电影
 http://107.150.60.122/live/chchd.m3u8
+#EXTINF:-1 tvg-name="重温经典" group-title="08-影视剧场",重温经典
+http://192.151.150.154/live/cwjd.m3u8
 #EXTINF:-1 tvg-name="湖南电视剧" group-title="08-影视剧场",湖南电视剧
 http://38.75.136.137:98/gslb/dsdqbv/hndsj.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="重温经典" group-title="08-影视剧场",重温经典
@@ -406,10 +412,10 @@ http://120.76.248.139/live/bfgd/4200000635.m3u8
 http://173.208.212.130:8181/720p/chcjt.m3u8
 #EXTINF:-1 tvg-name="重温经典" group-title="08-影视剧场",重温经典
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cwjd
-#EXTINF:-1 tvg-name="第一剧场" group-title="08-影视剧场",第一剧场
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dyjc
 #EXTINF:-1 tvg-name="CHC动作电影" group-title="08-影视剧场",CHC动作电影
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcdz
+#EXTINF:-1 tvg-name="第一剧场" group-title="08-影视剧场",第一剧场
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dyjc
 #EXTINF:-1 tvg-name="四川峨眉电影" group-title="08-影视剧场",四川峨眉电影
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scemdy
 #EXTINF:-1 tvg-name="CHC-动作电影" group-title="08-影视剧场",CHC-动作电影
@@ -462,10 +468,10 @@ https://cdn.pishow.tv/ott/live/1473/master.m3u8
 http://120.198.95.220:9901/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="西安戏剧影视" group-title="08-影视剧场",西安戏剧影视
 https://xatv-yt.xiancity.cn/live/4/index.m3u8
-#EXTINF:-1 tvg-name="中国电影" group-title="08-影视剧场",中国电影
-https://hrtv.118138.xyz/hr/5Lit5Zu955S15b2x.m3u8
 #EXTINF:-1 tvg-name="千禧经典" group-title="08-影视剧场",千禧经典
 https://cdn3.indevs.in/stream/live/tvbc/
+#EXTINF:-1 tvg-name="中国电影" group-title="08-影视剧场",中国电影
+https://hrtv.118138.xyz/hr/5Lit5Zu955S15b2x.m3u8
 #EXTINF:-1 tvg-name="CHC家庭影院" group-title="08-影视剧场",CHC家庭影院
 http://107.150.60.122/live/chcjt.m3u8
 #EXTINF:-1 tvg-name="潍坊影视综艺" group-title="08-影视剧场",潍坊影视综艺
@@ -510,10 +516,10 @@ http://107.150.60.122/live/btv4.m3u8
 http://8.fast.hidns.vip/163189/lhdy
 #EXTINF:-1 tvg-name="吉林影视" group-title="08-影视剧场",吉林影视
 http://107.150.60.122/live/jlys.m3u8
-#EXTINF:-1 tvg-name="好萊塢电影" group-title="08-影视剧场",好萊塢电影
-http://50.7.38.210:8072/hollywoodmovies_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=ca189342da76b37db533b8735ad5648b&st2=1607359965&ss=7ccac264ad3c387cb90586015e58e4d1
 #EXTINF:-1 tvg-name="AMC电影台" group-title="08-影视剧场",AMC电影台
 http://50.7.38.210:8072/starmoviesgold_twn/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=002dd50f18cad9ba22d7c4217fc0061e
+#EXTINF:-1 tvg-name="好萊塢电影" group-title="08-影视剧场",好萊塢电影
+http://50.7.38.210:8072/hollywoodmovies_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=ca189342da76b37db533b8735ad5648b&st2=1607359965&ss=7ccac264ad3c387cb90586015e58e4d1
 #EXTINF:-1 tvg-name="广东影视" group-title="08-影视剧场",广东影视
 https://tv.ygo233.top/relay/gdtv-53.m3u8
 #EXTINF:-1 tvg-name="CHC家庭影院" group-title="08-影视剧场",CHC家庭影院
@@ -778,66 +784,66 @@ http://221.7.49.226:50085/tsfile/live/0017_4.m3u8?key=txiptv&playlive=1&authid=0
 http://38.75.136.137:98/gslb/dsdqpub/lbzrf.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="四川峨眉电影" group-title="08-影视剧场",四川峨眉电影
 http://107.150.60.122/live/scemdy.m3u8
-#EXTINF:-1 tvg-name="广东影视" group-title="08-影视剧场",广东影视
-http://121.9.14.195:50085/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="成龙电影" group-title="08-影视剧场",成龙电影
 http://38.75.136.137:98/gslb/dsdqpub/lbcl.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="第一剧场" group-title="08-影视剧场",第一剧场
-http://198.204.228.26/live/dyjc.m3u8
+#EXTINF:-1 tvg-name="广东影视" group-title="08-影视剧场",广东影视
+http://121.9.14.195:50085/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="HBO Sur 2" group-title="08-影视剧场",HBO Sur 2
 http://45.188.229.33:8000/play/a12r/index.m3u8
-#EXTINF:-1 tvg-name="邵氏电影" group-title="08-影视剧场",邵氏电影
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbssdy
-#EXTINF:-1 tvg-name="HBO 2" group-title="08-影视剧场",HBO 2
-http://45.228.234.30:16000/play/a009/index.m3u8
+#EXTINF:-1 tvg-name="第一剧场" group-title="08-影视剧场",第一剧场
+http://198.204.228.26/live/dyjc.m3u8
 #EXTINF:-1 tvg-name="限制级电影" group-title="08-影视剧场",限制级电影
 http://cdn.adultiptv.net/blonde.m3u8?streamType=liv
-#EXTINF:-1 tvg-name="欢笑剧场" group-title="08-影视剧场",欢笑剧场
-http://173.208.212.130:8181/720p/hxjchd.m3u8
-#EXTINF:-1 tvg-name="重温经典" group-title="08-影视剧场",重温经典
-http://110.53.235.13:10085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="HBO 2" group-title="08-影视剧场",HBO 2
+http://45.228.234.30:16000/play/a009/index.m3u8
+#EXTINF:-1 tvg-name="邵氏电影" group-title="08-影视剧场",邵氏电影
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbssdy
 #EXTINF:-1 tvg-name="湖南电影" group-title="08-影视剧场",湖南电影
 http://218.77.84.102:85/tsfile/live/149/2005_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="第一剧场" group-title="08-影视剧场",第一剧场
-http://hns.7159287.xyz:8767/cctvdyjc.m3u8
 #EXTINF:-1 tvg-name="怀旧剧场" group-title="08-影视剧场",怀旧剧场
 http://173.208.212.130:8181/1080p/hjjc.m3u8
+#EXTINF:-1 tvg-name="重温经典" group-title="08-影视剧场",重温经典
+http://110.53.235.13:10085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="欢笑剧场" group-title="08-影视剧场",欢笑剧场
+http://173.208.212.130:8181/720p/hxjchd.m3u8
+#EXTINF:-1 tvg-name="第一剧场" group-title="08-影视剧场",第一剧场
+http://hns.7159287.xyz:8767/cctvdyjc.m3u8
 #EXTINF:-1 tvg-name="影视文化" group-title="08-影视剧场",影视文化
 http://123.207.224.130:123/xizang/xizang.php?id=xzys
-#EXTINF:-1 tvg-name="怀旧剧场" group-title="08-影视剧场",怀旧剧场
-http://hns.7159287.xyz:8767/cctvhjjc.m3u8
 #EXTINF:-1 tvg-name="第一剧场" group-title="08-影视剧场",第一剧场
 http://192.151.150.154/live/dyjc.m3u8
+#EXTINF:-1 tvg-name="怀旧剧场" group-title="08-影视剧场",怀旧剧场
+http://hns.7159287.xyz:8767/cctvhjjc.m3u8
 #EXTINF:-1 tvg-name="HBO HD [Opc.2]" group-title="08-影视剧场",HBO HD [Opc.2]
 http://181.79.87.131:8000/play/a0ei/index.m3u8
+#EXTINF:-1 tvg-name="广州影视" group-title="08-影视剧场",广州影视
+http://xhyx.gz.cn:1698/hls/93/index.m3u8
 #EXTINF:-1 tvg-name="风云剧场" group-title="08-影视剧场",风云剧场
 http://hns.7159287.xyz:8767/cctvfyjc.m3u8
 #EXTINF:-1 tvg-name="HBO2 HD [Opción 5]" group-title="08-影视剧场",HBO2 HD [Opción 5]
 http://38.65.175.87:8000/play/a0ct/index.m3u8?hls
-#EXTINF:-1 tvg-name="广州影视" group-title="08-影视剧场",广州影视
-http://xhyx.gz.cn:1698/hls/93/index.m3u8
+#EXTINF:-1 tvg-name="HBO Plus HD (Opc.2)" group-title="08-影视剧场",HBO Plus HD (Opc.2)
+http://45.5.117.188:8000/play/a011/index.m3u8
 #EXTINF:-1 tvg-name="HBO Signature SD" group-title="08-影视剧场",HBO Signature SD
 http://181.224.255.210:8001/play/a0re/index.m3u8?hls
 #EXTINF:-1 tvg-name="HBO Family HD [Opción 4]" group-title="08-影视剧场",HBO Family HD [Opción 4]
 http://201.174.175.3:8000/play/a0y3/index.m3u8?hls
-#EXTINF:-1 tvg-name="HBO Plus HD (Opc.2)" group-title="08-影视剧场",HBO Plus HD (Opc.2)
-http://45.5.117.188:8000/play/a011/index.m3u8
 #EXTINF:-1 tvg-name="HBO 2" group-title="08-影视剧场",HBO 2
 http://190.108.91.206:9050/play/a035/index.m3u8
-#EXTINF:-1 tvg-name="CHC家庭影院" group-title="08-影视剧场",CHC家庭影院
-http://61.162.52.6:8088/newlive/live/hls/60/live.m3u8
+#EXTINF:-1 tvg-name="风云剧场" group-title="08-影视剧场",风云剧场
+http://192.151.150.154/live/fyjc.m3u8
 #EXTINF:-1 tvg-name="HBO" group-title="08-影视剧场",HBO
 http://45.228.234.30:16000/play/a008/index.m3u8
 #EXTINF:-1 tvg-name="HBO Latin America (1080p)" group-title="08-影视剧场",HBO Latin America (1080p)
 https://streaming.onnethn.com/HBO/playlist.m3u8
-#EXTINF:-1 tvg-name="风云剧场" group-title="08-影视剧场",风云剧场
-http://192.151.150.154/live/fyjc.m3u8
+#EXTINF:-1 tvg-name="CHC家庭影院" group-title="08-影视剧场",CHC家庭影院
+http://61.162.52.6:8088/newlive/live/hls/60/live.m3u8
+#EXTINF:-1 tvg-name="HBO 2 Latin America HD (1080p)" group-title="08-影视剧场",HBO 2 Latin America HD (1080p)
+http://45.171.64.30:6060/play/a00i/index.m3u8
 #EXTINF:-1 tvg-name="HBO2 HD [Opc.3]" group-title="08-影视剧场",HBO2 HD [Opc.3]
 http://186.33.1.71:8000/play/a00c/index.m3u8
 #EXTINF:-1 tvg-name="风云剧场" group-title="08-影视剧场",风云剧场
 http://38.75.136.137:98/gslb/dsdqbv/fyjc.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="HBO 2 Latin America HD (1080p)" group-title="08-影视剧场",HBO 2 Latin America HD (1080p)
-http://45.171.64.30:6060/play/a00i/index.m3u8
 #EXTINF:-1 tvg-name="HBO2 HD [Opc.1]" group-title="08-影视剧场",HBO2 HD [Opc.1]
 http://181.119.177.253:8000/play/a00y/index.m3u8
 #EXTINF:-1 tvg-name="HBO Xtreme HD (Opc.2)" group-title="08-影视剧场",HBO Xtreme HD (Opc.2)
