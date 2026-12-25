@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-# 央卫视精选 · 4337 条 · 2026-12-25 第十轮
+# 央卫视精选 · 4421 条 · 2026-12-25 第十一轮
 #EXTINF:-1 tvg-name="北京卫视" group-title="央卫视",北京卫视
 http://58.54.146.106:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="兵团卫视" group-title="央卫视",兵团卫视
@@ -8674,3 +8674,171 @@ http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub
 http://39.165.39.49:19901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CCTV-16 奥林匹克" group-title="央卫视",CCTV-16 奥林匹克
 http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV-9 纪录" group-title="央卫视",CCTV-9 纪录
+http://107.150.60.122/live//cctv9hd.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" group-title="央卫视",新疆卫视
+http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd
+#EXTINF:-1 tvg-name="央视·卫视·港澳台·Nickelodeon (极速M3U)" group-title="央卫视",央视·卫视·港澳台·Nickelodeon (极速M3U)
+https://auroragzyx.github.io/tvbox-iptv/cn_hk_tw.m3u
+#EXTINF:-1 tvg-name="CCTV-4K 超高清" group-title="央卫视",CCTV-4K 超高清
+https://piccpndali.v.myalicdn.com/audio/cctv4k_2.m3u8
+#EXTINF:-1 tvg-name="北京卫视4K" group-title="央卫视",北京卫视4K
+http://60.13.52.236:65500/newlive/live/hls/22/live.m3u8
+#EXTINF:-1 tvg-name="厦门卫视" group-title="央卫视",厦门卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=ae07dbf7d8d3b836a3d3cfd39941cb&i=0
+#EXTINF:-1 tvg-name="厦门卫视" group-title="央卫视",厦门卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=ae07dbf7d8d3b836a3d3cfd39941cb&i=1
+#EXTINF:-1 tvg-name="山西卫视" group-title="央卫视",山西卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=49b53da40c16f37c59bb3070d5691d&i=0
+#EXTINF:-1 tvg-name="山西卫视" group-title="央卫视",山西卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=49b53da40c16f37c59bb3070d5691d&i=1
+#EXTINF:-1 tvg-name="江西卫视" group-title="央卫视",江西卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=de6a93c4dee47d27e6ccd77e976118&i=0
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="央卫视",内蒙古卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=a721146e08ba975394d5f8d6a1d839&i=0
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="央卫视",内蒙古卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=a721146e08ba975394d5f8d6a1d839&i=1
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="央卫视",辽宁卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=5f8c41ad57010bcefb85b8a49c157a&i=0
+#EXTINF:-1 tvg-name="吉林卫视" group-title="央卫视",吉林卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=63645317f1a987b061045c3454ae11&i=0
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="央卫视",黑龙江卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=d50d666ec67a09068a95107d4e9334&i=0
+#EXTINF:-1 tvg-name="深圳卫视" group-title="央卫视",深圳卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=6f39ec7869d059cace10d5ed95bf7a&i=1
+#EXTINF:-1 tvg-name="青海安多卫视" group-title="央卫视",青海安多卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=3f5b5981989464a11f564225b5b4c1
+#EXTINF:-1 tvg-name="海峡卫视" group-title="央卫视",海峡卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=67c319ed37a5861525ede31f1cd339
+#EXTINF:-1 tvg-name="农林卫视" group-title="央卫视",农林卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=66bd759738faa4c1c8bea277d19273
+#EXTINF:-1 tvg-name="西藏藏语卫视" group-title="央卫视",西藏藏语卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=e75502f3ef6752ea1a2db6e69aadc8
+#EXTINF:-1 tvg-name="延边卫视" group-title="央卫视",延边卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=80ac5b749b13f4faa7f19096db5bec
+#EXTINF:-1 tvg-name="湖南卫视4K" group-title="央卫视",湖南卫视4K
+http://45.192.97.170:8880/play/20.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" group-title="央卫视",深圳卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=6f39ec7869d059cace10d5ed95bf7a&i=0
+#EXTINF:-1 tvg-name="兵团卫视" group-title="央卫视",兵团卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=bfc8a9985bc840858c44ed67c2e611&i=0
+#EXTINF:-1 tvg-name="浙江卫视" group-title="央卫视",浙江卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=c28610481308276a1dca9b052e9203&i=0
+#EXTINF:-1 tvg-name="浙江卫视" group-title="央卫视",浙江卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=c28610481308276a1dca9b052e9203&i=1
+#EXTINF:-1 tvg-name="浙江卫视" group-title="央卫视",浙江卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=c28610481308276a1dca9b052e9203&i=2
+#EXTINF:-1 tvg-name="安徽卫视" group-title="央卫视",安徽卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=dce7eef6f6c497de7829c61d4af127&i=0
+#EXTINF:-1 tvg-name="安徽卫视" group-title="央卫视",安徽卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=dce7eef6f6c497de7829c61d4af127&i=1
+#EXTINF:-1 tvg-name="东南卫视" group-title="央卫视",东南卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=553c17b107026407d844868252f88d&i=0
+#EXTINF:-1 tvg-name="江苏卫视" group-title="央卫视",江苏卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=b1c5aaf68f731b16d98efa219d0b1e&i=2
+#EXTINF:-1 tvg-name="山东卫视" group-title="央卫视",山东卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=79640a5504adfb5ce0574bcd4f8099&i=0
+#EXTINF:-1 tvg-name="山东卫视" group-title="央卫视",山东卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=79640a5504adfb5ce0574bcd4f8099&i=1
+#EXTINF:-1 tvg-name="山东卫视" group-title="央卫视",山东卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=79640a5504adfb5ce0574bcd4f8099&i=2
+#EXTINF:-1 tvg-name="湖北卫视" group-title="央卫视",湖北卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=aab839c7714fed78c2989a1ec774a8&i=0
+#EXTINF:-1 tvg-name="江苏卫视" group-title="央卫视",江苏卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=b1c5aaf68f731b16d98efa219d0b1e&i=1
+#EXTINF:-1 tvg-name="江苏卫视" group-title="央卫视",江苏卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=b1c5aaf68f731b16d98efa219d0b1e&i=0
+#EXTINF:-1 tvg-name="兵团卫视" group-title="央卫视",兵团卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=bfc8a9985bc840858c44ed67c2e611&i=1
+#EXTINF:-1 tvg-name="CCTV14少儿" group-title="央卫视",CCTV14少儿
+http://45.192.97.170:8880/play/265880.m3u8
+#EXTINF:-1 tvg-name="北京卫视" group-title="央卫视",北京卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=363b24679ec7ae587796b77a3db8d8&i=0
+#EXTINF:-1 tvg-name="天津卫视" group-title="央卫视",天津卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=8361b62190ec1729724e20bf4e4593&i=0
+#EXTINF:-1 tvg-name="天津卫视" group-title="央卫视",天津卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=8361b62190ec1729724e20bf4e4593&i=1
+#EXTINF:-1 tvg-name="河北卫视" group-title="央卫视",河北卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=ff12f200196b116fddef6f62d327b2&i=0
+#EXTINF:-1 tvg-name="河北卫视" group-title="央卫视",河北卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=ff12f200196b116fddef6f62d327b2&i=1
+#EXTINF:-1 tvg-name="东方卫视" group-title="央卫视",东方卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=ec76ffba97e75425426c6dfd8c5c48&i=0
+#EXTINF:-1 tvg-name="湖北卫视" group-title="央卫视",湖北卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=aab839c7714fed78c2989a1ec774a8&i=1
+#EXTINF:-1 tvg-name="湖北卫视" group-title="央卫视",湖北卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=aab839c7714fed78c2989a1ec774a8&i=2
+#EXTINF:-1 tvg-name="河南卫视" group-title="央卫视",河南卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=044ef84987c64c6e5f41d74b80b704&i=0
+#EXTINF:-1 tvg-name="湖南卫视" group-title="央卫视",湖南卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=2752782c0c849a3be26a23e1384033&i=1
+#EXTINF:-1 tvg-name="西藏卫视" group-title="央卫视",西藏卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=d5d11d9dd3172609e57acf3f0714a2&i=0
+#EXTINF:-1 tvg-name="西藏卫视" group-title="央卫视",西藏卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=d5d11d9dd3172609e57acf3f0714a2&i=1
+#EXTINF:-1 tvg-name="陕西卫视" group-title="央卫视",陕西卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=9943984e20c7ebc12f1de04aa5fe4f&i=0
+#EXTINF:-1 tvg-name="湖南卫视" group-title="央卫视",湖南卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=2752782c0c849a3be26a23e1384033&i=0
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="央卫视",甘肃卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=60c294e07d5c787900e44fc6800fbe&i=0
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="央卫视",甘肃卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=60c294e07d5c787900e44fc6800fbe&i=1
+#EXTINF:-1 tvg-name="青海卫视" group-title="央卫视",青海卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=4181bcb539a69236c8f5cd92c904a2&i=0
+#EXTINF:-1 tvg-name="青海卫视" group-title="央卫视",青海卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=4181bcb539a69236c8f5cd92c904a2&i=1
+#EXTINF:-1 tvg-name="青海卫视" group-title="央卫视",青海卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=4181bcb539a69236c8f5cd92c904a2&i=2
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="央卫视",宁夏卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=eae0df5cb93c84ea840fe73381f336&i=0
+#EXTINF:-1 tvg-name="新疆卫视" group-title="央卫视",新疆卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=e24f9f7b02ca3afcdbe0c521e61d0e&i=0
+#EXTINF:-1 tvg-name="新疆卫视" group-title="央卫视",新疆卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=e24f9f7b02ca3afcdbe0c521e61d0e&i=1
+#EXTINF:-1 tvg-name="新疆卫视" group-title="央卫视",新疆卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=e24f9f7b02ca3afcdbe0c521e61d0e&i=2
+#EXTINF:-1 tvg-name="云南卫视" group-title="央卫视",云南卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=3d474020da8f12da277b446b0d5b0a&i=1
+#EXTINF:-1 tvg-name="云南卫视" group-title="央卫视",云南卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=3d474020da8f12da277b446b0d5b0a&i=0
+#EXTINF:-1 tvg-name="陕西卫视" group-title="央卫视",陕西卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=9943984e20c7ebc12f1de04aa5fe4f&i=1
+#EXTINF:-1 tvg-name="贵州卫视" group-title="央卫视",贵州卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=f0977065c12ccdf682939117a65a32&i=0
+#EXTINF:-1 tvg-name="湖南卫视" group-title="央卫视",湖南卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=2752782c0c849a3be26a23e1384033&i=2
+#EXTINF:-1 tvg-name="广东卫视" group-title="央卫视",广东卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=3a95dc6523c826d06ebe03a9de514f&i=0
+#EXTINF:-1 tvg-name="贵州卫视" group-title="央卫视",贵州卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=f0977065c12ccdf682939117a65a32&i=1
+#EXTINF:-1 tvg-name="广东卫视" group-title="央卫视",广东卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=3a95dc6523c826d06ebe03a9de514f&i=2
+#EXTINF:-1 tvg-name="广西卫视" group-title="央卫视",广西卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=62cf0d109610c3717cc64f227e3df3&i=0
+#EXTINF:-1 tvg-name="广西卫视" group-title="央卫视",广西卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=62cf0d109610c3717cc64f227e3df3&i=1
+#EXTINF:-1 tvg-name="海南卫视" group-title="央卫视",海南卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=f5727c047ec73ae84e9f56e008d137&i=0
+#EXTINF:-1 tvg-name="广东卫视" group-title="央卫视",广东卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=3a95dc6523c826d06ebe03a9de514f&i=1
+#EXTINF:-1 tvg-name="重庆卫视" group-title="央卫视",重庆卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=f2381d54598ad6a4fb09416dc7ae49&i=0
+#EXTINF:-1 tvg-name="四川卫视" group-title="央卫视",四川卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=d7bf2d7ced7832b2bc5f92c57ad2a6&i=1
+#EXTINF:-1 tvg-name="重庆卫视" group-title="央卫视",重庆卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=f2381d54598ad6a4fb09416dc7ae49&i=1
+#EXTINF:-1 tvg-name="四川卫视" group-title="央卫视",四川卫视
+http://smzb.bypbwxx.top/zhibo/shengma/zhibojm.php?token=d7bf2d7ced7832b2bc5f92c57ad2a6&i=0
+#EXTINF:-1 tvg-name="cctv5高清" group-title="央卫视",cctv5高清
+http://120.198.86.186:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖南卫视高清" group-title="央卫视",湖南卫视高清
+http://120.198.86.186:9901/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东卫视" group-title="央卫视",广东卫视
+http://110.53.235.13:19901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="东方卫视" group-title="央卫视",东方卫视
+http://110.53.235.13:19901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="安徽卫视" group-title="央卫视",安徽卫视
+http://121.19.134.70:808/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="浙江卫视" group-title="央卫视",浙江卫视
+http://121.19.134.70:808/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0

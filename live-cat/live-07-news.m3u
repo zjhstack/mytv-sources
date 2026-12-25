@@ -1,13 +1,15 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-# MediaTV 直播分类 · 07-新闻财经 · 830 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
+# MediaTV 直播分类 · 07-新闻财经 · 848 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
 #EXTINF:-1 tvg-name="赣州经济生活" group-title="07-新闻财经",赣州经济生活
 https://p8.vzan.com/slowlive/756309254992270892/live.m3u8?zbid=983533065&tpid=421338742
 #EXTINF:-1 tvg-name="赣州新闻综合" group-title="07-新闻财经",赣州新闻综合
 https://p8.vzan.com/slowlive/951727839795873617/live.m3u8?zbid=983533065&tpid=1396076621
-#EXTINF:-1 tvg-name="衢州新闻综合" group-title="07-新闻财经",衢州新闻综合
-https://ali-xwl.cztv.com/live/quzhouds.m3u8
 #EXTINF:-1 tvg-name="舟山新闻综合" group-title="07-新闻财经",舟山新闻综合
 https://ali-xwl.cztv.com/live/zhoushands.m3u8
+#EXTINF:-1 tvg-name="衢州新闻综合" group-title="07-新闻财经",衢州新闻综合
+https://ali-xwl.cztv.com/live/quzhouds.m3u8
+#EXTINF:-1 tvg-name="东营区新闻综合" group-title="07-新闻财经",东营区新闻综合
+https://iptv-search.com/live/fav/MxkzPgPZLBK5YTmFpRLy3LRDsskqweZL/6ed12f27
 #EXTINF:-1 tvg-name="铜陵新闻综合" group-title="07-新闻财经",铜陵新闻综合
 http://p8.vzan.com/slowlive/536089074155663092/live.m3u8?zbid=639013&tpid=814175747
 #EXTINF:-1 tvg-name="珲春新闻综合" group-title="07-新闻财经",珲春新闻综合
@@ -20,58 +22,58 @@ https://satellitepull.cnr.cn/live/wx32fjdnjjgb/playlist.m3u8
 https://satellitepull.cnr.cn/live/wx32fjxwgb/playlist.m3u8
 #EXTINF:-1 tvg-name="上虞新闻综合" group-title="07-新闻财经",上虞新闻综合
 http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8#http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl
-#EXTINF:-1 tvg-name="兵团五师双河新闻综合" group-title="07-新闻财经",兵团五师双河新闻综合
-http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?zxinjd
-#EXTINF:-1 tvg-name="龙泉新闻综合" group-title="07-新闻财经",龙泉新闻综合
-http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed"#http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed&quot;
 #EXTINF:-1 tvg-name="新闻综合" group-title="07-新闻财经",新闻综合
 http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8$LR•IPV4•31『线路7』
-#EXTINF:-1 tvg-name="浙江｜龙泉公共新闻综合" group-title="07-新闻财经",浙江｜龙泉公共新闻综合
-http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed
-#EXTINF:-1 tvg-name="平湖新闻" group-title="07-新闻财经",平湖新闻
-http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="龙泉新闻综合" group-title="07-新闻财经",龙泉新闻综合
+http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed"#http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed&quot;
+#EXTINF:-1 tvg-name="兵团五师双河新闻综合" group-title="07-新闻财经",兵团五师双河新闻综合
+http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?zxinjd
 #EXTINF:-1 tvg-name="诸暨新闻综合" group-title="07-新闻财经",诸暨新闻综合
 http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
+#EXTINF:-1 tvg-name="浙江｜龙泉公共新闻综合" group-title="07-新闻财经",浙江｜龙泉公共新闻综合
+http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="龙游新闻综合" group-title="07-新闻财经",龙游新闻综合
 https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8#http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed
-#EXTINF:-1 tvg-name="象山新闻" group-title="07-新闻财经",象山新闻
-http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed?
-#EXTINF:-1 tvg-name="嵊州新闻" group-title="07-新闻财经",嵊州新闻
-http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed?
-#EXTINF:-1 tvg-name="龙游新闻" group-title="07-新闻财经",龙游新闻
-http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?
+#EXTINF:-1 tvg-name="平湖新闻" group-title="07-新闻财经",平湖新闻
+http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-name="龙泉新闻综合" group-title="07-新闻财经",龙泉新闻综合
 http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed"
-#EXTINF:-1 tvg-name="缙云新闻综合" group-title="07-新闻财经",缙云新闻综合
-http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8
+#EXTINF:-1 tvg-name="龙游新闻" group-title="07-新闻财经",龙游新闻
+http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?
+#EXTINF:-1 tvg-name="嵊州新闻" group-title="07-新闻财经",嵊州新闻
+http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="象山新闻" group-title="07-新闻财经",象山新闻
+http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-name="广东新闻" group-title="07-新闻财经",广东新闻
 http://183.62.8.58:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0$广东电信
 #EXTINF:-1 tvg-name="云和新闻" group-title="07-新闻财经",云和新闻
 http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?
+#EXTINF:-1 tvg-name="缙云新闻综合" group-title="07-新闻财经",缙云新闻综合
+http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8
 #EXTINF:-1 tvg-name="新闻资讯" group-title="07-新闻财经",新闻资讯
 http://gxlive.snrtv.com/sx1-SD.m3u8
 #EXTINF:-1 tvg-name="新闻资讯" group-title="07-新闻财经",新闻资讯
 http://222.90.21.30:9901/hls/72/index.m3u8#http://gxlive.snrtv.com/sx1-SD.m3u8
 #EXTINF:-1 tvg-name="诸暨新闻" group-title="07-新闻财经",诸暨新闻
 http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed?
-#EXTINF:-1 tvg-name="上虞新闻综合" group-title="07-新闻财经",上虞新闻综合
-http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="平湖新闻综合" group-title="07-新闻财经",平湖新闻综合
 http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="上虞新闻综合" group-title="07-新闻财经",上虞新闻综合
+http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="新闻资讯" group-title="07-新闻财经",新闻资讯
 http://222.90.21.30:9901/hls/72/index.m3u8
 #EXTINF:-1 tvg-name="荆门新闻综合" group-title="07-新闻财经",荆门新闻综合
 http://stream.jmtv.com.cn/xwzh/sd/live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 tvg-name="龙泉新闻综合" group-title="07-新闻财经",龙泉新闻综合
 http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8
+#EXTINF:-1 tvg-name="武汉新闻" group-title="07-新闻财经",武汉新闻
+http://183.94.146.79:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="荆门新闻综合" group-title="07-新闻财经",荆门新闻综合
+http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
 #EXTINF:-1 tvg-name="诸暨新闻综合" group-title="07-新闻财经",诸暨新闻综合
 http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed#https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
 #EXTINF:-1 tvg-name="荆门新闻综合" group-title="07-新闻财经",荆门新闻综合
 http://stream.jmtv.com.cn/xwzh/sd/live.m3u8#https://stream.jmtv.com.cn/xwzh/playlist.m3u8?_upt=3e28e7271664278691
-#EXTINF:-1 tvg-name="荆门新闻综合" group-title="07-新闻财经",荆门新闻综合
-http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
-#EXTINF:-1 tvg-name="武汉新闻" group-title="07-新闻财经",武汉新闻
-http://183.94.146.79:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="衡阳新闻综合" group-title="07-新闻财经",衡阳新闻综合
 https://liveplay-srs.voc.com.cn/hls/tv/183_554704.m3u8
 #EXTINF:-1 tvg-name="朝阳新闻综合" group-title="07-新闻财经",朝阳新闻综合
@@ -80,22 +82,22 @@ http://120.76.248.139/live/bfgd/4200000282.m3u8
 http://xhyx.gz.cn:1698/hls/28/index.m3u8
 #EXTINF:-1 tvg-name="太谷新闻综合" group-title="07-新闻财经",太谷新闻综合
 https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1516989100&type=0#https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0
-#EXTINF:-1 tvg-name="汕尾经济生活" group-title="07-新闻财经",汕尾经济生活
-http://xhyx.gz.cn:1698/hls/60/index.m3u8
-#EXTINF:-1 tvg-name="太谷新闻综合" group-title="07-新闻财经",太谷新闻综合
-https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;tpid=1516989100&amp;type=0
 #EXTINF:-1 tvg-name="太谷新闻综合" group-title="07-新闻财经",太谷新闻综合
 https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0
+#EXTINF:-1 tvg-name="新闻综合" group-title="07-新闻财经",新闻综合
+https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0$LR•IPV4•31『线路14』
+#EXTINF:-1 tvg-name="太谷新闻综合" group-title="07-新闻财经",太谷新闻综合
+https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;tpid=1516989100&amp;type=0
 #EXTINF:-1 tvg-name="太谷新闻综合" group-title="07-新闻财经",太谷新闻综合
 https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1516989100&type=0
 #EXTINF:-1 tvg-name="新闻综合" group-title="07-新闻财经",新闻综合
 http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playlist.m3u8$LR•IPV4•31『线路20』
-#EXTINF:-1 tvg-name="新闻综合" group-title="07-新闻财经",新闻综合
-https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0$LR•IPV4•31『线路14』
-#EXTINF:-1 tvg-name="经济科教" group-title="07-新闻财经",经济科教
-http://183.11.239.36:808/hls/4/index.m3u8
+#EXTINF:-1 tvg-name="汕尾经济生活" group-title="07-新闻财经",汕尾经济生活
+http://xhyx.gz.cn:1698/hls/60/index.m3u8
 #EXTINF:-1 tvg-name="太湖新闻综合频道[1920*1080]" group-title="07-新闻财经",太湖新闻综合频道[1920*1080]
 http://112.28.222.71:20080/live/cd47e028615f4bd29098cdc78126e524/hls.m3u8
+#EXTINF:-1 tvg-name="经济科教" group-title="07-新闻财经",经济科教
+http://183.11.239.36:808/hls/4/index.m3u8
 #EXTINF:-1 tvg-name="江津经济生活 (480p)" group-title="07-新闻财经",江津经济生活 (480p)
 http://222.179.155.21:1935/ch0.m3u8
 #EXTINF:-1 tvg-name="衡水经济科教[1920*1080]" group-title="07-新闻财经",衡水经济科教[1920*1080]
@@ -105,45 +107,45 @@ https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1
 #EXTINF:-1 tvg-name="广东新闻" group-title="07-新闻财经",广东新闻
 http://112.92.129.96:9898/hls/4/index.m3u8
 #EXTINF:-1 tvg-name="广东经济科教" group-title="07-新闻财经",广东经济科教
-http://120.198.84.146:9901/tsfile/live/1008_1.m3u8
-#EXTINF:-1 tvg-name="广东经济科教" group-title="07-新闻财经",广东经济科教
 http://120.196.235.42:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="旺苍新闻综合" group-title="07-新闻财经",旺苍新闻综合
-http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playlist.m3u8
+#EXTINF:-1 tvg-name="广东经济科教" group-title="07-新闻财经",广东经济科教
+http://120.198.84.146:9901/tsfile/live/1008_1.m3u8
 #EXTINF:-1 tvg-name="福建新闻" group-title="07-新闻财经",福建新闻
 http://110.80.17.38:9999/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="旺苍新闻综合" group-title="07-新闻财经",旺苍新闻综合
+http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playlist.m3u8
 #EXTINF:-1 tvg-name="上饶经济旅游" group-title="07-新闻财经",上饶经济旅游
 https://hls.quklive.com/live/play-sh-21.quklive.com/1758679936307088.m3u8?auth_key=2074041375-f7420661d0514d3ca7f389cb109e9562-0-beb32b269e29632e1e8d831f168de50a
-#EXTINF:-1 tvg-name="绍兴新闻综合频道[1280*720]" group-title="07-新闻财经",绍兴新闻综合频道[1280*720]
-http://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8
-#EXTINF:-1 tvg-name="浙江新闻" group-title="07-新闻财经",浙江新闻
-http://124.90.45.52:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广东新闻" group-title="07-新闻财经",广东新闻
 http://120.196.235.42:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广东经济科教" group-title="07-新闻财经",广东经济科教
 http://112.92.129.96:9898/hls/7/index.m3u8
+#EXTINF:-1 tvg-name="绍兴新闻综合频道[1280*720]" group-title="07-新闻财经",绍兴新闻综合频道[1280*720]
+http://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8
 #EXTINF:-1 tvg-name="河南新闻" group-title="07-新闻财经",河南新闻
 http://39.165.39.49:85/tsfile/live/1112_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="经济科教" group-title="07-新闻财经",经济科教
-http://120.237.39.10:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="浙江新闻" group-title="07-新闻财经",浙江新闻
+http://124.90.45.52:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广东新闻" group-title="07-新闻财经",广东新闻
 http://120.198.84.146:9901/tsfile/live/1013_1.m3u8
+#EXTINF:-1 tvg-name="经济科教" group-title="07-新闻财经",经济科教
+http://120.237.39.10:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="句容新闻综合" group-title="07-新闻财经",句容新闻综合
 http://jrlive.jrntv.com/live/_definst_/jrxwzhs/playlist.m3u8
-#EXTINF:-1 tvg-name="广东新闻" group-title="07-新闻财经",广东新闻
-http://120.198.95.220:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="经济科教" group-title="07-新闻财经",经济科教
 http://120.198.95.220:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&down=1$IPV4•线路2
+#EXTINF:-1 tvg-name="广东新闻" group-title="07-新闻财经",广东新闻
+http://120.198.95.220:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="嘉善新闻综合" group-title="07-新闻财经",嘉善新闻综合
+https://p2hs.vzan.com/slowlive/633251673265558519/live.m3u8
 #EXTINF:-1 tvg-name="金华新闻综合频道[1920*1080]" group-title="07-新闻财经",金华新闻综合频道[1920*1080]
 https://ali-xwl.cztv.com:443/live/jinhuads.m3u8
 #EXTINF:-1 tvg-name="海宁新闻综合" group-title="07-新闻财经",海宁新闻综合
 https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
-#EXTINF:-1 tvg-name="江津新闻综合 (480p)" group-title="07-新闻财经",江津新闻综合 (480p)
-http://222.179.155.21:1935/ch1.m3u8
 #EXTINF:-1 tvg-name="海宁新闻" group-title="07-新闻财经",海宁新闻
 https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8?zbid=293304&amp;amp;tpid=1708007815
-#EXTINF:-1 tvg-name="嘉善新闻综合" group-title="07-新闻财经",嘉善新闻综合
-https://p2hs.vzan.com/slowlive/633251673265558519/live.m3u8
+#EXTINF:-1 tvg-name="江津新闻综合 (480p)" group-title="07-新闻财经",江津新闻综合 (480p)
+http://222.179.155.21:1935/ch1.m3u8
 #EXTINF:-1 tvg-name="荆门新闻综合" group-title="07-新闻财经",荆门新闻综合
 http://stream.jmtv.com.cn/xwzh/sd/live.m3u8?zhubd
 #EXTINF:-1 tvg-name="广州新闻" group-title="07-新闻财经",广州新闻
@@ -166,38 +168,38 @@ http://114.241.108.232:85/tsfile/live/20/1020_1.m3u8?key=txiptv
 http://live.wuzhourm.cn:80/xwzh/index.m3u8
 #EXTINF:-1 tvg-name="BTV财经" group-title="07-新闻财经",BTV财经
 http://103.72.172.253:8041/hls/358948176/index.m3u8
-#EXTINF:-1 tvg-name="辽宁经济" group-title="07-新闻财经",辽宁经济
-http://dassby.qqff.top:99/live/辽宁经济/index.m3u8
 #EXTINF:-1 tvg-name="嘉兴新闻综合" group-title="07-新闻财经",嘉兴新闻综合
 http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8
+#EXTINF:-1 tvg-name="辽宁经济" group-title="07-新闻财经",辽宁经济
+http://dassby.qqff.top:99/live/辽宁经济/index.m3u8
 #EXTINF:-1 tvg-name="黑河新闻综合频道[1920*1080]" group-title="07-新闻财经",黑河新闻综合频道[1920*1080]
 https://masterpull.hljtv.com/live/iyoENgSP.m3u8
 #EXTINF:-1 tvg-name="晋城新闻" group-title="07-新闻财经",晋城新闻
 http://live.jinnews.com.cn/xwzh/sd/live.m3u8?zshanxd
 #EXTINF:-1 tvg-name="嵊州新闻综合" group-title="07-新闻财经",嵊州新闻综合
 http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
-#EXTINF:-1 tvg-name="浙江新闻" group-title="07-新闻财经",浙江新闻
-http://ali-xwl.cztv.com/live/channel071080Plxw.m3u8
-#EXTINF:-1 tvg-name="广东经济科教" group-title="07-新闻财经",广东经济科教
-http://120.198.86.186:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="鸡西新闻综合频道[1920*1080]" group-title="07-新闻财经",鸡西新闻综合频道[1920*1080]
-https://masterpull.hljtv.com/live/uqFwlQDH.m3u8
-#EXTINF:-1 tvg-name="绥化新闻综合频道[1920*1080]" group-title="07-新闻财经",绥化新闻综合频道[1920*1080]
-https://rmplive.hljtv.com/live/suihua.m3u8
 #EXTINF:-1 tvg-name="绥化新闻综合频道[1920*1080]" group-title="07-新闻财经",绥化新闻综合频道[1920*1080]
 https://masterpull.hljtv.com/live/v4o2g1hs.m3u8
+#EXTINF:-1 tvg-name="绥化新闻综合频道[1920*1080]" group-title="07-新闻财经",绥化新闻综合频道[1920*1080]
+https://rmplive.hljtv.com/live/suihua.m3u8
+#EXTINF:-1 tvg-name="鸡西新闻综合频道[1920*1080]" group-title="07-新闻财经",鸡西新闻综合频道[1920*1080]
+https://masterpull.hljtv.com/live/uqFwlQDH.m3u8
+#EXTINF:-1 tvg-name="广东经济科教" group-title="07-新闻财经",广东经济科教
+http://120.198.86.186:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="浙江新闻" group-title="07-新闻财经",浙江新闻
+http://ali-xwl.cztv.com/live/channel071080Plxw.m3u8
 #EXTINF:-1 tvg-name="兵团五师双河新闻综合" group-title="07-新闻财经",兵团五师双河新闻综合
 http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=#https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?zxinjd
-#EXTINF:-1 tvg-name="第一财经" group-title="07-新闻财经",第一财经
-http://live.xmcdn.com/live/56/64.m3u8
+#EXTINF:-1 tvg-name="鹤岗新闻综合频道[1920*1080]" group-title="07-新闻财经",鹤岗新闻综合频道[1920*1080]
+https://masterpull.hljtv.com/live/rApKWXbX.m3u8
 #EXTINF:-1 tvg-name="新闻综合" group-title="07-新闻财经",新闻综合
 http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8$LR•IPV4•31『线路10』
 #EXTINF:-1 tvg-name="福建新闻" group-title="07-新闻财经",福建新闻
 http://live.xmcdn.com/live/792/64.m3u8
-#EXTINF:-1 tvg-name="鹤岗新闻综合频道[1920*1080]" group-title="07-新闻财经",鹤岗新闻综合频道[1920*1080]
-https://masterpull.hljtv.com/live/rApKWXbX.m3u8
 #EXTINF:-1 tvg-name="七台河新闻综合频道[1280*720]" group-title="07-新闻财经",七台河新闻综合频道[1280*720]
 https://rmplive.hljtv.com/live/qitaihe.m3u8
+#EXTINF:-1 tvg-name="第一财经" group-title="07-新闻财经",第一财经
+http://live.xmcdn.com/live/56/64.m3u8
 #EXTINF:-1 tvg-name="南县新闻" group-title="07-新闻财经",南县新闻
 http://110.53.235.13:19901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="象山新闻综合" group-title="07-新闻财经",象山新闻综合
@@ -206,10 +208,10 @@ http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
 http://www.guzhenm.com:7001/hls/hd-live.m3u8?zanhd
 #EXTINF:-1 tvg-name="七台河新闻综合频道[1280*720]" group-title="07-新闻财经",七台河新闻综合频道[1280*720]
 https://masterpull.hljtv.com/live/9FZ7k2XF.m3u8
-#EXTINF:-1 tvg-name="浙江新闻" group-title="07-新闻财经",浙江新闻
-http://ali-xwl.cztv.com/live/channel07720Plxw.m3u8
 #EXTINF:-1 tvg-name="渠县新闻综合" group-title="07-新闻财经",渠县新闻综合
 http://183.222.248.153:81/hls/cfp2p8m3.m3u8
+#EXTINF:-1 tvg-name="浙江新闻" group-title="07-新闻财经",浙江新闻
+http://ali-xwl.cztv.com/live/channel07720Plxw.m3u8
 #EXTINF:-1 tvg-name="黑龙江新闻法治" group-title="07-新闻财经",黑龙江新闻法治
 https://idclive.hljtv.com:4430/live/hljxw_hd.m3u8?zheild
 #EXTINF:-1 tvg-name="淮北新闻综合[1280*720]" group-title="07-新闻财经",淮北新闻综合[1280*720]
@@ -222,10 +224,10 @@ http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd"
 https://ali-xwl.cztv.com/live/channel071080Plxw.m3u8
 #EXTINF:-1 tvg-name="永城新闻" group-title="07-新闻财经",永城新闻
 http://live.dxhmt.cn:9081/tv/11481-1.m3u8
-#EXTINF:-1 tvg-name="歙县新闻综合[1920*1080]" group-title="07-新闻财经",歙县新闻综合[1920*1080]
-http://112.28.222.71:20080/live/09c5ad9fdb8a44fbaf152b03f8402589/hls.m3u8
 #EXTINF:-1 tvg-name="苏州社会经济" group-title="07-新闻财经",苏州社会经济
 https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
+#EXTINF:-1 tvg-name="歙县新闻综合[1920*1080]" group-title="07-新闻财经",歙县新闻综合[1920*1080]
+http://112.28.222.71:20080/live/09c5ad9fdb8a44fbaf152b03f8402589/hls.m3u8
 #EXTINF:-1 tvg-name="衢江新闻" group-title="07-新闻财经",衢江新闻
 http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8
 #EXTINF:-1 tvg-name="福建经济生活" group-title="07-新闻财经",福建经济生活
@@ -236,54 +238,54 @@ http://220.180.124.18:888/live/ch2.m3u8
 http://60.171.171.101:8278/rtmp_export/video22.m3u8
 #EXTINF:-1 tvg-name="上饶新闻综合" group-title="07-新闻财经",上饶新闻综合
 https://hls.quklive.com/live/play-sh-21.quklive.com/1758679893354090.m3u8?auth_key=2074041197-de7f47f4c71546efbd32c81488e7b369-0-e12da583e94c06189c5d3123f72d8270
-#EXTINF:-1 tvg-name="南京新闻综合广播" group-title="07-新闻财经",南京新闻综合广播
-http://hls.njgb.com/live_hls/1/playlist.m3u8
 #EXTINF:-1 tvg-name="周口新闻综合频道[1920*1080]" group-title="07-新闻财经",周口新闻综合频道[1920*1080]
 http://222.136.190.68:8081/live/6520562530090312540.m3u8
+#EXTINF:-1 tvg-name="南京新闻综合广播" group-title="07-新闻财经",南京新闻综合广播
+http://hls.njgb.com/live_hls/1/playlist.m3u8
 #EXTINF:-1 tvg-name="太谷新闻综合" group-title="07-新闻财经",太谷新闻综合
 http://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0
 #EXTINF:-1 tvg-name="洛阳新闻综合" group-title="07-新闻财经",洛阳新闻综合
 https://live.lytv.com.cn/live/LYTV1.m3u8
-#EXTINF:-1 tvg-name="经济科教" group-title="07-新闻财经",经济科教
-http://120.198.95.220:9901/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="红河新闻综合频道[1280*720]" group-title="07-新闻财经",红河新闻综合频道[1280*720]
 https://hwapi.yntv.net:443/ew265l/b4v0s0.m3u8
 #EXTINF:-1 tvg-name="河北经济" group-title="07-新闻财经",河北经济
 http://121.19.134.246:808/hls/20/index.m3u8
+#EXTINF:-1 tvg-name="经济科教" group-title="07-新闻财经",经济科教
+http://120.198.95.220:9901/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="经济科教" group-title="07-新闻财经",经济科教
 http://120.198.95.220:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="龙游新闻综合" group-title="07-新闻财经",龙游新闻综合
 http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed$LR•IPV4
 #EXTINF:-1 tvg-name="广州新闻" group-title="07-新闻财经",广州新闻
 https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=4c09e8c2d093bcb692e036ae54ff87c7&txTime=1903e37cd8a
-#EXTINF:-1 tvg-name="南宁新闻综合" group-title="07-新闻财经",南宁新闻综合
-http://live.xmcdn.com/live/305/64.m3u8?aac
-#EXTINF:-1 tvg-name="FZTV-1 News 新闻综合频道" group-title="07-新闻财经",FZTV-1 News 新闻综合频道
-http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 #EXTINF:-1 tvg-name="经济生活" group-title="07-新闻财经",经济生活
 http://ali-xwl.cztv.com/live/channel031080Plxw.m3u8
+#EXTINF:-1 tvg-name="FZTV-1 News 新闻综合频道" group-title="07-新闻财经",FZTV-1 News 新闻综合频道
+http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
+#EXTINF:-1 tvg-name="南宁新闻综合" group-title="07-新闻财经",南宁新闻综合
+http://live.xmcdn.com/live/305/64.m3u8?aac
 #EXTINF:-1 tvg-name="新闻综合" group-title="07-新闻财经",新闻综合
 http://116.228.170.214:9003/hls/18/index.m3u8
 #EXTINF:-1 tvg-name="福建新闻" group-title="07-新闻财经",福建新闻
 http://221.226.51.220:50081/newlive/live/hls/22/live.m3u8
-#EXTINF:-1 tvg-name="广东经济科教" group-title="07-新闻财经",广东经济科教
-http://120.238.85.131:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="白山新闻综合 [Geo-blocked]" group-title="07-新闻财经",白山新闻综合 [Geo-blocked]
-https://stream2.jlntv.cn/baishan1/sd/live.m3u8
 #EXTINF:-1 tvg-name="重庆新闻广播fm96.8" group-title="07-新闻财经",重庆新闻广播fm96.8
 http://live.xmcdn.com/live/128/64.m3u8
+#EXTINF:-1 tvg-name="白山新闻综合 [Geo-blocked]" group-title="07-新闻财经",白山新闻综合 [Geo-blocked]
+https://stream2.jlntv.cn/baishan1/sd/live.m3u8
+#EXTINF:-1 tvg-name="广东经济科教" group-title="07-新闻财经",广东经济科教
+http://120.238.85.131:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="三明新闻综合" group-title="07-新闻财经",三明新闻综合
 http://ls.qingting.fm/live/5022100/64k.m3u8
-#EXTINF:-1 tvg-name="玉溪新闻综合广播[1280*720]" group-title="07-新闻财经",玉溪新闻综合广播[1280*720]
-https://hwapi.yntv.net/r5fc3f/wr84m9.m3u8
-#EXTINF:-1 tvg-name="新沂新闻频道" group-title="07-新闻财经",新沂新闻频道
-http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd
 #EXTINF:-1 tvg-name="北京新闻" group-title="07-新闻财经",北京新闻
 http://live.xmcdn.com/live/91/64.m3u8
-#EXTINF:-1 tvg-name="广安新闻综合" group-title="07-新闻财经",广安新闻综合
-http://live1.gatv.com.cn:90/live/XWZH.m3u8
 #EXTINF:-1 tvg-name="柯桥新闻综合" group-title="07-新闻财经",柯桥新闻综合
 https://play-a2.quklive.com/live/1640945211435051.m3u8
+#EXTINF:-1 tvg-name="广安新闻综合" group-title="07-新闻财经",广安新闻综合
+http://live1.gatv.com.cn:90/live/XWZH.m3u8
+#EXTINF:-1 tvg-name="新沂新闻频道" group-title="07-新闻财经",新沂新闻频道
+http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd
+#EXTINF:-1 tvg-name="玉溪新闻综合广播[1280*720]" group-title="07-新闻财经",玉溪新闻综合广播[1280*720]
+https://hwapi.yntv.net/r5fc3f/wr84m9.m3u8
 #EXTINF:-1 tvg-name="经济科教" group-title="07-新闻财经",经济科教
 http://120.198.95.220:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="黑龙江新闻法治" group-title="07-新闻财经",黑龙江新闻法治
@@ -300,80 +302,80 @@ http://stream5.jlntv.cn/hn/sd/live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%
 http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild&quot;
 #EXTINF:-1 tvg-name="龙泉新闻" group-title="07-新闻财经",龙泉新闻
 http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed?
-#EXTINF:-1 tvg-name="舒兰新闻综合" group-title="07-新闻财经",舒兰新闻综合
-http://stream8.jlntv.cn/shulan/sd/live.m3u8?zjild#http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585
 #EXTINF:-1 tvg-name="楚雄新闻频道[1280*720]" group-title="07-新闻财经",楚雄新闻频道[1280*720]
 https://hwapi.yntv.net:443/ew265l/848y54.m3u8
+#EXTINF:-1 tvg-name="舒兰新闻综合" group-title="07-新闻财经",舒兰新闻综合
+http://stream8.jlntv.cn/shulan/sd/live.m3u8?zjild#http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585
 #EXTINF:-1 tvg-name="台州新闻综合频道[1920*1080]" group-title="07-新闻财经",台州新闻综合频道[1920*1080]
 http://l.cztvcloud.com/channels/lantian/sxchannel10/1080p.m3u8
-#EXTINF:-1 tvg-name="云和新闻综合" group-title="07-新闻财经",云和新闻综合
-http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
 #EXTINF:-1 tvg-name="广州新闻" group-title="07-新闻财经",广州新闻
 http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
-#EXTINF:-1 tvg-name="绍兴新闻" group-title="07-新闻财经",绍兴新闻
-http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8?zzhed?
+#EXTINF:-1 tvg-name="云和新闻综合" group-title="07-新闻财经",云和新闻综合
+http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
 #EXTINF:-1 tvg-name="武进新闻频道" group-title="07-新闻财经",武进新闻频道
 https://live.wjyanghu.com/live/CH1.m3u8?zjiangsd
 #EXTINF:-1 tvg-name="经济科教" group-title="07-新闻财经",经济科教
 http://120.238.94.82:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="绍兴新闻" group-title="07-新闻财经",绍兴新闻
+http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8?zzhed?
 #EXTINF:-1 tvg-name="山东新闻" group-title="07-新闻财经",山东新闻
 http://ls.qingting.fm/live/60180.m3u8
 #EXTINF:-1 tvg-name="保定新闻综合" group-title="07-新闻财经",保定新闻综合
 http://121.19.134.70:808/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="长沙新闻综合" group-title="07-新闻财经",长沙新闻综合
-http://ls.qingting.fm/live/4877.m3u8
 #EXTINF:-1 tvg-name="海南新闻" group-title="07-新闻财经",海南新闻
 http://ls.qingting.fm/live/1861.m3u8
-#EXTINF:-1 tvg-name="金川新闻综合" group-title="07-新闻财经",金川新闻综合
-http://139.203.180.9:90/live/zhxw.m3u8
+#EXTINF:-1 tvg-name="长沙新闻综合" group-title="07-新闻财经",长沙新闻综合
+http://ls.qingting.fm/live/4877.m3u8
+#EXTINF:-1 tvg-name="萧山新闻" group-title="07-新闻财经",萧山新闻
+http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-name="新沂新闻" group-title="07-新闻财经",新沂新闻
 http://live.xysrmt.cn/xwzh/playlist.m3u8
 #EXTINF:-1 tvg-name="太谷新闻综合" group-title="07-新闻财经",太谷新闻综合
 http://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1516989100&type=0
 #EXTINF:-1 tvg-name="经济科教" group-title="07-新闻财经",经济科教
 http://120.198.95.220:9901/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="萧山新闻" group-title="07-新闻财经",萧山新闻
-http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="金川新闻综合" group-title="07-新闻财经",金川新闻综合
+http://139.203.180.9:90/live/zhxw.m3u8
 #EXTINF:-1 tvg-name="广东新闻" group-title="07-新闻财经",广东新闻
 http://120.238.94.82:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="滦平新闻" group-title="07-新闻财经",滦平新闻
-http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="六安新闻综合" group-title="07-新闻财经",六安新闻综合
 http://ls.qingting.fm/live/267.m3u8
-#EXTINF:-1 tvg-name="广州新闻电台fm96.2" group-title="07-新闻财经",广州新闻电台fm96.2
-http://live.xmcdn.com/live/256/64.m3u8
+#EXTINF:-1 tvg-name="滦平新闻" group-title="07-新闻财经",滦平新闻
+http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="苏州社会经济" group-title="07-新闻财经",苏州社会经济
 http://live-auth.51kandianshi.com/szgd/csztv2.m3u8#https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
-#EXTINF:-1 tvg-name="固镇新闻" group-title="07-新闻财经",固镇新闻
-http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
-#EXTINF:-1 tvg-name="荆门新闻" group-title="07-新闻财经",荆门新闻
-http://stream.jmtv.com.cn/xwzh/playlist.m3u8
+#EXTINF:-1 tvg-name="广州新闻电台fm96.2" group-title="07-新闻财经",广州新闻电台fm96.2
+http://live.xmcdn.com/live/256/64.m3u8
 #EXTINF:-1 tvg-name="三明新闻综合" group-title="07-新闻财经",三明新闻综合
 http://ls.qingting.fm/live/4885.m3u8
+#EXTINF:-1 tvg-name="固镇新闻" group-title="07-新闻财经",固镇新闻
+http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 tvg-name="舒兰新闻" group-title="07-新闻财经",舒兰新闻
 http://stream8.jlntv.cn/shulan/sd/live.m3u8?zjild
-#EXTINF:-1 tvg-name="衢江新闻综合" group-title="07-新闻财经",衢江新闻综合
-http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="荆门新闻" group-title="07-新闻财经",荆门新闻
+http://stream.jmtv.com.cn/xwzh/playlist.m3u8
+#EXTINF:-1 tvg-name="衢江新闻" group-title="07-新闻财经",衢江新闻
+http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed?
 #EXTINF:-1 tvg-name="平湖新闻综合" group-title="07-新闻财经",平湖新闻综合
 http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed$LR•IPV4
 #EXTINF:-1 tvg-name="烟台新闻综合" group-title="07-新闻财经",烟台新闻综合
 http://live.yantaitv.cn/live/212803c257394d429606a0815d20e3ce/710c510f5a5441cb8fc062e2dd3e1a76.m3u8
-#EXTINF:-1 tvg-name="衢江新闻" group-title="07-新闻财经",衢江新闻
-http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed?
-#EXTINF:-1 tvg-name="萧山新闻综合" group-title="07-新闻财经",萧山新闻综合
-https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
+#EXTINF:-1 tvg-name="衢江新闻综合" group-title="07-新闻财经",衢江新闻综合
+http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="三明新闻综合" group-title="07-新闻财经",三明新闻综合
 http://ls.qingting.fm/live/4885.m3u8#https://ls.qingting.fm/live/5022100/64k.m3u8
+#EXTINF:-1 tvg-name="萧山新闻综合" group-title="07-新闻财经",萧山新闻综合
+https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 #EXTINF:-1 tvg-name="南京新闻综合" group-title="07-新闻财经",南京新闻综合
 http://8.138.7.223/so/tool/live/20261205081440_00023.m3u8
 #EXTINF:-1 tvg-name="嘉善新闻综合" group-title="07-新闻财经",嘉善新闻综合
 http://p2hs.vzan.com/slowlive/633251673265558519/live.m3u8
 #EXTINF:-1 tvg-name="新闻综合" group-title="07-新闻财经",新闻综合
 http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585$LR•IPV4•31『线路24』
-#EXTINF:-1 tvg-name="珲春新闻综合" group-title="07-新闻财经",珲春新闻综合
-http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild&amp;quot;
 #EXTINF:-1 tvg-name="安顺新闻" group-title="07-新闻财经",安顺新闻
 http://ls.qingting.fm/live/5022203/64k.m3u8
+#EXTINF:-1 tvg-name="珲春新闻综合" group-title="07-新闻财经",珲春新闻综合
+http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild&amp;quot;
 #EXTINF:-1 tvg-name="靖江新闻综合" group-title="07-新闻财经",靖江新闻综合
 http://ls.qingting.fm/live/23797.m3u8
 #EXTINF:-1 tvg-name="灌阳新闻综合" group-title="07-新闻财经",灌阳新闻综合
@@ -388,46 +390,46 @@ http://ls.qingting.fm/live/1737.m3u8
 https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d217bd6cf85c93e3b47b96504cd2dc1c&txTime=18e6ff29019
 #EXTINF:-1 tvg-name="江夏新闻综合" group-title="07-新闻财经",江夏新闻综合
 http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd$LR•IPV4
-#EXTINF:-1 tvg-name="湖州新闻综合" group-title="07-新闻财经",湖州新闻综合
-http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865&fbl=#http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865&amp;fbl=
 #EXTINF:-1 tvg-name="松潘新闻综合" group-title="07-新闻财经",松潘新闻综合
 http://live.spccmc.com:90/live/spxwzh.m3u8?zsicd
-#EXTINF:-1 tvg-name="珲春新闻" group-title="07-新闻财经",珲春新闻
-http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-name="湖州新闻综合" group-title="07-新闻财经",湖州新闻综合
+http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865&fbl=#http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865&amp;fbl=
 #EXTINF:-1 tvg-name="云和新闻综合" group-title="07-新闻财经",云和新闻综合
 http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8
+#EXTINF:-1 tvg-name="珲春新闻" group-title="07-新闻财经",珲春新闻
+http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-name="第一财经" group-title="07-新闻财经",第一财经
 http://ls.qingting.fm/live/276.m3u8
-#EXTINF:-1 tvg-name="泸县新闻综合" group-title="07-新闻财经",泸县新闻综合
-http://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8
 #EXTINF:-1 tvg-name="晋城新闻" group-title="07-新闻财经",晋城新闻
 http://live.jinnews.com.cn/xwzh/playlist.m3u8
+#EXTINF:-1 tvg-name="泸县新闻综合" group-title="07-新闻财经",泸县新闻综合
+http://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8
 #EXTINF:-1 tvg-name="乌海新闻综合频道[1920*1080]" group-title="07-新闻财经",乌海新闻综合频道[1920*1080]
 http://play1-qk.nmtv.cn:80/live/1735546358166026.m3u8
 #EXTINF:-1 tvg-name="南京新闻综合" group-title="07-新闻财经",南京新闻综合
 http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
-#EXTINF:-1 tvg-name="山西经济与科技" group-title="07-新闻财经",山西经济与科技
-http://113.26.251.182:8009/hls/20/index.m3u8
 #EXTINF:-1 tvg-name="海宁新闻综合" group-title="07-新闻财经",海宁新闻综合
 http://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
+#EXTINF:-1 tvg-name="山西经济与科技" group-title="07-新闻财经",山西经济与科技
+http://113.26.251.182:8009/hls/20/index.m3u8
 #EXTINF:-1 tvg-name="广东新闻" group-title="07-新闻财经",广东新闻
 http://hmfs.f3322.net:3388/hls/15/index.m3u8
 #EXTINF:-1 tvg-name="海宁新闻综合" group-title="07-新闻财经",海宁新闻综合
 http://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8?zbid=293304&tpid=1708007815
 #EXTINF:-1 tvg-name="珲春新闻综合" group-title="07-新闻财经",珲春新闻综合
 http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild"
-#EXTINF:-1 tvg-name="珲春新闻综合" group-title="07-新闻财经",珲春新闻综合
-http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild"#http://stream8.jlntv.cn/hctv/sd/live.m3u8#http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild&quot;
 #EXTINF:-1 tvg-name="黑龙江新闻法治" group-title="07-新闻财经",黑龙江新闻法治
 http://ls.qingting.fm/live/4974/64k.m3u8
+#EXTINF:-1 tvg-name="珲春新闻综合" group-title="07-新闻财经",珲春新闻综合
+http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild"#http://stream8.jlntv.cn/hctv/sd/live.m3u8#http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild&quot;
 #EXTINF:-1 tvg-name="河北经济" group-title="07-新闻财经",河北经济
 http://ls.qingting.fm/live/4546579.m3u8
-#EXTINF:-1 tvg-name="通辽新闻综合频道[1920*1080]" group-title="07-新闻财经",通辽新闻综合频道[1920*1080]
-http://play1-qk.nmtv.cn:80/live/1735546745882037.m3u8
-#EXTINF:-1 tvg-name="诸暨新闻综合" group-title="07-新闻财经",诸暨新闻综合
-https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
 #EXTINF:-1 tvg-name="武汉一台新闻综合" group-title="07-新闻财经",武汉一台新闻综合
 http://ls.qingting.fm/live/20198/64k.m3u8
+#EXTINF:-1 tvg-name="诸暨新闻综合" group-title="07-新闻财经",诸暨新闻综合
+https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
+#EXTINF:-1 tvg-name="通辽新闻综合频道[1920*1080]" group-title="07-新闻财经",通辽新闻综合频道[1920*1080]
+http://play1-qk.nmtv.cn:80/live/1735546745882037.m3u8
 #EXTINF:-1 tvg-name="江夏新闻综合" group-title="07-新闻财经",江夏新闻综合
 http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd#http://59.175.226.142:280/gb28181/xwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 tvg-name="固镇新闻" group-title="07-新闻财经",固镇新闻
@@ -440,14 +442,16 @@ https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=6f73647cae387d01a3c213207
 http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865
 #EXTINF:-1 tvg-name="河北经济生活" group-title="07-新闻财经",河北经济生活
 http://121.19.134.70:808/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="白城新闻综合" group-title="07-新闻财经",白城新闻综合
-http://stream2.jlntv.cn/baicheng1/sd/live.m3u8
+#EXTINF:-1 tvg-name="东明新闻综合 [300秒解码通过 · 线路1]" group-title="07-新闻财经",东明新闻综合 [300秒解码通过 · 线路1]
+https://iptv-search.com/live/fav/MxkzPgPZLBK5YTmFpRLy3LRDsskqweZL/601b03ca
 #EXTINF:-1 tvg-name="福建经济" group-title="07-新闻财经",福建经济
 http://live.xmcdn.com/live/789/64.m3u8
-#EXTINF:-1 tvg-name="三都新闻综合" group-title="07-新闻财经",三都新闻综合
-http://cmsrtmp.todcy.cn/live/dcsd/7d313580bfea4e48bd72133f8c0a5206/7d313580bfea4e48bd72133f8c0a5206.m3u8
+#EXTINF:-1 tvg-name="白城新闻综合" group-title="07-新闻财经",白城新闻综合
+http://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 #EXTINF:-1 tvg-name="石阡新闻" group-title="07-新闻财经",石阡新闻
 http://cmsrtmp.todcy.cn/live/154/c6cc918d93fc47b1ad882de4c80eb496/c6cc918d93fc47b1ad882de4c80eb496.m3u8
+#EXTINF:-1 tvg-name="三都新闻综合" group-title="07-新闻财经",三都新闻综合
+http://cmsrtmp.todcy.cn/live/dcsd/7d313580bfea4e48bd72133f8c0a5206/7d313580bfea4e48bd72133f8c0a5206.m3u8
 #EXTINF:-1 tvg-name="辽源新闻综合 [Geo-blocked]" group-title="07-新闻财经",辽源新闻综合 [Geo-blocked]
 https://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8
 #EXTINF:-1 tvg-name="广东新闻" group-title="07-新闻财经",广东新闻
@@ -464,16 +468,16 @@ http://8.138.7.223/so/tool/live/20261104224246_00001.m3u8
 https://live.wjyanghu.com/live/CH1.m3u8
 #EXTINF:-1 tvg-name="辽宁经济" group-title="07-新闻财经",辽宁经济
 http://120.76.248.139/live/bfgd/4200000480.m3u8
+#EXTINF:-1 tvg-name="鞍山新闻综合" group-title="07-新闻财经",鞍山新闻综合
+http://120.76.248.139/live/bfgd/4200000274.m3u8
+#EXTINF:-1 tvg-name="广安新闻综合" group-title="07-新闻财经",广安新闻综合
+http://live1.gatv.com.cn:85/live/XWZH_HD.m3u8
 #EXTINF:-1 tvg-name="舒兰新闻综合" group-title="07-新闻财经",舒兰新闻综合
 http://stream8.jlntv.cn/shulan/sd/live.m3u8
 #EXTINF:-1 tvg-name="北京新闻广播" group-title="07-新闻财经",北京新闻广播
 http://ls.qingting.fm/live/339.m3u8
 #EXTINF:-1 tvg-name="广州新闻" group-title="07-新闻财经",广州新闻
 https://tencentplaywebsite.gztv.com/live/xinwen.m3u8?txSecret=c53d0e4d014632321a8e0efd6abecda4&txTime=193108637cb
-#EXTINF:-1 tvg-name="广安新闻综合" group-title="07-新闻财经",广安新闻综合
-http://live1.gatv.com.cn:85/live/XWZH_HD.m3u8
-#EXTINF:-1 tvg-name="鞍山新闻综合" group-title="07-新闻财经",鞍山新闻综合
-http://120.76.248.139/live/bfgd/4200000274.m3u8
 #EXTINF:-1 tvg-name="锡林郭勒盟新闻综合频道[1920*1080]" group-title="07-新闻财经",锡林郭勒盟新闻综合频道[1920*1080]
 http://play1-qk.nmtv.cn:80/live/1735546994821050.m3u8
 #EXTINF:-1 tvg-name="辽阳新闻综合" group-title="07-新闻财经",辽阳新闻综合
@@ -482,10 +486,10 @@ http://120.76.248.139/live/bfgd/4200000280.m3u8
 http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7%5B%E6%99%B4%E5%9B%AD%5D
 #EXTINF:-1 tvg-name="抚顺新闻综合" group-title="07-新闻财经",抚顺新闻综合
 http://120.76.248.139/live/bfgd/4200000275.m3u8
-#EXTINF:-1 tvg-name="金川新闻综合" group-title="07-新闻财经",金川新闻综合
-http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd#http://139.203.180.9:90/live/zhxw.m3u8
 #EXTINF:-1 tvg-name="阜新新闻综合" group-title="07-新闻财经",阜新新闻综合
 http://120.76.248.139/live/bfgd/4200000279.m3u8
+#EXTINF:-1 tvg-name="金川新闻综合" group-title="07-新闻财经",金川新闻综合
+http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd#http://139.203.180.9:90/live/zhxw.m3u8
 #EXTINF:-1 tvg-name="珲春新闻综合" group-title="07-新闻财经",珲春新闻综合
 http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild&amp;amp;quot;
 #EXTINF:-1 tvg-name="旺苍新闻综合" group-title="07-新闻财经",旺苍新闻综合
@@ -496,10 +500,10 @@ http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8$LR•IPV4
 https://ali-xwl.cztv.com:443/live/wenzhouds.m3u8
 #EXTINF:-1 tvg-name="项城新闻" group-title="07-新闻财经",项城新闻
 https://play-hsbj.vzan.com/978354/446938712125478466/live.m3u8
-#EXTINF:-1 tvg-name="天津新闻" group-title="07-新闻财经",天津新闻
-http://8.138.7.223/so/tool/live/20261205082325_00008.m3u8
 #EXTINF:-1 tvg-name="诸暨新闻综合" group-title="07-新闻财经",诸暨新闻综合
 http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed$LR•IPV4
+#EXTINF:-1 tvg-name="天津新闻" group-title="07-新闻财经",天津新闻
+http://8.138.7.223/so/tool/live/20261205082325_00008.m3u8
 #EXTINF:-1 tvg-name="北京新闻" group-title="07-新闻财经",北京新闻
 https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv9_1/index.m3u8?adapt=0&BR=audio
 #EXTINF:-1 tvg-name="萧山新闻综合" group-title="07-新闻财经",萧山新闻综合
@@ -508,10 +512,10 @@ http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed
 http://120.76.248.139/live/bfgd/4200000312.m3u8
 #EXTINF:-1 tvg-name="德兴新闻综合" group-title="07-新闻财经",德兴新闻综合
 http://218.64.164.152:5021/live_hls/2/playlist.m3u8
-#EXTINF:-1 tvg-name="东方财经" group-title="07-新闻财经",东方财经
-http://115.150.63.77:9902/tsfile/live/1042_1.m3u8
 #EXTINF:-1 tvg-name="衢江新闻综合" group-title="07-新闻财经",衢江新闻综合
 http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed$LR•IPV4
+#EXTINF:-1 tvg-name="东方财经" group-title="07-新闻财经",东方财经
+http://115.150.63.77:9902/tsfile/live/1042_1.m3u8
 #EXTINF:-1 tvg-name="海宁新闻综合" group-title="07-新闻财经",海宁新闻综合
 http://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8#https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8?zbid=293304&tpid=1708007815#https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
 #EXTINF:-1 tvg-name="苏州生活资讯" group-title="07-新闻财经",苏州生活资讯
@@ -532,10 +536,10 @@ http://lzlive.vojs.cn/5Fo8mMX/92/live.m3u8
 http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585
 #EXTINF:-1 tvg-name="衢州新闻综合频道[1920*1080]" group-title="07-新闻财经",衢州新闻综合频道[1920*1080]
 https://ali-xwl.cztv.com:443/live/quzhouds.m3u8
-#EXTINF:-1 tvg-name="白山新闻综合" group-title="07-新闻财经",白山新闻综合
-http://stream2.jlntv.cn/baishan1/sd/live.m3u8
 #EXTINF:-1 tvg-name="舟山新闻综合频道[1920*1080]" group-title="07-新闻财经",舟山新闻综合频道[1920*1080]
 https://ali-xwl.cztv.com:443/live/zhoushands.m3u8
+#EXTINF:-1 tvg-name="白山新闻综合" group-title="07-新闻财经",白山新闻综合
+http://stream2.jlntv.cn/baishan1/sd/live.m3u8
 #EXTINF:-1 tvg-name="嘉兴新闻综合频道[1920*1080]" group-title="07-新闻财经",嘉兴新闻综合频道[1920*1080]
 https://ali-xwl.cztv.com:443/live/jiaxingds.m3u8
 #EXTINF:-1 tvg-name="平湖新闻综合" group-title="07-新闻财经",平湖新闻综合
@@ -552,10 +556,10 @@ http://8.138.7.223/so/tool/live/20261205082325_00003.m3u8
 https://ali-xwl.cztv.com/live/lishuids.m3u8
 #EXTINF:-1 tvg-name="金华新闻综合" group-title="07-新闻财经",金华新闻综合
 https://ali-xwl.cztv.com/live/jinhuads.m3u8
-#EXTINF:-1 tvg-name="湘潭新闻综合 (720p)" group-title="07-新闻财经",湘潭新闻综合 (720p)
-http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="龙游新闻综合" group-title="07-新闻财经",龙游新闻综合
 http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8
+#EXTINF:-1 tvg-name="湘潭新闻综合 (720p)" group-title="07-新闻财经",湘潭新闻综合 (720p)
+http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="浙江经济生活" group-title="07-新闻财经",浙江经济生活
 http://ali-xwl.cztv.com/live/channel03720Plxw.m3u8
 #EXTINF:-1 tvg-name="宁波新闻综合" group-title="07-新闻财经",宁波新闻综合
@@ -568,14 +572,14 @@ http://103.72.172.253:8041/hls/382837277/index.m3u8
 http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-name="通化新闻 [Geo-blocked]" group-title="07-新闻财经",通化新闻 [Geo-blocked]
 https://stream2.jlntv.cn/tonghua1/sd/live.m3u8
-#EXTINF:-1 tvg-name="呼和浩特新闻综合" group-title="07-新闻财经",呼和浩特新闻综合
-http://45.192.97.170:8880/play/6394.m3u8
-#EXTINF:-1 tvg-name="绵阳新闻综合" group-title="07-新闻财经",绵阳新闻综合
-https://p2hs.vzan.com/812528776/317120615035473567/live.m3u8
 #EXTINF:-1 tvg-name="广州电视台新闻频道" group-title="07-新闻财经",广州电视台新闻频道
 https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=520177bc9dd6916a7d6fa86bdb3f8830&txTime=191b5f5b230
+#EXTINF:-1 tvg-name="绵阳新闻综合" group-title="07-新闻财经",绵阳新闻综合
+https://p2hs.vzan.com/812528776/317120615035473567/live.m3u8
 #EXTINF:-1 tvg-name="广州新闻" group-title="07-新闻财经",广州新闻
 https://tencentplaygzrb01.gztv.com/live/xinwen.m3u8
+#EXTINF:-1 tvg-name="呼和浩特新闻综合" group-title="07-新闻财经",呼和浩特新闻综合
+http://45.192.97.170:8880/play/6394.m3u8
 #EXTINF:-1 tvg-name="广州新闻" group-title="07-新闻财经",广州新闻
 http://8.138.7.223/so/tool/live/20261205081917_00004.m3u8
 #EXTINF:-1 tvg-name="福州新闻" group-title="07-新闻财经",福州新闻
@@ -624,6 +628,8 @@ https://stream2.jlntv.cn/jilin1/sd/live.m3u8
 http://120.76.248.139/live/bfgd/4200000480.m3u8$LR•IPV4
 #EXTINF:-1 tvg-name="HOY78资讯台" group-title="07-新闻财经",HOY78资讯台
 https://fast.hidns.vip/163189/hoy78
+#EXTINF:-1 tvg-name="荆门新闻综合 [60秒解码通过 · 线路1]" group-title="07-新闻财经",荆门新闻综合 [60秒解码通过 · 线路1]
+https://stream.jmtv.com.cn/xwzh/sd/live.m3u8
 #EXTINF:-1 tvg-name="葫芦岛新闻综合" group-title="07-新闻财经",葫芦岛新闻综合
 http://120.76.248.139/live/bfgd/4200000284.m3u8
 #EXTINF:-1 tvg-name="萧山新闻综合" group-title="07-新闻财经",萧山新闻综合
@@ -644,16 +650,16 @@ http://jrlive.jrntv.com/live/_definst_/jrxwzhs/playlist.m3u8?zjiangsd
 http://zjtv-wshls.homecdn.com/live/2aa50.m3u8?wsSession=a263bdc5a26cd01b57a80359-170493712215358&wsIPSercert=f56bd6194d219a5172dbed60eca6e9b0
 #EXTINF:-1 tvg-name="上虞新闻综合" group-title="07-新闻财经",上虞新闻综合
 http://8.138.7.223/so/tool/live/20261106192901_00001.m3u8
+#EXTINF:-1 tvg-name="徐州新闻综合" group-title="07-新闻财经",徐州新闻综合
+http://stream3.huaihai.tv/xwzh1t/sd/live.m3u8
 #EXTINF:-1 tvg-name="广东新闻" group-title="07-新闻财经",广东新闻
 http://183.62.8.58:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="龙游新闻综合" group-title="07-新闻财经",龙游新闻综合
 https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8
-#EXTINF:-1 tvg-name="徐州新闻综合" group-title="07-新闻财经",徐州新闻综合
-http://stream3.huaihai.tv/xwzh1t/sd/live.m3u8
-#EXTINF:-1 tvg-name="上饶新闻综合频道[1920*1080]" group-title="07-新闻财经",上饶新闻综合频道[1920*1080]
-http://hls.quklive.com/live/play-sh-21.quklive.com/1758679893354090.m3u8?auth_key=2079617060-d88f59f738b64d69b58ac542b98edc52-0-af8b48e2d891ba488c9878f25460e7e5
 #EXTINF:-1 tvg-name="北京新闻" group-title="07-新闻财经",北京新闻
 http://45.192.97.170:8880/play/1343.m3u8
+#EXTINF:-1 tvg-name="上饶新闻综合频道[1920*1080]" group-title="07-新闻财经",上饶新闻综合频道[1920*1080]
+http://hls.quklive.com/live/play-sh-21.quklive.com/1758679893354090.m3u8?auth_key=2079617060-d88f59f738b64d69b58ac542b98edc52-0-af8b48e2d891ba488c9878f25460e7e5
 #EXTINF:-1 tvg-name="滨海新闻综合" group-title="07-新闻财经",滨海新闻综合
 http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8
 #EXTINF:-1 tvg-name="萧山新闻综合" group-title="07-新闻财经",萧山新闻综合
@@ -696,10 +702,10 @@ http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8$LR•IPV4•2『线�
 http://gbds.chiznews.com:8037/live/xwzh.m3u8
 #EXTINF:-1 tvg-name="衡水新闻综合频道[1920*1080]" group-title="07-新闻财经",衡水新闻综合频道[1920*1080]
 http://hls.hsrtv.cn/live/hshstv1.m3u8
-#EXTINF:-1 tvg-name="广西新闻" group-title="07-新闻财经",广西新闻
-http://36.136.38.87:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="武汉新闻综合" group-title="07-新闻财经",武汉新闻综合
 https://livestream.hannews.com.cn/hannews/1511-hannews.m3u8?txSecret=d5f030dd267db26d2311752e7cfcea76&txTime=6B352A80
+#EXTINF:-1 tvg-name="广西新闻" group-title="07-新闻财经",广西新闻
+http://36.136.38.87:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="新闻综合" group-title="07-新闻财经",新闻综合
 https://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
 #EXTINF:-1 tvg-name="铜陵新闻综合" group-title="07-新闻财经",铜陵新闻综合
@@ -724,6 +730,8 @@ https://ali-xwl.cztv.com/live/jiaxingds.m3u8
 http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed$LR•IPV4•2『线路2』
 #EXTINF:-1 tvg-name="镇江新闻综合" group-title="07-新闻财经",镇江新闻综合
 http://cm-wshls.homecdn.com/live/2aa50.m3u8
+#EXTINF:-1 tvg-name="扬州新闻" group-title="07-新闻财经",扬州新闻
+https://yztv-wshls.yzbtv.cn/live/8bb.m3u8
 #EXTINF:-1 tvg-name="萧山新闻综合" group-title="07-新闻财经",萧山新闻综合
 https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8$LR•IPV4•3『线路2』
 #EXTINF:-1 tvg-name="鱼台新闻" group-title="07-新闻财经",鱼台新闻
@@ -746,10 +754,10 @@ http://1.94.31.214/php/qilu.php?id=dyxwzh
 http://8.138.7.223/so/tool/live/20261205081956_00010.m3u8
 #EXTINF:-1 tvg-name="广东新闻" group-title="07-新闻财经",广东新闻
 http://120.198.95.220:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="泰安经济生活频道[720*576]" group-title="07-新闻财经",泰安经济生活频道[720*576]
-https://vod2023.tajn.cn/live/tahd02.m3u8
 #EXTINF:-1 tvg-name="松原新闻综合 [Geo-blocked]" group-title="07-新闻财经",松原新闻综合 [Geo-blocked]
 https://stream2.jlntv.cn/sytv/sd/live.m3u8
+#EXTINF:-1 tvg-name="泰安经济生活频道[720*576]" group-title="07-新闻财经",泰安经济生活频道[720*576]
+https://vod2023.tajn.cn/live/tahd02.m3u8
 #EXTINF:-1 tvg-name="北京新闻" group-title="07-新闻财经",北京新闻
 http://38.75.136.137:98/gslb/dsdqpub/btv9.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="第一财经" group-title="07-新闻财经",第一财经
@@ -764,16 +772,16 @@ http://8.138.7.223/so/tool/live/20261205081917_00021.m3u8
 http://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 #EXTINF:-1 tvg-name="广东新闻" group-title="07-新闻财经",广东新闻
 http://173.208.212.130:8181/720p/gdxw.m3u8
+#EXTINF:-1 tvg-name="北京新闻" group-title="07-新闻财经",北京新闻
+http://173.208.212.130:8181/1080p/btv9.m3u8
 #EXTINF:-1 tvg-name="荆门新闻综合" group-title="07-新闻财经",荆门新闻综合
 https://jingmen-live21.cjyun.org/10101/s10101-jmnews.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-9bbdf1e961c3ba64dcd8d00f6d5dfff0
 #EXTINF:-1 tvg-name="北京新闻" group-title="07-新闻财经",北京新闻
-http://173.208.212.130:8181/1080p/btv9.m3u8
-#EXTINF:-1 tvg-name="北京新闻" group-title="07-新闻财经",北京新闻
 http://ls.qingting.fm/live/339/64k.m3u8
-#EXTINF:-1 tvg-name="江西新闻频道" group-title="07-新闻财经",江西新闻频道
-http://192.151.150.154/live/jxtv7.m3u8
 #EXTINF:-1 tvg-name="凉山新闻综合" group-title="07-新闻财经",凉山新闻综合
 http://8.138.7.223/so/tool/live/20261205081956_00006.m3u8
+#EXTINF:-1 tvg-name="江西新闻频道" group-title="07-新闻财经",江西新闻频道
+http://192.151.150.154/live/jxtv7.m3u8
 #EXTINF:-1 tvg-name="江西新闻频道" group-title="07-新闻财经",江西新闻频道
 http://198.204.228.26/live/jxtv7.m3u8
 #EXTINF:-1 tvg-name="北京财经" group-title="07-新闻财经",北京财经
@@ -782,10 +790,10 @@ http://173.208.212.130:8181/720p/btv5.m3u8
 http://192.151.150.154/live/jxtv3.m3u8
 #EXTINF:-1 tvg-name="无锡都市资讯" group-title="07-新闻财经",无锡都市资讯
 http://8.138.7.223/so/tool/live/20261205081440_00018.m3u8
-#EXTINF:-1 tvg-name="北京财经" group-title="07-新闻财经",北京财经
-http://198.204.228.26/live/btv5.m3u8
 #EXTINF:-1 tvg-name="第一财经" group-title="07-新闻财经",第一财经
 http://198.204.228.26/live/dycjhd.m3u8
+#EXTINF:-1 tvg-name="北京财经" group-title="07-新闻财经",北京财经
+http://198.204.228.26/live/btv5.m3u8
 #EXTINF:-1 tvg-name="锦州新闻综合" group-title="07-新闻财经",锦州新闻综合
 https://srs.beijihainews.com.cn/video/jinzhou1/index.m3u8
 #EXTINF:-1 tvg-name="江西新闻频道" group-title="07-新闻财经",江西新闻频道
@@ -806,6 +814,8 @@ http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8
 https://jwcdnqx.hebyun.com.cn/live/qyxwpd/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="浙江新闻频道" group-title="07-新闻财经",浙江新闻频道
 https://ali-xwl.cztv.com/live/channel07720Pnew.m3u8
+#EXTINF:-1 tvg-name="赣州新闻综合" group-title="07-新闻财经",赣州新闻综合
+https://p8.vzan.com/slowlive/951727839795873617/live.m3u8
 #EXTINF:-1 tvg-name="松原新闻综合" group-title="07-新闻财经",松原新闻综合
 http://stream2.jlntv.cn/sytv/sd/live.m3u8
 #EXTINF:-1 tvg-name="菏泽经济生活" group-title="07-新闻财经",菏泽经济生活
@@ -828,6 +838,8 @@ http://play-qk.wzrb.com.cn/live/1728463192330572.m3u8?auth_key=2044351793-fa66d1
 http://192.151.150.154/live/btv9.m3u8
 #EXTINF:-1 tvg-name="涉县新闻综合" group-title="07-新闻财经",涉县新闻综合
 https://jwcdnqx.hebyun.com.cn/live/SXTV1/1500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="镜电视新闻" group-title="07-新闻财经",镜电视新闻
+http://45.192.97.170:8880/play/1309.m3u8
 #EXTINF:-1 tvg-name="湖州新闻综合" group-title="07-新闻财经",湖州新闻综合
 https://ali-xwl.cztv.com/live/huzhouds.m3u8
 #EXTINF:-1 tvg-name="贵州经济广播" group-title="07-新闻财经",贵州经济广播
@@ -844,16 +856,18 @@ http://1.94.31.214/php/qilu.php?id=bzyxxw
 https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
 #EXTINF:-1 tvg-name="双滦新闻频道" group-title="07-新闻财经",双滦新闻频道
 https://jwcdnqx.hebyun.com.cn/live/slxw/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-name="南京经济广播" group-title="07-新闻财经",南京经济广播
-http://hls.njgb.com/live_hls/6/playlist.m3u8
 #EXTINF:-1 tvg-name="浙江经济生活" group-title="07-新闻财经",浙江经济生活
 https://ali-xwl.cztv.com/live/channel03720Pnew.m3u8
+#EXTINF:-1 tvg-name="南京经济广播" group-title="07-新闻财经",南京经济广播
+http://hls.njgb.com/live_hls/6/playlist.m3u8
 #EXTINF:-1 tvg-name="延边新闻综合" group-title="07-新闻财经",延边新闻综合
 http://stream2.jlntv.cn/jlyb/sd/live.m3u8
 #EXTINF:-1 tvg-name="江西经济生活" group-title="07-新闻财经",江西经济生活
 http://38.75.136.137:98/gslb/dsdqpub/jxtv3.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="泸县新闻综合" group-title="07-新闻财经",泸县新闻综合
 https://m3u8channel-sm.yunxya.com/nmip-media/channellive/channel100420/playlist.m3u8
+#EXTINF:-1 tvg-name="泸州新闻综合" group-title="07-新闻财经",泸州新闻综合
+https://m3u8channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8
 #EXTINF:-1 tvg-name="山西经济与科技" group-title="07-新闻财经",山西经济与科技
 http://8.138.7.223/so/tool/live/20261205081408_00019.m3u8
 #EXTINF:-1 tvg-name="衢江新闻综合" group-title="07-新闻财经",衢江新闻综合
@@ -864,6 +878,10 @@ http://zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226038/index.m3u8?servicetype
 http://120.76.248.139/live/bfgd/4200000276.m3u8
 #EXTINF:-1 tvg-name="广东经济" group-title="07-新闻财经",广东经济
 http://120.238.84.45:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="东莞新闻综合" group-title="07-新闻财经",东莞新闻综合
+https://stream.sun0769.com/dgrtv1/mp4tv1/index.m3u8
+#EXTINF:-1 tvg-name="黑龙江新闻法治" group-title="07-新闻财经",黑龙江新闻法治
+http://112.99.193.34:9901/tsfile/live/1024_1.m3u8?
 #EXTINF:-1 tvg-name="第一财经" group-title="07-新闻财经",第一财经
 http://173.208.212.130:8181/720p/dycjhd.m3u8
 #EXTINF:-1 tvg-name="菏泽经济生活" group-title="07-新闻财经",菏泽经济生活
@@ -872,6 +890,8 @@ http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8?shandd
 http://198.204.228.26/live/sntv1.m3u8
 #EXTINF:-1 tvg-name="无锡新闻综合" group-title="07-新闻财经",无锡新闻综合
 http://8.138.7.223/so/tool/live/20261205081440_00016.m3u8
+#EXTINF:-1 tvg-name="苏州新闻综合" group-title="07-新闻财经",苏州新闻综合
+http://live-auth.51kandianshi.com/szgd/csztv1.m3u8
 #EXTINF:-1 tvg-name="盘锦新闻综合" group-title="07-新闻财经",盘锦新闻综合
 http://120.76.248.139/live/bfgd/4200000283.m3u8
 #EXTINF:-1 tvg-name="清河经济综艺" group-title="07-新闻财经",清河经济综艺
@@ -904,14 +924,16 @@ http://120.76.248.139/live/bfgd/4200000076.m3u8
 http://173.208.212.130:8181/1080p/dycjhd.m3u8
 #EXTINF:-1 tvg-name="镇江新闻综合" group-title="07-新闻财经",镇江新闻综合
 http://cm-wshls.homecdn.com/live/2aa50.m3u8#http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/zjxwzh/50/20251127/index.m3u8?msisdn=2026122504024807dd250083e0475daa418408df56208f&mdspid=&spid=699067&netType=0&sid=5500469365&pid=2028597139&timestamp=20261225040248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=639731783&ParentNodeID=-99&assertID=5500469365&client_ip=218.28.233.106&SecurityKey=20261225040248&promotionId=&mvid=5102012619&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=8d5c2ba34f7ddd0eae60cd9a3f92e546
-#EXTINF:-1 tvg-name="滨海新闻综合" group-title="07-新闻财经",滨海新闻综合
-http://1.94.31.214/php/qilu.php?id=wfbhxw#http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8
 #EXTINF:-1 tvg-name="佳木斯新闻综合" group-title="07-新闻财经",佳木斯新闻综合
 https://rmplive.hljtv.com/live/jiamusi.m3u8
-#EXTINF:-1 tvg-name="四川新闻" group-title="07-新闻财经",四川新闻
-http://107.150.60.122/live/sctv4.m3u8
+#EXTINF:-1 tvg-name="滨海新闻综合" group-title="07-新闻财经",滨海新闻综合
+http://1.94.31.214/php/qilu.php?id=wfbhxw#http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8
 #EXTINF:-1 tvg-name="上海新闻HD" group-title="07-新闻财经",上海新闻HD
 http://107.150.60.122/live/shxwhd.m3u8
+#EXTINF:-1 tvg-name="四川新闻" group-title="07-新闻财经",四川新闻
+http://107.150.60.122/live/sctv4.m3u8
+#EXTINF:-1 tvg-name="经济之声" group-title="07-新闻财经",经济之声
+http://ngcdn001.cnr.cn/live/jjzs/index.m3u8
 #EXTINF:-1 tvg-name="邯郸新闻" group-title="07-新闻财经",邯郸新闻
 http://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="辽宁经济" group-title="07-新闻财经",辽宁经济
@@ -944,10 +966,12 @@ http://218.13.170.98:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
 http://120.76.248.139/live/bfgd/4200000281.m3u8
 #EXTINF:-1 tvg-name="平湖新闻综合" group-title="07-新闻财经",平湖新闻综合
 http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl
-#EXTINF:-1 tvg-name="临朐新闻综合" group-title="07-新闻财经",临朐新闻综合
-http://1.94.31.214/php/qilu.php?id=wflqxw
+#EXTINF:-1 tvg-name="象山新闻综合" group-title="07-新闻财经",象山新闻综合
+http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?fbl=
 #EXTINF:-1 tvg-name="西安新闻综合" group-title="07-新闻财经",西安新闻综合
 https://xatv-yt.xiancity.cn/live/1/index.m3u8
+#EXTINF:-1 tvg-name="临朐新闻综合" group-title="07-新闻财经",临朐新闻综合
+http://1.94.31.214/php/qilu.php?id=wflqxw
 #EXTINF:-1 tvg-name="浙江新闻频道" group-title="07-新闻财经",浙江新闻频道
 https://ali-xwl.cztv.com/live/channel071080Pnew.m3u8
 #EXTINF:-1 tvg-name="武汉新闻综合" group-title="07-新闻财经",武汉新闻综合
@@ -976,12 +1000,12 @@ https://rmplive.hljtv.com/live/haerbin.m3u8
 http://198.204.228.26/live/gdxw.m3u8
 #EXTINF:-1 tvg-name="龙游新闻综合" group-title="07-新闻财经",龙游新闻综合
 http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="三明新闻综合" group-title="07-新闻财经",三明新闻综合
+https://ls.qingting.fm/live/5022100/64k.m3u8
 #EXTINF:-1 tvg-name="武汉一台新闻综合" group-title="07-新闻财经",武汉一台新闻综合
 http://8.138.7.223/so/tool/live/20261104221830_00001.m3u8
 #EXTINF:-1 tvg-name="广安新闻综合" group-title="07-新闻财经",广安新闻综合
 http://live1.gatv.com.cn:85/live/XWZH.m3u8
-#EXTINF:-1 tvg-name="三明新闻综合" group-title="07-新闻财经",三明新闻综合
-https://ls.qingting.fm/live/5022100/64k.m3u8
 #EXTINF:-1 tvg-name="周口新闻综合" group-title="07-新闻财经",周口新闻综合
 http://45.192.97.170:8880/play/6314.m3u8
 #EXTINF:-1 tvg-name="陕西新闻资讯" group-title="07-新闻财经",陕西新闻资讯
@@ -1018,6 +1042,8 @@ http://112.27.5.218:9901/tsfile/live/1031_1.m3u8
 http://xhyx.gz.cn:1698/hls/6/index.m3u8
 #EXTINF:-1 tvg-name="山东曹县新闻" group-title="07-新闻财经",山东曹县新闻
 https://jsylivealone302.iqilu.com/live/caoxian_tv01.m3u8
+#EXTINF:-1 tvg-name="诸暨新闻综合 [60秒解码通过 · 线路1]" group-title="07-新闻财经",诸暨新闻综合 [60秒解码通过 · 线路1]
+https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="大庆新闻综合" group-title="07-新闻财经",大庆新闻综合
 https://masterpull.hljtv.com/live/4WdrZLCq.m3u8
 #EXTINF:-1 tvg-name="广州新闻频道[1280*720]" group-title="07-新闻财经",广州新闻频道[1280*720]
@@ -1028,6 +1054,8 @@ http://50.7.38.210:8072/yinews/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&t
 https://live.llxw.cn:8088/rftlive/b8786a5cba024cd0938dbd3268b058f5/b8786a5cba024cd0938dbd3268b058f5.m3u8
 #EXTINF:-1 tvg-name="江西新闻" group-title="07-新闻财经",江西新闻
 http://173.208.212.130:8181/720p/jxtv7.m3u8
+#EXTINF:-1 tvg-name="南京新闻综合 [60秒解码通过 · 线路1]" group-title="07-新闻财经",南京新闻综合 [60秒解码通过 · 线路1]
+https://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
 #EXTINF:-1 tvg-name="内蒙经济" group-title="07-新闻财经",内蒙经济
 http://8.138.7.223/so/tool/live/20261205081408_00002.m3u8
 #EXTINF:-1 tvg-name="辉南新闻综合" group-title="07-新闻财经",辉南新闻综合
@@ -1090,12 +1118,16 @@ http://zjtv-wshls.homecdn.com/live/2aa50.m3u8
 https://p2hs.vzan.com/200263/698384284379943742/live.m3u8?zbid=200263&tpid=1914190744
 #EXTINF:-1 tvg-name="萧山新闻综合" group-title="07-新闻财经",萧山新闻综合
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl
+#EXTINF:-1 tvg-name="石狮新闻综合" group-title="07-新闻财经",石狮新闻综合
+https://live-new.chinashishi.net/SSTV/sd/live.m3u8
 #EXTINF:-1 tvg-name="广州新闻" group-title="07-新闻财经",广州新闻
 http://45.192.97.170:8880/play/6381.m3u8
 #EXTINF:-1 tvg-name="河北经济" group-title="07-新闻财经",河北经济
 http://1.94.31.214/php/hebei.php?id=jjsh$LR•IPV4
 #EXTINF:-1 tvg-name="广州新闻" group-title="07-新闻财经",广州新闻
 https://tencentplaybusiness.gztv.com/live/xinwen.m3u8
+#EXTINF:-1 tvg-name="珲春新闻综合" group-title="07-新闻财经",珲春新闻综合
+http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild&quot
 #EXTINF:-1 tvg-name="广东新闻" group-title="07-新闻财经",广东新闻
 http://tv.8610000.cn:555/gdtv/gdtv.php?id=45
 #EXTINF:-1 tvg-name="陕西新闻资讯" group-title="07-新闻财经",陕西新闻资讯
@@ -1106,10 +1138,10 @@ https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8
 http://192.151.150.154/live/sntv1.m3u8
 #EXTINF:-1 tvg-name="乌海新闻综合" group-title="07-新闻财经",乌海新闻综合
 http://live.wuhainews.org.cn/xwzh/sd/live.m3u8
-#EXTINF:-1 tvg-name="云和新闻综合" group-title="07-新闻财经",云和新闻综合
-http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="诸暨新闻综合" group-title="07-新闻财经",诸暨新闻综合
 http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="云和新闻综合" group-title="07-新闻财经",云和新闻综合
+http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="来宾新闻荟萃" group-title="07-新闻财经",来宾新闻荟萃
 http://zb.gxlbamc.com:1935/live/xwhc.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="靖天资讯台" group-title="07-新闻财经",靖天资讯台
@@ -1162,6 +1194,8 @@ https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_3.m
 http://xcblive.hbcoal.com/3/sd/live.m3u8
 #EXTINF:-1 tvg-name="广东新闻" group-title="07-新闻财经",广东新闻
 http://74.91.26.218:82/live/gdxw.m3u8
+#EXTINF:-1 tvg-name="绍兴新闻综合" group-title="07-新闻财经",绍兴新闻综合
+https://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8
 #EXTINF:-1 tvg-name="广西新闻" group-title="07-新闻财经",广西新闻
 http://198.204.228.26/live/gxxw.m3u8
 #EXTINF:-1 tvg-name="嘉兴新闻综合" group-title="07-新闻财经",嘉兴新闻综合
@@ -1238,14 +1272,14 @@ http://satellitepull.cnr.cn/live/wxgdzjjjt/playlist.m3u8
 https://satellitepull.cnr.cn/live/wxybxwgb/playlist.m3u8
 #EXTINF:-1 tvg-name="新疆新闻广播" group-title="07-新闻财经",新疆新闻广播
 http://satellitepull.cnr.cn/live/wxxjxwgb/playlist.m3u8
-#EXTINF:-1 tvg-name="吉林经济广播" group-title="07-新闻财经",吉林经济广播
-https://satellitepull.cnr.cn/live/wxjljjgb/playlist.m3u8
-#EXTINF:-1 tvg-name="广东股市广播" group-title="07-新闻财经",广东股市广播
-http://satellitepull.cnr.cn/live/wxgdgsgb/playlist.m3u8
 #EXTINF:-1 tvg-name="江苏新闻广播" group-title="07-新闻财经",江苏新闻广播
 https://satellitepull.cnr.cn/live/wx32jsxwgb/playlist.m3u8
+#EXTINF:-1 tvg-name="吉林经济广播" group-title="07-新闻财经",吉林经济广播
+https://satellitepull.cnr.cn/live/wxjljjgb/playlist.m3u8
 #EXTINF:-1 tvg-name="VBS新闻" group-title="07-新闻财经",VBS新闻
 https://hami.gxdx.org/hami/1560.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1 tvg-name="广东股市广播" group-title="07-新闻财经",广东股市广播
+http://satellitepull.cnr.cn/live/wxgdgsgb/playlist.m3u8
 #EXTINF:-1 tvg-name="广东新闻" group-title="07-新闻财经",广东新闻
 http://satellitepull.cnr.cn/live/wxgdxwgb/playlist.m3u8
 #EXTINF:-1 tvg-name="福建经济" group-title="07-新闻财经",福建经济
@@ -1302,40 +1336,40 @@ http://satellitepull.cnr.cn/live/wxsdjjgb/playlist.m3u8
 http://satellitepull.cnr.cn/live/wx32gxjjgb/playlist.m3u8
 #EXTINF:-1 tvg-name="吉林经济广播" group-title="07-新闻财经",吉林经济广播
 http://satellitepull.cnr.cn/live/wxjljjgb/playlist.m3u8
-#EXTINF:-1 tvg-name="安徽经济广播" group-title="07-新闻财经",安徽经济广播
-http://satellitepull.cnr.cn/live/wxahjjgb/playlist.m3u8
 #EXTINF:-1 tvg-name="内蒙古蒙语新闻综合广播" group-title="07-新闻财经",内蒙古蒙语新闻综合广播
 http://satellitepull.cnr.cn/live/wx32nmgmygb/playlist.m3u8
 #EXTINF:-1 tvg-name="吉林新闻" group-title="07-新闻财经",吉林新闻
 http://123.207.224.130:123/jilin/jilin.php?id=jlszh
-#EXTINF:-1 tvg-name="陕西新闻广播" group-title="07-新闻财经",陕西新闻广播
-http://satellitepull.cnr.cn/live/wxsxxxwgb/playlist.m3u8
-#EXTINF:-1 tvg-name="宁夏新闻广播" group-title="07-新闻财经",宁夏新闻广播
-http://satellitepull.cnr.cn/live/wxnxxwgb/playlist.m3u8
+#EXTINF:-1 tvg-name="安徽经济广播" group-title="07-新闻财经",安徽经济广播
+http://satellitepull.cnr.cn/live/wxahjjgb/playlist.m3u8
 #EXTINF:-1 tvg-name="江西综合新闻广播" group-title="07-新闻财经",江西综合新闻广播
 http://satellitepull.cnr.cn/live/wx32jiangxxwgb/playlist.m3u8
+#EXTINF:-1 tvg-name="宁夏新闻广播" group-title="07-新闻财经",宁夏新闻广播
+http://satellitepull.cnr.cn/live/wxnxxwgb/playlist.m3u8
+#EXTINF:-1 tvg-name="陕西新闻广播" group-title="07-新闻财经",陕西新闻广播
+http://satellitepull.cnr.cn/live/wxsxxxwgb/playlist.m3u8
 #EXTINF:-1 tvg-name="云南经济广播·私家车电台" group-title="07-新闻财经",云南经济广播·私家车电台
 http://satellitepull.cnr.cn/live/wxynjjgb/playlist.m3u8
-#EXTINF:-1 tvg-name="海南新闻广播" group-title="07-新闻财经",海南新闻广播
-https://satellitepull.cnr.cn/live/wxhainxwgb/playlist.m3u8
-#EXTINF:-1 tvg-name="甘肃新闻综合广播" group-title="07-新闻财经",甘肃新闻综合广播
-http://satellitepull.cnr.cn/live/wxgsxwzhgb/playlist.m3u8
 #EXTINF:-1 tvg-name="新疆新闻广播" group-title="07-新闻财经",新疆新闻广播
 https://satellitepull.cnr.cn/live/wxxjxwgb/playlist.m3u8
 #EXTINF:-1 tvg-name="河南经济广播" group-title="07-新闻财经",河南经济广播
 https://satellitepull.cnr.cn/live/wxhnjjgb/playlist.m3u8
+#EXTINF:-1 tvg-name="海南新闻广播" group-title="07-新闻财经",海南新闻广播
+https://satellitepull.cnr.cn/live/wxhainxwgb/playlist.m3u8
+#EXTINF:-1 tvg-name="甘肃新闻综合广播" group-title="07-新闻财经",甘肃新闻综合广播
+http://satellitepull.cnr.cn/live/wxgsxwzhgb/playlist.m3u8
 #EXTINF:-1 tvg-name="江苏新闻综合广播" group-title="07-新闻财经",江苏新闻综合广播
 http://satellitepull.cnr.cn/live/wx32jsxwzhgb/playlist.m3u8
-#EXTINF:-1 tvg-name="海南新闻" group-title="07-新闻财经",海南新闻
-http://satellitepull.cnr.cn/live/wxhainxwgb/playlist.m3u8
-#EXTINF:-1 tvg-name="吉林新闻综合" group-title="07-新闻财经",吉林新闻综合
-https://satellitepull.cnr.cn/live/wxjlxwzhgb/playlist.m3u8
-#EXTINF:-1 tvg-name="「SG」亚洲新闻" group-title="07-新闻财经",「SG」亚洲新闻
-http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd
 #EXTINF:-1 tvg-name="云南新闻广播" group-title="07-新闻财经",云南新闻广播
 http://satellitepull.cnr.cn/live/wxynxwgb/playlist.m3u8
+#EXTINF:-1 tvg-name="「SG」亚洲新闻" group-title="07-新闻财经",「SG」亚洲新闻
+http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd
 #EXTINF:-1 tvg-name="广东股市广播" group-title="07-新闻财经",广东股市广播
 https://satellitepull.cnr.cn/live/wxgdgsgb/playlist.m3u8
+#EXTINF:-1 tvg-name="吉林新闻综合" group-title="07-新闻财经",吉林新闻综合
+https://satellitepull.cnr.cn/live/wxjlxwzhgb/playlist.m3u8
+#EXTINF:-1 tvg-name="海南新闻" group-title="07-新闻财经",海南新闻
+http://satellitepull.cnr.cn/live/wxhainxwgb/playlist.m3u8
 #EXTINF:-1 tvg-name="青海新闻综合广播" group-title="07-新闻财经",青海新闻综合广播
 http://satellitepull.cnr.cn/live/wx32qhwxzhgb/playlist.m3u8
 #EXTINF:-1 tvg-name="河南新闻广播" group-title="07-新闻财经",河南新闻广播
@@ -1344,22 +1378,22 @@ https://satellitepull.cnr.cn/live/wxhnxwgb/playlist.m3u8
 http://satellitepull.cnr.cn/live/wxsxxjjgb/playlist.m3u8
 #EXTINF:-1 tvg-name="青海经济广播" group-title="07-新闻财经",青海经济广播
 http://satellitepull.cnr.cn/live/wx32qhjjgb/playlist.m3u8
-#EXTINF:-1 tvg-name="宁夏新闻广播" group-title="07-新闻财经",宁夏新闻广播
-https://satellitepull.cnr.cn/live/wxnxxwgb/playlist.m3u8
 #EXTINF:-1 tvg-name="湖南经济广播" group-title="07-新闻财经",湖南经济广播
 http://satellitepull.cnr.cn/live/wx32hunjjgb/playlist.m3u8
-#EXTINF:-1 tvg-name="重庆经济广播" group-title="07-新闻财经",重庆经济广播
-http://satellitepull.cnr.cn/live/wxcqjjgb/playlist.m3u8
+#EXTINF:-1 tvg-name="宁夏新闻广播" group-title="07-新闻财经",宁夏新闻广播
+https://satellitepull.cnr.cn/live/wxnxxwgb/playlist.m3u8
 #EXTINF:-1 tvg-name="贵州经济广播" group-title="07-新闻财经",贵州经济广播
 https://satellitepull.cnr.cn/live/wx32gzjjgb/playlist.m3u8
+#EXTINF:-1 tvg-name="重庆经济广播" group-title="07-新闻财经",重庆经济广播
+http://satellitepull.cnr.cn/live/wxcqjjgb/playlist.m3u8
 #EXTINF:-1 tvg-name="河北经济广播" group-title="07-新闻财经",河北经济广播
 https://satellitepull.cnr.cn/live/wxhebjjgb/playlist.m3u8
 #EXTINF:-1 tvg-name="内蒙古新闻广播" group-title="07-新闻财经",内蒙古新闻广播
 http://satellitepull.cnr.cn/live/wx32nmghyzhxwgb/playlist.m3u8
-#EXTINF:-1 tvg-name="河南经济广播" group-title="07-新闻财经",河南经济广播
-http://satellitepull.cnr.cn/live/wxhnjjgb/playlist.m3u8
 #EXTINF:-1 tvg-name="黑龙江新闻法治" group-title="07-新闻财经",黑龙江新闻法治
 http://satellitepull.cnr.cn/live/wx32hljxwgb/playlist.m3u8
+#EXTINF:-1 tvg-name="河南经济广播" group-title="07-新闻财经",河南经济广播
+http://satellitepull.cnr.cn/live/wxhnjjgb/playlist.m3u8
 #EXTINF:-1 tvg-name="河南农村广播大象资讯台" group-title="07-新闻财经",河南农村广播大象资讯台
 http://satellitepull.cnr.cn/live/wxhnncgb/playlist.m3u8
 #EXTINF:-1 tvg-name="上海新闻广播" group-title="07-新闻财经",上海新闻广播
@@ -1416,6 +1450,8 @@ http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8?zsi
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxxw
 #EXTINF:-1 tvg-name="西安新闻综合" group-title="07-新闻财经",西安新闻综合
 http://xatv-yt.xiancity.cn/live/1/index.m3u8
+#EXTINF:-1 tvg-name="陕西新闻资讯" group-title="07-新闻财经",陕西新闻资讯
+http://38.75.136.137:98/gslb/dsdqbv/sntv1.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="荆门新闻综合" group-title="07-新闻财经",荆门新闻综合
 https://stream.jmtv.com.cn/xwzh/playlist.m3u8?_upt=3e28e7271664278691
 #EXTINF:-1 tvg-name="绍兴新闻综合" group-title="07-新闻财经",绍兴新闻综合
@@ -1556,48 +1592,48 @@ https://play1-qk.nmtv.cn/live/1735546150395017.m3u8
 https://ls.qingting.fm/live/21303/64k.m3u8
 #EXTINF:-1 tvg-name="广元新闻综合广播[960*540]" group-title="07-新闻财经",广元新闻综合广播[960*540]
 https://m3u8.channel.dzsm.com/nmip-media/channellive/channel106372/playlist.m3u8
-#EXTINF:-1 tvg-name="湖州新闻综合" group-title="07-新闻财经",湖州新闻综合
-http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865&amp;fbl=
 #EXTINF:-1 tvg-name="湘潭新闻综合" group-title="07-新闻财经",湘潭新闻综合
 http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8?zhund
+#EXTINF:-1 tvg-name="甘肃经济" group-title="07-新闻财经",甘肃经济
+https://satellitepull.cnr.cn/live/wxgshhzs/playlist.m3u8#https://hls.gstv.com.cn/49048r/10iv1j.m3u8
+#EXTINF:-1 tvg-name="湖州新闻综合" group-title="07-新闻财经",湖州新闻综合
+http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865&amp;fbl=
 #EXTINF:-1 tvg-name="辉南新闻" group-title="07-新闻财经",辉南新闻
 https://stream5.jlntv.cn/hn/sd/live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 tvg-name="东莞新闻综合" group-title="07-新闻财经",东莞新闻综合
 https://stream.sun0769.com/dgrtv1/mp4tv1_1500/index.m3u8
-#EXTINF:-1 tvg-name="甘肃经济" group-title="07-新闻财经",甘肃经济
-https://satellitepull.cnr.cn/live/wxgshhzs/playlist.m3u8#https://hls.gstv.com.cn/49048r/10iv1j.m3u8
-#EXTINF:-1 tvg-name="江夏新闻综合" group-title="07-新闻财经",江夏新闻综合
-http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd
 #EXTINF:-1 tvg-name="黄石新闻综合频道" group-title="07-新闻财经",黄石新闻综合频道
 https://huangshifb-live21.cjyun.org/10200/s10200-huangshitv01.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-881db406245fb25ab51e962f0b5b23a1
+#EXTINF:-1 tvg-name="江夏新闻综合" group-title="07-新闻财经",江夏新闻综合
+http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd
 #EXTINF:-1 tvg-name="德化新闻综合" group-title="07-新闻财经",德化新闻综合
 https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8
 #EXTINF:-1 tvg-name="第一财经" group-title="07-新闻财经",第一财经
 http://123.207.224.130:123/shanghai/caijing.php?id=dycj
+#EXTINF:-1 tvg-name="固镇新闻" group-title="07-新闻财经",固镇新闻
+http://www.guzhenm.com:7001/hls/hd-live.m3u8#http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 tvg-name="有线电视新闻" group-title="07-新闻财经",有线电视新闻
 http://cm61-10-2-143.hkcable.com.hk/live_freedirect/freehd209_h.live/playlist.m3u8
 #EXTINF:-1 tvg-name="新余新闻综合" group-title="07-新闻财经",新余新闻综合
 http://175.178.86.156:8001/hls/w_MGyzT4AuoD4I3TRAoQxjGRQwg74r0M/playlist.m3u8
-#EXTINF:-1 tvg-name="固镇新闻" group-title="07-新闻财经",固镇新闻
-http://www.guzhenm.com:7001/hls/hd-live.m3u8#http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
-#EXTINF:-1 tvg-name="安顺新闻" group-title="07-新闻财经",安顺新闻
-https://ls.qingting.fm/live/5022203/64k.m3u8
 #EXTINF:-1 tvg-name="上海点掌财经" group-title="07-新闻财经",上海点掌财经
 https://volcanopull.aniu.tv/live/aniu2/index.m3u8
-#EXTINF:-1 tvg-name="漯河新闻综合" group-title="07-新闻财经",漯河新闻综合
-https://tv1288.xyz/hntv.php?id=lh1
-#EXTINF:-1 tvg-name="有线新闻" group-title="07-新闻财经",有线新闻
-http://61.10.2.141/live_freedirect/hd110_h.live/playlist.m3u8
-#EXTINF:-1 tvg-name="江西经济生活" group-title="07-新闻财经",江西经济生活
-http://115.150.63.77:85/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="大竹新闻综合" group-title="07-新闻财经",大竹新闻综合
 https://lmt.dazhutv.cn/live1/live1.m3u8
-#EXTINF:-1 tvg-name="开封新闻综合" group-title="07-新闻财经",开封新闻综合
-http://45.192.97.170:8880/play/6301.m3u8
-#EXTINF:-1 tvg-name="江夏新闻综合" group-title="07-新闻财经",江夏新闻综合
-http://59.175.226.142:280/gb28181/xwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+#EXTINF:-1 tvg-name="漯河新闻综合" group-title="07-新闻财经",漯河新闻综合
+https://tv1288.xyz/hntv.php?id=lh1
+#EXTINF:-1 tvg-name="江西经济生活" group-title="07-新闻财经",江西经济生活
+http://115.150.63.77:85/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="安顺新闻" group-title="07-新闻财经",安顺新闻
+https://ls.qingting.fm/live/5022203/64k.m3u8
+#EXTINF:-1 tvg-name="有线新闻" group-title="07-新闻财经",有线新闻
+http://61.10.2.141/live_freedirect/hd110_h.live/playlist.m3u8
 #EXTINF:-1 tvg-name="昆山新闻综合频道" group-title="07-新闻财经",昆山新闻综合频道
 https://play-live.ksrmtzx.com/live/ks-tv.m3u8
+#EXTINF:-1 tvg-name="江夏新闻综合" group-title="07-新闻财经",江夏新闻综合
+http://59.175.226.142:280/gb28181/xwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+#EXTINF:-1 tvg-name="开封新闻综合" group-title="07-新闻财经",开封新闻综合
+http://45.192.97.170:8880/play/6301.m3u8
 #EXTINF:-1 tvg-name="英国BBC新闻 美国版" group-title="07-新闻财经",英国BBC新闻 美国版
 https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951298/hls/playlist.m3u8?ads.xumo_channelId=99951298
 #EXTINF:-1 tvg-name="济源新闻综合" group-title="07-新闻财经",济源新闻综合
@@ -1608,44 +1644,44 @@ http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8?zjiangsd
 http://amdlive.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
 #EXTINF:-1 tvg-name="赣州新闻" group-title="07-新闻财经",赣州新闻
 http://115.150.63.77:9902/tsfile/live/0001_50.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="固镇新闻" group-title="07-新闻财经",固镇新闻
+http://www.guzhenm.com:7001/hls/hd-live.m3u8
 #EXTINF:-1 tvg-name="南阳新闻综合" group-title="07-新闻财经",南阳新闻综合
 https://tv1288.xyz/hntv.php?id=ny1
 #EXTINF:-1 tvg-name="北京新闻" group-title="07-新闻财经",北京新闻
 https://brtv-radiolive.rbc.cn/alive/fm945.m3u8
-#EXTINF:-1 tvg-name="固镇新闻" group-title="07-新闻财经",固镇新闻
-http://www.guzhenm.com:7001/hls/hd-live.m3u8
-#EXTINF:-1 tvg-name="呼和浩特新闻综合频道[480*270]" group-title="07-新闻财经",呼和浩特新闻综合频道[480*270]
-https://ltech.0471tv.org.cn:8088/xwzh/xinwenzonghe.m3u8
 #EXTINF:-1 tvg-name="新闻综合" group-title="07-新闻财经",新闻综合
 https://tvfile.scjgtv.cn:443/nmip-media/channellive/channel104126/playlist.m3u8"
+#EXTINF:-1 tvg-name="呼和浩特新闻综合频道[480*270]" group-title="07-新闻财经",呼和浩特新闻综合频道[480*270]
+https://ltech.0471tv.org.cn:8088/xwzh/xinwenzonghe.m3u8
 #EXTINF:-1 tvg-name="有线新闻" group-title="07-新闻财经",有线新闻
 http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u8
 #EXTINF:-1 tvg-name="吉祥新闻" group-title="07-新闻财经",吉祥新闻
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/da805d8d77a24db8aaa62328eb6d874e/index.m3u8
-#EXTINF:-1 tvg-name="延安新闻综合频道[1280*720]" group-title="07-新闻财经",延安新闻综合频道[1280*720]
-https://srs.yanews.cn:443/video/YATV-1/index.m3u8
 #EXTINF:-1 tvg-name="北京新闻" group-title="07-新闻财经",北京新闻
 http://livebjsy.chinamcache.com/live/zb01.m3u8
-#EXTINF:-1 tvg-name="新疆石河子新闻" group-title="07-新闻财经",新疆石河子新闻
-http://124.88.144.73:1935/live/xwzh/playlist.m3u8
-#EXTINF:-1 tvg-name="canada 600新闻台" group-title="07-新闻财经",canada 600新闻台
-https://live.xinflix.com/Lshape/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="夹江新闻综合" group-title="07-新闻财经",夹江新闻综合
-http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8?zsicd
+#EXTINF:-1 tvg-name="延安新闻综合频道[1280*720]" group-title="07-新闻财经",延安新闻综合频道[1280*720]
+https://srs.yanews.cn:443/video/YATV-1/index.m3u8
 #EXTINF:-1 tvg-name="兵团八师石河子新闻综合" group-title="07-新闻财经",兵团八师石河子新闻综合
 http://124.88.144.73:1935/live/xwzh/playlist.m3u8?zxinjd
-#EXTINF:-1 tvg-name="有线新闻" group-title="07-新闻财经",有线新闻
-http://cm61-10-2-143.hkcable.com.hk/live_freedirect/hd110_h.live/playlist.m3u8
+#EXTINF:-1 tvg-name="夹江新闻综合" group-title="07-新闻财经",夹江新闻综合
+http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8?zsicd
 #EXTINF:-1 tvg-name="有线新闻" group-title="07-新闻财经",有线新闻
 http://cm61-10-2-140.hkcable.com.hk/live_freedirect/freehd209_h.live/chunklist_w135209556.m3u8
 #EXTINF:-1 tvg-name="有线新闻" group-title="07-新闻财经",有线新闻
 http://61.10.2.141:80/live_freedirect/freehd209_h.live/chunklist.m3u8
-#EXTINF:-1 tvg-name="绩溪新闻综合[1024*576]" group-title="07-新闻财经",绩溪新闻综合[1024*576]
-https://live.cnjxxw.com/hls/jxzh/playlist.m3u8
-#EXTINF:-1 tvg-name="安阳新闻综合" group-title="07-新闻财经",安阳新闻综合
-https://tv1288.xyz/hntv.php?id=ay1
+#EXTINF:-1 tvg-name="有线新闻" group-title="07-新闻财经",有线新闻
+http://cm61-10-2-143.hkcable.com.hk/live_freedirect/hd110_h.live/playlist.m3u8
+#EXTINF:-1 tvg-name="canada 600新闻台" group-title="07-新闻财经",canada 600新闻台
+https://live.xinflix.com/Lshape/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="新疆石河子新闻" group-title="07-新闻财经",新疆石河子新闻
+http://124.88.144.73:1935/live/xwzh/playlist.m3u8
 #EXTINF:-1 tvg-name="有线新闻" group-title="07-新闻财经",有线新闻
 http://cm61-10-2-143.hkcable.com.hk/live_freedirect/freehd209_h.live/chunklist_w1949275579.m3u8
+#EXTINF:-1 tvg-name="安阳新闻综合" group-title="07-新闻财经",安阳新闻综合
+https://tv1288.xyz/hntv.php?id=ay1
+#EXTINF:-1 tvg-name="绩溪新闻综合[1024*576]" group-title="07-新闻财经",绩溪新闻综合[1024*576]
+https://live.cnjxxw.com/hls/jxzh/playlist.m3u8
 #EXTINF:-1 tvg-name="兰州新闻" group-title="07-新闻财经",兰州新闻
 http://221.7.49.226:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="金寨新闻综合[1920*1080]" group-title="07-新闻财经",金寨新闻综合[1920*1080]
