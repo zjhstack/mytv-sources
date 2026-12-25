@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-# 央视卫视精选·已剔除假直播与无法播放  |  2026-12-22  |  3766 条（上一版 3692 + 六轮新 74）
+# 央视卫视精选·已剔除假直播与无法播放  |  2026-12-25  |  3979 条（上一版 3766 + 七轮新 213）
 #EXTINF:-1 tvg-name="北京卫视" group-title="",北京卫视
 http://58.54.146.106:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="兵团卫视" group-title="",兵团卫视
@@ -7532,3 +7532,429 @@ http://173.208.212.130:8181/720p/cctv5p.m3u8
 http://173.208.212.130:8181/720p/cctv4k.m3u8
 #EXTINF:-1 group-title="新源-20261222-六轮",山东卫视
 http://38.75.136.137:98/gslb/dsdqbv/sdwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="新源-20261225-七轮",东方卫视
+http://124.228.160.201:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",天津卫视
+http://180.113.167.105:60001/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",安徽卫视
+http://124.228.160.201:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",东南卫视
+http://124.228.160.201:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",广东卫视
+http://124.228.160.201:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",北京卫视
+http://124.228.160.201:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",北京卫视
+http://112.27.5.218:9901/tsfile/live/faacts/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",江苏卫视
+http://112.99.193.34:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",贵州卫视
+http://218.104.239.114:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",浙江卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",湖南卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",深圳卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",吉林卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",湖北卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",辽宁卫视
+http://45.192.97.170:8880/play/265896.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",山东卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",海南卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",湖南卫视
+http://45.192.97.170:8880/play/265893.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",江西卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",北京卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",山东卫视
+http://45.192.97.170:8880/play/265897.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",贵州卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",天津卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",黑龙江卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",云南卫视
+http://45.192.97.170:8880/play/1684.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",浙江卫视
+http://45.192.97.170:8880/play/1671.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",深圳卫视
+http://45.192.97.170:8880/play/265907.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",深圳卫视
+http://45.192.97.170:8880/play/1633.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",三沙卫视
+http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",浙江卫视
+http://45.192.97.170:8880/play/11749.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",湖南卫视
+http://38.75.136.137:98/gslb/dsdqpub/hnws4k.m3u8?auth=testpub
+#EXTINF:-1 group-title="新源-20261225-七轮",深圳卫视4K
+http://173.208.212.130:8181/1080p/szws4k.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",江苏卫视4K
+http://192.151.150.154/live/jsws4k.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",东方卫视4K
+http://173.208.212.130:8181/1080p/dfws4k.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",山东卫视4K
+http://192.151.150.154/live/sdws4k.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",💚湖南卫视
+http://218.77.84.102:85/tsfile/live/145/2001_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="新源-20261225-七轮",江西卫视
+http://118.193.115.2:9901/tsfile/live/0138_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="新源-20261225-七轮",辽宁卫视
+http://218.104.239.114:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",浙江卫视4K
+http://45.192.97.170:8880/play/6561.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",甘肃卫视
+http://119.62.24.75:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",东南卫视
+http://118.193.115.2:9901/tsfile/live/0137_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="新源-20261225-七轮",广东大湾区卫视
+http://112.92.129.96:9898/hls/8/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",北京卫视
+http://118.193.115.2:9901/tsfile/live/0122_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="新源-20261225-七轮",湖南卫视
+http://118.193.115.2:9901/tsfile/live/0128_2.m3u8?key=txiptv
+#EXTINF:-1 group-title="新源-20261225-七轮",辽宁卫视
+http://dassby.qqff.top:99/live/辽宁卫视高清/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",山东卫视4K
+http://60.13.52.236:65500/newlive/live/hls/27/live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",贵州卫视
+http://112.27.5.218:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",河南卫视4K
+http://60.13.52.236:65500/newlive/live/hls/39/live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",湖北卫视
+http://112.27.5.218:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",北京卫视
+http://39.165.39.49:85/tsfile/live/1130_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",深圳卫视4K
+http://60.13.52.236:65500/newlive/live/hls/24/live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",江苏卫视
+http://112.27.5.218:9901/tsfile/live/faacts/0127_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",山东卫视
+http://39.165.39.49:85/tsfile/live/1133_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",安徽卫视
+http://218.13.139.26:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",安徽卫视
+http://39.165.39.49:85/tsfile/live/1134_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",湖北卫视
+http://39.165.39.49:85/tsfile/live/1143_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",东南卫视
+http://39.165.39.49:85/tsfile/live/1149_1.m3u8?key=txiptv&amp;authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",安徽卫视
+http://39.165.39.49:85/tsfile/live/1134_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",江苏卫视
+http://39.165.39.49:85/tsfile/live/1129_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",东南卫视
+http://39.165.39.49:85/tsfile/live/1149_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",江苏卫视
+http://39.165.39.49:85/tsfile/live/1129_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",东方卫视
+http://39.165.39.49:85/tsfile/live/1128_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",东方卫视4K
+http://60.13.52.236:65500/newlive/live/hls/18/live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",山东卫视
+http://39.165.39.49:85/tsfile/live/1133_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",💚陕西卫视
+http://222.90.21.30:9901/hls/46/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",深圳卫视
+http://116.77.33.98:44330/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",浙江卫视
+http://116.77.33.98:44330/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",广东卫视
+http://39.165.39.49:85/tsfile/live/1131_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",山西卫视
+http://60.13.52.236:65500/newlive/live/hls/47/live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",深圳卫视
+http://39.165.39.49:85/tsfile/live/1141_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",凤凰卫视中文台
+http://116.77.33.98:44330/tsfile/live/1011_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",山东卫视
+http://116.77.33.98:44330/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",大湾区卫视
+http://mg.hmysapp.cn:177/gdtv.php?id=51
+#EXTINF:-1 group-title="新源-20261225-七轮",吉林卫视
+http://116.77.33.98:44330/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",重庆卫视
+http://116.77.33.98:44330/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",北京卫视
+http://116.77.33.98:44330/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV-梨园
+https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=de646dbfd2cde25dea1095c8b1e4318d&wsTime=1797167052
+#EXTINF:-1 group-title="新源-20261225-七轮",陕西卫视
+http://116.77.33.98:44330/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",广东卫视
+http://116.77.33.98:44330/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",湖北卫视
+http://116.77.33.98:44330/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",东方卫视
+http://116.77.33.98:44330/tsfile/live/0107_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",黑龙江卫视
+http://116.77.33.98:44330/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",安徽卫视
+http://116.77.33.98:44330/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",浙江卫视
+https://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",💚山东卫视
+http://zh.sqitv.com:888/hls/49/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",河南卫视
+http://lxajh.top/tv/hn.php?id=hnws
+#EXTINF:-1 group-title="新源-20261225-七轮",广东卫视
+http://mg.hmysapp.cn:177/gdtv.php?id=43
+#EXTINF:-1 group-title="新源-20261225-七轮",广东卫视4K
+http://go.kdsvip.top/ysp/gdws
+#EXTINF:-1 group-title="新源-20261225-七轮",山西卫视
+http://go.kdsvip.top/ysp/sxiws
+#EXTINF:-1 group-title="新源-20261225-七轮",海南卫视
+http://go.kdsvip.top/ysp/hainws
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV-4中文国际
+http://play.kankanlive.com/live/1698234936258960.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",厦门卫视
+http://go.kdsvip.top/ysp/xmws
+#EXTINF:-1 group-title="新源-20261225-七轮",重庆卫视
+http://222.169.85.8:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",吉林延边卫视
+http://183.11.239.36:808/hls/15/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",❤️河南卫视4K
+http://xn--z6ut02b.xn--qoqw77q.top/iptv.php?id=hnws
+#EXTINF:-1 group-title="新源-20261225-七轮",河北卫视
+http://go.kdsvip.top/ysp/hbws
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV-4中文国际
+http://47.97.252.137:8088/tvlive/cctv4hd.m3u8?node=3
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV-14少儿
+http://47.97.252.137:8088/daili/cctv14hd.m3u8?line=1
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV-3综艺
+http://47.97.252.137:8088/tvlive/cctv3hd.m3u8?node=3
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV风云足球
+http://47.97.252.137:8088/daili/fyzq.m3u8?line=0
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV-11戏曲
+http://47.97.252.137:8088/daili/cctv11hd.m3u8?line=1
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV-15音乐
+http://47.97.252.137:8088/daili/cctv15hd.m3u8?line=1
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV-13新闻
+http://47.97.252.137:8088/daili/cctv13hd.m3u8?line=1
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV-16奥林匹克
+http://47.97.252.137:8088/daili/cctv16hd.m3u8?line=1
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV-1综合
+http://47.97.252.137:8088/tvlive/cctv1hd.m3u8?node=10
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV4K超高清
+http://47.97.252.137:8088/daili/cctv4k.m3u8?line=0
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV-2财经
+http://47.97.252.137:8088/tvlive/cctv2hd.m3u8?node=3
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV-9纪录
+http://47.97.252.137:8088/tvlive/cctv9hd.m3u8?node=1
+#EXTINF:-1 group-title="新源-20261225-七轮",湖北卫视
+http://go.kdsvip.top/ysp/hubws
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV-12社会与法
+http://47.97.252.137:8088/daili/cctv12hd.m3u8?line=1
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV-10科教
+http://47.97.252.137:8088/tvlive/cctv10hd.m3u8?node=2
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV-5+体育赛事
+http://47.97.252.137:8088/tvlive/cctv5p.m3u8?node=2
+#EXTINF:-1 group-title="新源-20261225-七轮",澳亚卫视台
+http://218.13.139.26:9901/tsfile/live/1081_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV8K超高清
+http://47.97.252.137:8088/tvlive/cctv8k.m3u8?node=4
+#EXTINF:-1 group-title="新源-20261225-七轮",东南卫视
+http://xhyx.gz.cn:1698/hls/88/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV-8电视剧
+http://47.97.252.137:8088/tvlive/cctv8hd.m3u8?node=2
+#EXTINF:-1 group-title="新源-20261225-七轮",大湾区卫视（海外版）
+http://mg.hmysapp.cn:177/gdtv.php?id=46
+#EXTINF:-1 group-title="新源-20261225-七轮",北京卫视4K
+http://go.kdsvip.top/ysp/bjws
+#EXTINF:-1 group-title="新源-20261225-七轮",东方卫视4K
+http://go.kdsvip.top/ysp/dfws
+#EXTINF:-1 group-title="新源-20261225-七轮",浙江卫视4K
+http://go.kdsvip.top/ysp/zjws
+#EXTINF:-1 group-title="新源-20261225-七轮",河南卫视4K
+http://go.kdsvip.top/ysp/henws
+#EXTINF:-1 group-title="新源-20261225-七轮",四川卫视4K
+http://go.kdsvip.top/ysp/scws
+#EXTINF:-1 group-title="新源-20261225-七轮",山东卫视4K
+http://go.kdsvip.top/ysp/sdws
+#EXTINF:-1 group-title="新源-20261225-七轮",💚陕西卫视
+http://222.90.21.30:9901/hls/46/index.m3u8#http://112.46.105.20:8009/hls/17/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",北京卫视超
+http://120.211.62.180:8000/hls/35/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",黑龙江卫视
+http://182.150.23.74:808/hls/34/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",深圳卫视4K
+http://go.kdsvip.top/ysp/szws
+#EXTINF:-1 group-title="新源-20261225-七轮",江苏卫视4K
+http://go.kdsvip.top/ysp/jsws
+#EXTINF:-1 group-title="新源-20261225-七轮",云南卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",河北卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",四川卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",广西卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",辽宁卫视
+http://go.kdsvip.top/ysp/lnws
+#EXTINF:-1 group-title="新源-20261225-七轮",陕西卫视
+http://go.kdsvip.top/ysp/sxws
+#EXTINF:-1 group-title="新源-20261225-七轮",天津卫视
+https://piccpndks.v.kcdnvip.com/audio/tianjin_2/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",广西卫视
+https://piccpndks.v.kcdnvip.com/audio/guangxi_2/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",云南卫视
+http://173.208.212.130:8181/720p/ynwshd.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",三沙卫视
+http://hainan.lbds.us.ci/?id=5
+#EXTINF:-1 group-title="新源-20261225-七轮",CCTV-1 综合
+https://piccpndali.v.myalicdn.com/audio/cctv1_2.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",青海卫视
+https://piccpndali.v.myalicdn.com/audio/qinghai_2.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",贵州卫视
+https://piccpndali.v.myalicdn.com/audio/guizhou_2.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",山西卫视
+http://hbhyjq.ufyct.com:1088/hls/56/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",黑龙江卫视
+http://go.kdsvip.top/ysp/hljws
+#EXTINF:-1 group-title="新源-20261225-七轮",陕西卫视
+http://112.27.5.218:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",河南卫视
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",安徽卫视
+http://112.27.5.218:9901/tsfile/live/faacts/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",广东卫视
+http://112.27.5.218:9901/tsfile/live/faacts/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",鳯凰卫视资讯
+http://sg.jjg.ccwu.cc/stream/live1210.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 group-title="新源-20261225-七轮",浙江卫视4K
+http://173.208.212.130:8181/1080p/zjws4k.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",山东卫视4K
+http://173.208.212.130:8181/1080p/sdws4k.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",深圳卫视
+http://39.165.39.49:85/tsfile/live/1141_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",湖南卫视
+http://39.165.39.49:85/tsfile/live/1140_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",湖北卫视
+http://39.165.39.49:85/tsfile/live/1143_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",浙江卫视
+http://39.165.39.49:85/tsfile/live/1127_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",湖南卫视
+http://39.165.39.49:85/tsfile/live/1140_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",广东卫视
+http://39.165.39.49:85/tsfile/live/1131_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",江西卫视
+http://116.77.33.98:44330/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮",内蒙古卫视
+http://45.192.97.170:8880/play/1692.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",深圳卫视
+http://45.192.97.170:8880/play/1678.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",山西卫视
+http://45.192.97.170:8880/play/1689.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",江西卫视
+http://45.192.97.170:8880/play/1688.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",安徽卫视
+http://45.192.97.170:8880/play/1672.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",北京卫视
+http://45.192.97.170:8880/play/1673.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",山东卫视
+http://45.192.97.170:8880/play/1679.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",广东卫视
+http://45.192.97.170:8880/play/1594.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",河南卫视
+http://45.192.97.170:8880/play/1599.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",河南卫视
+http://45.192.97.170:8880/play/1682.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",山东卫视
+http://45.192.97.170:8880/play/1593.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",河北卫视
+http://45.192.97.170:8880/play/1598.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",湖北卫视
+http://45.192.97.170:8880/play/1602.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",黑龙江卫视
+http://45.192.97.170:8880/play/1607.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",陕西卫视
+http://45.192.97.170:8880/play/1595.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",陕西卫视
+http://45.192.97.170:8880/play/1687.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",北京卫视
+http://45.192.97.170:8880/play/1588.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",江苏卫视
+http://45.192.97.170:8880/play/1677.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",江西卫视
+http://45.192.97.170:8880/play/1597.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",湖南卫视
+http://45.192.97.170:8880/play/1589.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",黑龙江卫视
+http://45.192.97.170:8880/play/1691.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",浙江卫视
+http://45.192.97.170:8880/play/1600.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",深圳卫视
+http://45.192.97.170:8880/play/98365.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",广东卫视
+http://45.192.97.170:8880/play/98364.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",东方卫视
+http://45.192.97.170:8880/play/1609.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",东方卫视4K
+http://45.192.97.170:8880/play/10115.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",江苏卫视
+http://45.192.97.170:8880/play/1596.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",重庆卫视
+http://45.192.97.170:8880/play/1606.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",东方卫视
+http://45.192.97.170:8880/play/1674.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",安徽卫视
+http://45.192.97.170:8880/play/1592.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",东南卫视
+http://45.192.97.170:8880/play/1603.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",天津卫视
+http://45.192.97.170:8880/play/1591.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",吉林卫视
+http://45.192.97.170:8880/play/1608.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",河北卫视
+http://45.192.97.170:8880/play/265905.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",广东卫视
+http://45.192.97.170:8880/play/1632.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",贵州卫视
+http://45.192.97.170:8880/play/265888.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",安徽卫视
+http://45.192.97.170:8880/play/1628.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",广西卫视
+http://45.192.97.170:8880/play/265887.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",湖北卫视
+http://45.192.97.170:8880/play/1629.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",湖北卫视
+http://45.192.97.170:8880/play/1685.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",东南卫视
+http://45.192.97.170:8880/play/1643.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",浙江卫视
+http://45.192.97.170:8880/play/1639.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",东方卫视
+http://45.192.97.170:8880/play/1641.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",四川卫视
+http://45.192.97.170:8880/play/1638.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",北京卫视
+http://45.192.97.170:8880/play/1642.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",重庆卫视
+http://45.192.97.170:8880/play/1640.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",贵州卫视
+http://45.192.97.170:8880/play/1635.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",吉林卫视
+http://45.192.97.170:8880/play/98099.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",安徽卫视
+http://45.192.97.170:8880/play/98102.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",湖南卫视
+http://45.192.97.170:8880/play/98110.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",山东卫视
+http://45.192.97.170:8880/play/98103.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",大湾区卫视
+https://tv.ygo233.top/relay/gdtv-51.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",大湾区卫视
+https://tv.ygo233.top/relay/gdtv-46.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",北京卫视
+http://45.192.97.170:8880/play/98098.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",四川卫视4K
+http://173.208.212.130:8181/720p/scwshd.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮",卫视电影台
+https://tvbox.catvod.com/aliiptv/live/xkws.m3u8?h=2d40861ba19d09a657ef64afe0a8564f&e=1798179059

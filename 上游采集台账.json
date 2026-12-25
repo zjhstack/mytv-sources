@@ -377,5 +377,143 @@
       "parsed": 440,
       "local_file": "live\\tao-live.m3u"
     }
-  ]
+  ],
+  "harvest-20261222b": {
+    "时间": "2026-12-22",
+    "来源": "harvest-20261222b（qist/tvbox、gaotianliuyun/gao、libretv-source-list、up-* 重拉）",
+    "候选": 23,
+    "可播": 13,
+    "新增站点": [
+      {
+        "name": "玉兔资源",
+        "api": "https://apiyutu.com/api.php/provide/vod/at/xml/",
+        "ms": "908",
+        "source": "vod-qist-9918.json"
+      },
+      {
+        "name": "黄AV",
+        "api": "https://www.pgxdy.com/api/xml.php",
+        "ms": "1056",
+        "source": "vod-qist-9918.json"
+      },
+      {
+        "name": "白嫖",
+        "api": "https://www.kxgav.com/api/xml.php",
+        "ms": "1333",
+        "source": "vod-qist-9918.json"
+      },
+      {
+        "name": "紅牛資源",
+        "api": "http://hongniuzy2.com/api.php/provide/vod/from/hnm3u8",
+        "ms": "1808",
+        "source": "vod-libretv-haojun.json"
+      },
+      {
+        "name": "艾旦影视",
+        "api": "http://lovedan.net/api.php/provide/vod",
+        "ms": "1831",
+        "source": "vod-libretv-haojun.json"
+      },
+      {
+        "name": "非凡┃采集",
+        "api": "https://api.ffzyapi.com/api.php/provide/vod/at/xml/",
+        "ms": "2621",
+        "source": "vod-qist-0821.json"
+      },
+      {
+        "name": "影视 • 星光4K[直连]",
+        "api": "https://xkykmovie.com/api/maccms",
+        "ms": "2897",
+        "source": "vod-qist-dianshi.json"
+      },
+      {
+        "name": "美少女",
+        "api": "https://www.msnii.com/api/xml.php",
+        "ms": "2986",
+        "source": "vod-qist-9918.json"
+      },
+      {
+        "name": "优质资源",
+        "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+        "ms": "3581",
+        "source": "vod-libretv-haojun.json"
+      },
+      {
+        "name": "淫水机",
+        "api": "https://www.xrbsp.com/api/xml.php",
+        "ms": "3988",
+        "source": "vod-qist-9918.json"
+      },
+      {
+        "name": "暴風┃采集",
+        "api": "https://apibfzy.com/api.php/provide/vod/",
+        "ms": "4382",
+        "source": "vod-qist-0821.json"
+      },
+      {
+        "name": "🎬暴风资源",
+        "api": "https://bfzy2.tv/api.php/provide/vod",
+        "ms": "4821",
+        "source": "vod-libretv-haojun.json"
+      },
+      {
+        "name": "量子",
+        "api": "https://lzzyapi.com/api.php/provide/vod",
+        "ms": "6580",
+        "source": "vod-qist-0825.json"
+      }
+    ]
+  },
+  "harvest-20261222c": {
+    "时间": "2026-12-22",
+    "来源": "harvest-20261222c（GitHub 最近更新仓库：jovian-zhibai/tvbox-sync-config、fniks/tvbox-config、xutaocn/tvbox-config、Xboy1101/tvbox-config、deli6250/tvbox-config、cyccdma-jim/cinema-config 等）",
+    "候选": 302,
+    "可播": 4,
+    "新增站点": [
+      {
+        "name": "优质资源┃刺桐",
+        "api": "https://api.yyzy-tv.vip/inc/api_mac10_all.php",
+        "ms": "2199",
+        "source": "vod-jovian-zhibai-tvbox-sync-config__output_单仓聚合.json"
+      },
+      {
+        "name": "最大资源┃刺桐",
+        "api": "https://api.zuidapi.com/api.php/provide/vod/from/zuidam3u8/",
+        "ms": "2309",
+        "source": "vod-jovian-zhibai-tvbox-sync-config__output_单仓聚合.json"
+      },
+      {
+        "name": "🅱️非凡影集",
+        "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/",
+        "ms": "3051",
+        "source": "vod-jovian-zhibai-tvbox-sync-config__output_单仓聚合.json"
+      },
+      {
+        "name": "量子┃采集",
+        "api": "https://lzzyapi.com/api.php/provide/vod/at/xml/",
+        "ms": "4377",
+        "source": "vod-fniks-tvbox-config__dist_tvbox.json"
+      }
+    ]
+  },
+  "harvest-20261225": {
+    "时间": "2026-12-25",
+    "来源": "harvest-20261225（GitHub 最近更新仓库：jovian-zhibai/tvbox-sync-config、fniks/tvbox-config、xutaocn/tvbox-config、Xboy1101/tvbox-config、deli6250/tvbox-config、cyccdma-jim/cinema-config 等）",
+    "候选": 4188,
+    "可播": 2,
+    "新增站点": [
+      {
+        "name": "新4K 影视",
+        "api": "http://cmsyun2.qijiyun.vip/api.php/provide/vod/",
+        "ms": "1098",
+        "source": "vod-joker-cold_HK-IPTV__COLD_OK.json"
+      },
+      {
+        "name": "淘片资源",
+        "api": "https://taopianapi.com/cjapi/sda/vod/xml",
+        "ms": "2882",
+        "source": "vod-joker-cold_HK-IPTV__COLD_OK.json"
+      }
+    ]
+  }
 }

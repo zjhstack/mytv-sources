@@ -7186,6 +7186,26 @@
       "quickSearch": "1",
       "filterable": "1",
       "playerType": "2"
+    },
+    {
+      "key": "s167",
+      "name": "新4K 影视",
+      "type": "1",
+      "api": "http://cmsyun2.qijiyun.vip/api.php/provide/vod/",
+      "searchable": "1",
+      "quickSearch": "1",
+      "filterable": "1",
+      "playerType": "2"
+    },
+    {
+      "key": "s168",
+      "name": "淘片资源",
+      "type": "1",
+      "api": "https://taopianapi.com/cjapi/sda/vod/xml",
+      "searchable": "1",
+      "quickSearch": "1",
+      "filterable": "1",
+      "playerType": "2"
     }
   ]
 }
