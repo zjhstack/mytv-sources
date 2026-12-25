@@ -1,0 +1,104 @@
+#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
+# MediaTV 直播分类 · 13-综艺娱乐 · 51 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
+#EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
+http://218.77.84.102:85/tsfile/live/151/2007_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="广东综艺(4k)" group-title="13-综艺娱乐",广东综艺(4k)
+http://183.11.239.36:808/hls/9/index.m3u8
+#EXTINF:-1 tvg-name="IPTV3综艺" group-title="13-综艺娱乐",IPTV3综艺
+http://60.13.52.236:65500/newlive/live/hls/3/live.m3u8
+#EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
+http://218.77.84.102:85/tsfile/live/151/2007_1.m3u8?key=txiptv$湖南/永州/电信
+#EXTINF:-1 tvg-name="山东综艺" group-title="13-综艺娱乐",山东综艺
+http://223.78.65.165:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="山东综艺" group-title="13-综艺娱乐",山东综艺
+http://58.57.40.22:9901/tsfile/live/1021_1.m3u8
+#EXTINF:-1 tvg-name="湖州文化娱乐" group-title="13-综艺娱乐",湖州文化娱乐
+http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887&amp;fbl=
+#EXTINF:-1 tvg-name="湖州文化娱乐" group-title="13-综艺娱乐",湖州文化娱乐
+http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887
+#EXTINF:-1 tvg-name="内蒙古文体娱乐" group-title="13-综艺娱乐",内蒙古文体娱乐
+http://play1-qk.nmtv.cn/live/1769652136365000.m3u8
+#EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
+https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNYLMPP360.m3u8
+#EXTINF:-1 tvg-name="云南娱乐" group-title="13-综艺娱乐",云南娱乐
+https://hwapi.yntv.net/62hdvf/q9vs1b.m3u8
+#EXTINF:-1 tvg-name="苏州娱乐" group-title="13-综艺娱乐",苏州娱乐
+https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
+#EXTINF:-1 tvg-name="无锡娱乐" group-title="13-综艺娱乐",无锡娱乐
+http://8.138.7.223/so/tool/live/20261205081440_00017.m3u8
+#EXTINF:-1 tvg-name="广西综艺" group-title="13-综艺娱乐",广西综艺
+http://36.136.38.87:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="吉林综艺文化" group-title="13-综艺娱乐",吉林综艺文化
+http://192.151.150.154/live/jlfz.m3u8
+#EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
+http://192.151.150.154/live/hnyl.m3u8
+#EXTINF:-1 tvg-name="吉林综艺文化" group-title="13-综艺娱乐",吉林综艺文化
+http://173.208.212.130:8181/720p/jlfz.m3u8
+#EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
+http://192.151.150.154/live/hnyla.m3u8
+#EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
+http://38.75.136.137:98/gslb/dsdqbv/hnyl.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="吉林综艺文化" group-title="13-综艺娱乐",吉林综艺文化
+http://107.150.60.122/live/jlfz.m3u8
+#EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
+http://173.208.212.130:8181/720p/hnyl.m3u8
+#EXTINF:-1 tvg-name="一年一度喜剧大赛" group-title="13-综艺娱乐",一年一度喜剧大赛
+https://alicoccdncmnet-hd.inter.71edge.com/tslive/l1/c51_lb_728_300_t10/S2SosBg_68g057-zBj7nmfrgs91iP37_pf6vxKx85ogguLIU3CU8SW_Y7H-1PHvyi99Ii2JFYijxYOei6iZner8QzyvFSNdDHH4HKjClgQKWGTbBdcHKOCHdsU3b1N-BrKiw3S7j3SCX6dyCTs7rcy64zcIPximAOEVgehMq3yBKfCmtJcbxGNJTLBalpWxFnS9TqEPfTjxnpz6YXBKxsqktgAuvSZh0YMwgtqXXpGW4Acf6eDoCMetaXupxvOjeXiYwJ8PWE2EHCz8E5RUSVIkgzqdr0H_UCDMLBgDOxh9Fx5wQklSuDVjds1N736MIdknpyHFEh4FV_aYUv-nsSA/1dd9185f7c7a34c902ab9b23bf6e849c8/c51_lb_728_300_t10.m3u8?key=0baa5db205ac0d2962788b935d5dc8a5c&dis_t=1752408293&random=1&rand_hash=0&uuid=6f1d53dc-6873a0e5-454&qdpv=3&qd_bid=1&qd_sft=0&pv=0.1&cpt=0
+#EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
+http://192.187.124.34:81/live/hnyla.m3u8
+#EXTINF:-1 tvg-name="湖州文化娱乐" group-title="13-综艺娱乐",湖州文化娱乐
+https://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887
+#EXTINF:-1 tvg-name="吉林综艺文化" group-title="13-综艺娱乐",吉林综艺文化
+http://198.204.228.26/live/jlfz.m3u8
+#EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
+http://107.150.60.122/live/hnyla.m3u8
+#EXTINF:-1 tvg-name="邵氏喜剧" group-title="13-综艺娱乐",邵氏喜剧
+http://107.150.60.122/live/lbssxj.m3u8
+#EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
+http://38.75.136.137:98/gslb/dsdqbv/hnyla.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="八大娱乐" group-title="13-综艺娱乐",八大娱乐
+https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8
+#EXTINF:-1 tvg-name="邵氏喜剧" group-title="13-综艺娱乐",邵氏喜剧
+http://173.208.234.146/live/ssxj.m3u8
+#EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
+http://107.150.60.122/live/hnyl.m3u8
+#EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
+http://198.204.228.26/live/hnyl.m3u8
+#EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
+http://173.208.212.130:8181/1080p/hnyl.m3u8
+#EXTINF:-1 tvg-name="吉林综艺文化" group-title="13-综艺娱乐",吉林综艺文化
+http://173.208.212.130:8181/1080p/jlfz.m3u8
+#EXTINF:-1 tvg-name="邵氏喜剧" group-title="13-综艺娱乐",邵氏喜剧
+http://38.75.136.137:98/gslb/dsdqpub/lbssxj.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="安徽综艺" group-title="13-综艺娱乐",安徽综艺
+http://112.27.5.218:9901/tsfile/live/1006_1.m3u8
+#EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnyla
+#EXTINF:-1 tvg-name="邵氏喜剧" group-title="13-综艺娱乐",邵氏喜剧
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbssxj
+#EXTINF:-1 tvg-name="山东综艺" group-title="13-综艺娱乐",山东综艺
+http://144.123.165.186:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
+http://173.208.212.130:8181/720p/hnyla.m3u8
+#EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
+http://38.75.136.137:98/gslb/dsdqpub/hnyla.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
+http://198.204.228.26/live/hnyla.m3u8
+#EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
+http://38.75.136.137:98/gslb/dsdqpub/hnyl.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="湖南娱乐" group-title="13-综艺娱乐",湖南娱乐
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnyl
+#EXTINF:-1 tvg-name="石家庄文化娱乐" group-title="13-综艺娱乐",石家庄文化娱乐
+https://live.sjzntv.cn/rftlive/849ad206f7744df093416f1f546d370a/849ad206f7744df093416f1f546d370a.m3u8
+#EXTINF:-1 tvg-name="滨海综艺" group-title="13-综艺娱乐",滨海综艺
+http://traffic.jbh.tjbh.com/live/bhtv20/playlist.m3u8
+#EXTINF:-1 tvg-name="湖州文化娱乐" group-title="13-综艺娱乐",湖州文化娱乐
+http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887&amp;amp;fbl=
+#EXTINF:-1 tvg-name="滨海综艺" group-title="13-综艺娱乐",滨海综艺
+https://traffic.jbh.tjbh.com/live/bhtv20/playlist.m3u8
+#EXTINF:-1 tvg-name="靖天娱乐" group-title="13-综艺娱乐",靖天娱乐
+https://hrtv.118138.xyz/hr/6Z2W5aSp5aix5LmQ.m3u8
+#EXTINF:-1 tvg-name="邵氏喜剧" group-title="13-综艺娱乐",邵氏喜剧
+http://192.151.150.154/live/lbssxj.m3u8
+#EXTINF:-1 tvg-name="湖州文化娱乐" group-title="13-综艺娱乐",湖州文化娱乐
+http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887&fbl=

@@ -1,0 +1,128 @@
+#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
+# MediaTV 直播分类 · 06-纪录人文 · 63 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
+#EXTINF:-1 tvg-name="纪实科教" group-title="06-纪录人文",纪实科教
+http://120.76.248.139/live/bfgd/4200000113.m3u8
+#EXTINF:-1 tvg-name="世界地理" group-title="06-纪录人文",世界地理
+http://120.76.248.139/live/bfgd/4200000177.m3u8
+#EXTINF:-1 tvg-name="北京纪实8K" group-title="06-纪录人文",北京纪实8K
+http://112.92.129.96:9898/hls/50/index.m3u8
+#EXTINF:-1 tvg-name="全纪实" group-title="06-纪录人文",全纪实
+http://39.165.39.49:85/tsfile/live/1126_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="世界地理" group-title="06-纪录人文",世界地理
+http://120.196.235.42:9901/tsfile/live/1095_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="上海纪实" group-title="06-纪录人文",上海纪实
+http://120.196.235.42:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="世界地理" group-title="06-纪录人文",世界地理
+http://120.198.84.146:9901/tsfile/live/1099_1.m3u8
+#EXTINF:-1 tvg-name="全纪实" group-title="06-纪录人文",全纪实
+http://223.78.65.165:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="之江纪录" group-title="06-纪录人文",之江纪录
+http://ali-xwl.cztv.com/live/channel121080Plxw.m3u8
+#EXTINF:-1 tvg-name="文旅纪录" group-title="06-纪录人文",文旅纪录
+https://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8
+#EXTINF:-1 tvg-name="北京纪实科教" group-title="06-纪录人文",北京纪实科教
+http://120.198.86.186:9901/tsfile/live/1103_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="之江纪录" group-title="06-纪录人文",之江纪录
+http://ali-xwl.cztv.com/live/channel121080Pnew.m3u8
+#EXTINF:-1 tvg-name="全纪实" group-title="06-纪录人文",全纪实
+http://115.150.63.77:9902/tsfile/live/0001_44.m3u8
+#EXTINF:-1 tvg-name="世界地理" group-title="06-纪录人文",世界地理
+http://111.61.236.247:9081/hls/62/index.m3u8
+#EXTINF:-1 tvg-name="南京文旅纪录" group-title="06-纪录人文",南京文旅纪录
+http://nklive.nbs.cn/hls/9b2005c4-046c-422f-ba45-e6adc4f4de07/index.m3u8
+#EXTINF:-1 tvg-name="CC V-9 纪录" group-title="06-纪录人文",CC V-9 纪录
+http://45.192.97.170:8880/play/265875.m3u8
+#EXTINF:-1 tvg-name="北京纪实科教" group-title="06-纪录人文",北京纪实科教
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJINGJS-HQ/G_BEIJINGJS-HQ.m3u8
+#EXTINF:-1 tvg-name="世界地理" group-title="06-纪录人文",世界地理
+http://120.198.84.146:9901/tsfile/live/1099_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="求索纪录" group-title="06-纪录人文",求索纪录
+http://120.198.84.146:9901/tsfile/live/1097_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="纪录片" group-title="06-纪录人文",纪录片
+http://mg.hmysapp.cn:177/gdtv.php?id=94
+#EXTINF:-1 tvg-name="浙江之江纪录[1920*1080]" group-title="06-纪录人文",浙江之江纪录[1920*1080]
+https://ali-xwl.cztv.com/live/channel121080Plxw.m3u8
+#EXTINF:-1 tvg-name="吉林纪录片" group-title="06-纪录人文",吉林纪录片
+http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/da805d8d77a24db8aaa62328eb6d874e/index.m3u8
+#EXTINF:-1 tvg-name="RT Documentary（英语纪录）" group-title="06-纪录人文",RT Documentary（英语纪录）
+https://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m3u8
+#EXTINF:-1 tvg-name="纪录片" group-title="06-纪录人文",纪录片
+http://120.76.248.139/live/bfgd/4200000615.m3u8
+#EXTINF:-1 tvg-name="CG  -纪录" group-title="06-纪录人文",CG  -纪录
+http://45.192.97.170:8880/play/1850.m3u8
+#EXTINF:-1 tvg-name="纪录片" group-title="06-纪录人文",纪录片
+http://120.76.248.139/live/bfgd/4200000287.m3u8
+#EXTINF:-1 tvg-name="之江纪录" group-title="06-纪录人文",之江纪录
+http://8.138.7.223/so/tool/live/20261205081440_00002.m3u8
+#EXTINF:-1 tvg-name="纪录片" group-title="06-纪录人文",纪录片
+http://120.76.248.139/live/bfgd/4200000286.m3u8
+#EXTINF:-1 tvg-name="发现之旅" group-title="06-纪录人文",发现之旅
+http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="纪录片" group-title="06-纪录人文",纪录片
+http://120.76.248.139/live/bfgd/4200000288.m3u8
+#EXTINF:-1 tvg-name="北京纪实科教" group-title="06-纪录人文",北京纪实科教
+http://38.75.136.137:98/gslb/dsdqpub/btv3.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="求索纪录" group-title="06-纪录人文",求索纪录
+http://173.208.212.130:8181/1080p/qsjl.m3u8
+#EXTINF:-1 tvg-name="求索纪录" group-title="06-纪录人文",求索纪录
+http://173.208.212.130:8181/720p/qsjl.m3u8
+#EXTINF:-1 tvg-name="世界地理" group-title="06-纪录人文",世界地理
+http://173.208.212.130:8181/720p/sjdl.m3u8
+#EXTINF:-1 tvg-name="世界地理" group-title="06-纪录人文",世界地理
+http://192.151.150.154/live/sjdl.m3u8
+#EXTINF:-1 tvg-name="北京纪实科教" group-title="06-纪录人文",北京纪实科教
+http://107.150.60.122/live/btv3.m3u8
+#EXTINF:-1 tvg-name="北京纪实科教" group-title="06-纪录人文",北京纪实科教
+http://192.151.150.154/live/btv3.m3u8
+#EXTINF:-1 tvg-name="中央新影-发现之旅" group-title="06-纪录人文",中央新影-发现之旅
+http://192.151.150.154/live/fxzl.m3u8
+#EXTINF:-1 tvg-name="北京纪实科教" group-title="06-纪录人文",北京纪实科教
+http://198.204.228.26/live/btv3.m3u8
+#EXTINF:-1 tvg-name="北京纪实8K" group-title="06-纪录人文",北京纪实8K
+http://173.208.212.130:8181/1080p/btv3.m3u8
+#EXTINF:-1 tvg-name="北京纪实科教" group-title="06-纪录人文",北京纪实科教
+http://173.208.212.130:8181/720p/btv3.m3u8
+#EXTINF:-1 tvg-name="探索纪录" group-title="06-纪录人文",探索纪录
+http://107.150.60.122/live/hstsjl.m3u8
+#EXTINF:-1 tvg-name="浙江之江纪录" group-title="06-纪录人文",浙江之江纪录
+https://ali-xwl.cztv.com/live/channel121080Pnew.m3u8
+#EXTINF:-1 tvg-name="求索纪录" group-title="06-纪录人文",求索纪录
+http://192.151.150.154/live/qsjl.m3u8
+#EXTINF:-1 tvg-name="北京纪实科教" group-title="06-纪录人文",北京纪实科教
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv3
+#EXTINF:-1 tvg-name="中央新影-发现之旅" group-title="06-纪录人文",中央新影-发现之旅
+http://107.150.60.122/live/fxzl.m3u8
+#EXTINF:-1 tvg-name="发现之旅" group-title="06-纪录人文",发现之旅
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fxzl
+#EXTINF:-1 tvg-name="中央新影-发现之旅" group-title="06-纪录人文",中央新影-发现之旅
+http://120.76.248.139/live/bfgd/4200000151.m3u8
+#EXTINF:-1 tvg-name="浙江之江纪录" group-title="06-纪录人文",浙江之江纪录
+https://ali-xwl.cztv.com/live/channel12720Pnew.m3u8
+#EXTINF:-1 tvg-name="世界地理" group-title="06-纪录人文",世界地理
+http://120.238.84.45:9901/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="探索纪录" group-title="06-纪录人文",探索纪录
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hstsjl
+#EXTINF:-1 tvg-name="北京纪实科教" group-title="06-纪录人文",北京纪实科教
+https://wstvcpudali.v.myalicdn.com/wstvcpud/udrmbtv3_1/index.m3u8?adapt=0&BR=audio
+#EXTINF:-1 tvg-name="求索纪录" group-title="06-纪录人文",求索纪录
+http://198.204.228.26/live/qsjl.m3u8
+#EXTINF:-1 tvg-name="世界地理" group-title="06-纪录人文",世界地理
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sjdl
+#EXTINF:-1 tvg-name="世界地理" group-title="06-纪录人文",世界地理
+http://173.208.212.130:8181/1080p/sjdl.m3u8
+#EXTINF:-1 tvg-name="中央新影-发现之旅" group-title="06-纪录人文",中央新影-发现之旅
+http://198.204.228.26/live/fxzl.m3u8
+#EXTINF:-1 tvg-name="世界地理" group-title="06-纪录人文",世界地理
+http://47.97.252.137:8088/daili/sjdl.m3u8?line=0
+#EXTINF:-1 tvg-name="CNA Originals 亚洲纪实" group-title="06-纪录人文",CNA Originals 亚洲纪实
+https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist480p.m3u8
+#EXTINF:-1 tvg-name="求索纪录" group-title="06-纪录人文",求索纪录
+http://107.150.60.122/live/qsjl.m3u8
+#EXTINF:-1 tvg-name="求索纪录" group-title="06-纪录人文",求索纪录
+http://192.187.124.34:81/live/qsjl.m3u8
+#EXTINF:-1 tvg-name="探索纪录" group-title="06-纪录人文",探索纪录
+http://192.187.124.34:81/live/hstsjl.m3u8
+#EXTINF:-1 tvg-name="求索纪录" group-title="06-纪录人文",求索纪录
+http://38.75.136.137:98/gslb/dsdqbv/qsjl.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="求索纪录" group-title="06-纪录人文",求索纪录
+http://38.75.136.137:98/gslb/dsdqpub/qsjl.m3u8?auth=testpub
