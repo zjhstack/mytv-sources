@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-# 直播源-极速 | 7839 条 | 2026-12-25 | 分档标准：≤1000ms
+# 直播源-极速 | 8695 条 | 2026-12-25 | 分档标准：≤1000ms
 #EXTINF:-1 tvg-name="北京卫视" group-title="",北京卫视
 http://58.54.146.106:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="兵团卫视" group-title="",兵团卫视
@@ -15678,3 +15678,1715 @@ https://live.yang-1989.eu.org/bilibili/3854052
 https://tvbox.catvod.com/aliiptv/live/xkws.m3u8?h=2d40861ba19d09a657ef64afe0a8564f&e=1798179059
 #EXTINF:-1 group-title="新源-20261225-七轮",達文西频道
 http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003/live1264.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补",阳信新闻综合
+http://1.94.31.214/php/qilu.php?id=bzyxxw
+#EXTINF:-1 group-title="新源-20261225-七轮补",平度生活服务
+http://1.94.31.214/php/qilu.php?id=qdpdsh
+#EXTINF:-1 group-title="新源-20261225-七轮补",冠县综合
+http://1.94.31.214/php/qilu.php?id=lcgxzh
+#EXTINF:-1 group-title="新源-20261225-七轮补",襄阳综合
+https://34911-live.hlsplay.aodianyun.com/tv_radio_34911/tv_channel_3061.m3u8?auth_key=3341354210-0-0-4403765caf30b3f24398caae8cc1ee03&extra_key=DeVbGSYOjU7oY8lOhisEqr9ImbBmVd2S0MugLW2nelye1SWEiIjP05u1iYtQ64Kaa_WvZE_yLBl7m5glSEJRGNGOEGm113cFI3BFTB11v9NLOv5WvVwoFqdX09Fq-TgXlw1j-wsGQGVQiBKJ2KFfw4I0k-TSFAJ-z5jXE80lO3s
+#EXTINF:-1 group-title="新源-20261225-七轮补",潍坊影视综艺
+http://1.94.31.214/php/qilu.php?id=wfyswy
+#EXTINF:-1 group-title="新源-20261225-七轮补",利津综合
+http://1.94.31.214/php/qilu.php?id=dyljzh
+#EXTINF:-1 group-title="新源-20261225-七轮补",崂山TV
+http://1.94.31.214/php/qilu.php?id=qdls
+#EXTINF:-1 group-title="新源-20261225-七轮补",利津文化生活
+http://1.94.31.214/php/qilu.php?id=dyljwh
+#EXTINF:-1 group-title="新源-20261225-七轮补",章丘综合
+http://1.94.31.214/php/qilu.php?id=jnzqzh
+#EXTINF:-1 group-title="新源-20261225-七轮补",CC V-5体育
+http://173.208.212.130:8181/1080p/cctv5.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补",普格综合频道
+http://171.215.30.43:8086/0.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",1429 - Asi es mi Pueblo TV
+https://edge.enhdtv.com/asiestv/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",1273 - MasMusica FM
+https://video.ejeserver.com/live/masmusica.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",1622 - Canal 8 TV+
+https://video.ejeserver.com/live/canal8tv.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",14879 - Yes Network
+http://edge02.cdn.omxx.net/live/en/us/unit/yes_network/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",1636 - CNC Bugavision
+https://video.ejeserver.com/live/cncbuga.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",1630 - Canal Mas Television
+https://video.ejeserver.com/live/teledoradahd.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",1637 - CNC Santander de Quilichao
+https://video.ejeserver.com/live/cncsantander.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",28562 - FXX
+http://edge02.cdn.omxx.net/live/en/us/unit/fxx_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",1068 - Nick Jr. Latin America
+https://streaming.onnethn.com/NICK_JR/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",28535 - Space (alternativa 1)
+https://streaming.onnethn.com/SPACE_HD/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",16102 - Golden (alternativa 1)
+https://streaming.onnethn.com/GOLDEN_HD/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",28353 - HCH
+https://streaming.onnethn.com/HCH/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",394 - Goldmines Action
+https://samitaorigin.tangotv.in/GOLDMINESACTION/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",5695 - Radio Armonia TV
+https://v2.tustreaming.cl/armoniamovil/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",1496 - TV CAJUI WEB
+https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",5699 - Ritoque TV
+https://v2.tustreaming.cl/unetev/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",1579 - Radio America TV
+https://v2.tustreaming.cl/radioamericatv/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",1190 - CNN en Espanol
+https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",28696 - Azteca Honduras (alternativa 1)
+https://streaming.onnethn.com/AZTECA_HONDURAS/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",10129 - El-Heddaf TV
+http://edge02.cdn.omxx.net/live/ar/dz/xx/el_heddaf/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",28569 - MBC Action
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",6861 - Tlnovelas Latin America
+https://streaming.onnethn.com/TELENOVELAS/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",9626 - CineLatino
+https://streaming.onnethn.com/CINE_LATINO/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",1793 - Las Estrellas Latin America
+https://streaming.onnethn.com/LAS_ESTRELLAS_HD/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",9084 - bitMe Latin America
+https://streaming.onnethn.com/BITME/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",10727 - History (United States)
+http://edge02.cdn.omxx.net/live/en/us/unit/history/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",5274 - TVM Internacional
+https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",7364 - Turkmen Owazy
+https://alpha.tv.online.tm/legacyhls/ch005.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",7367 - Yaslyk
+https://alpha.tv.online.tm/legacyhls/ch002.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV5+
+http://124.228.160.201:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV7
+http://124.228.160.201:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV10
+http://124.228.160.201:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV12
+http://124.228.160.201:9901/tsfile/live/0012_2.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV14
+http://124.228.160.201:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Sadhna Prime News
+https://tvsen6.aynaott.com/WZUs6gAU/index.m3u8?e=1784102556&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=49ac20f3ecb8e9577b16afd7195615fa
+#EXTINF:-1 group-title="新源-20261225-七轮补2",3416 - NET TV (alternativa 1)
+https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",8198 - Teleganés
+https://live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV12
+http://49.70.189.165:60001/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV4
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV6
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV10
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV13
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV17
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Alternativa TV | CL
+https://183.giatvcdn.com/giatv/giatv-alternativatv/alternativatv/chunks.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",8358 - On TV Portugal
+https://5ce9406b73c33.streamlock.net/ONFM/livestream/master.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",América TV Chile | CL
+https://v2.tustreaming.cl:/radioamericatv/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Docevision ✪ | CL
+https://183.giatvcdn.com/giatvplayout7/giatv-208729/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal Sur Patagonia | CL
+https://v2.tustreaming.cl/fmarcoirirs/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",DCH | CL
+https://v2.tustreaming.cl:443/dchtv/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ClickRadio.cl | CL
+https://183.giatvcdn.com/ssh101/ssh101/clickradiolive/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",LaMix TV ✪ | CL
+https://183.giatvcdn.com/ssh101/ssh101/lamixtv/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Plenitud Juvenil | CL
+https://183.giatvcdn.com/giatvplayout7/giatv-209259/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Plenitud TV 2 | CL
+https://183.giatvcdn.com/giatvplayout7/giatv-212033/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Radio Isabella ✪ | CL
+https://v2.tustreaming.cl/radioisabella/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Radio Maqui | CL
+https://183.giatvcdn.com/ssh101/ssh101/maquitvrespaldo/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",DCH - Hazlo Tu | CL
+https://v2.tustreaming.cl/hazlotu/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal 11 (Aysen)
+https://v2.tustreaming.cl/canal11aysen/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Arica TV | CL
+https://envivo.arica.tv/hls/Live2025AricaTV.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Valparaiso Sporting | CL
+https://unlimited1-cl-isp.dps.live/sportinghd/sportinghd.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal LMS
+https://183.giatvcdn.com/ssh101/ssh101/canallms/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unyka TV [No 24/7]
+https://183.giatvcdn.com/giatvplayout7/giatv-208146/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TALTAL TV Documentales
+https://183.giatvcdn.com/giatvplayout7/giatv-208260/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal 48HD Musica Calbuco DTV ✪ | CL
+https://183.giatvcdn.com/ssh101/ssh101/canal48/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Latin Zone TV | US
+https://cdn.streamingcpanel.com:3784/live/latinzonetvlive.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Vintage Music | CR
+https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Vida al Maximo TV
+https://183.giatvcdn.com/ssh101/ssh101/vidaalmaximo11/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",RUN:TIME Series
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=12863
+#EXTINF:-1 group-title="新源-20261225-七轮补2",RUN:TIME Comedia
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=12860
+#EXTINF:-1 group-title="新源-20261225-七轮补2",RUN:TIME Accion
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=12858
+#EXTINF:-1 group-title="新源-20261225-七轮补2",FreeTV Acción
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16200
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ESNE TV
+http://181.143.237.211:85/tsfile/live/1084_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",FreeTV Hits
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16370
+#EXTINF:-1 group-title="新源-20261225-七轮补2",FreeTV Familia
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16196
+#EXTINF:-1 group-title="新源-20261225-七轮补2",FreeTV Sureño
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16201
+#EXTINF:-1 group-title="新源-20261225-七轮补2",FreeTV Banda
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16465
+#EXTINF:-1 group-title="新源-20261225-七轮补2",FreeTV Drama
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16198
+#EXTINF:-1 group-title="新源-20261225-七轮补2",FreeTV Live
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16195
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal+ Uruguay (Uruguay)
+https://tv.canalmasuruguay.com/hls/canalmas.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Euskal Telebista 1 Pais Vasco | ES
+https://multimedia.eitb.eus/live-content/etb2hd-hls/master.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal Diocesano Toledo (España)
+https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/fragments/live-1000/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",FM Universo | AR
+https://183.giatvcdn.com/giatv/giatv-universotv/universotv/chunks.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Telecreativa | AR
+https://panel.host-live.com:19360/8012/8012.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Celta TV | AR
+https://vivo.solumedia.com:19360/celta/celta.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Santiago y Clopa | AR
+https://panel.host-live.com:19360/8140/8140.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",RBD Radio Multimedia | AR
+https://videostream.shockmedia.com.ar:19360/rbdradio/rbdradio.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Corrientes TV | AR
+https://vivo.solumedia.com:19360/telemedia/telemedia.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TeleJunin | AR
+https://videostream.shockmedia.com.ar:19360/telejunin/telejunin.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Sicardi TV | AR
+https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Ingenio FM | AR
+https://videostream.shockmedia.com.ar:19360/ingeniofm/ingeniofm.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Mas FM | AR
+https://vivo.solumedia.com:19360/masfm/masfm.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Uni Teve | AR
+https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal 3 La Pampa | AR
+https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal 5 Santa Fe | AR
+https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",OKfm 105.7 | AR
+https://streamlov.alsolnet.com/okfm/live/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal 7 Santiago del Estero | AR
+https://stream.arcast.com.ar/envivo/castv/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Somos La Pampa | AR
+https://stream.arcast.com.ar/somosnoticias/somosnoticias/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TVSXTV HD [No 24/7]
+https://micanal.ovh/livestreams/79.H2F2M0K99BWW.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal 4 Esquel | AR
+https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Via Television Tarapoto | PE
+https://videoserver.tmcreativos.com:19360/cablerasvia/cablerasvia.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal 6 - Viento Recio Internacional | AR
+https://tuvideoonline.com.ar:3184/live/ideasdelcielo2live.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",PANC TV Peru | PE
+https://panctv.ddns.net/hls/pe/live.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal Grande Television [No 24/7] [Opc.2]
+https://183.giatvcdn.com/ssh101/ssh101/grandetv2240/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Latina Clasicos | PE
+https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Net Channel | VE
+https://media.streambrothers.com:19360/8134/8134.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Salvacion TV | PR
+https://stream.eleden.com/livesalvatv/ngrp:livesalvatv_all/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal 8 Catacaos | PE
+https://live.obslivestream.com/canal8/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Ecuavisa
+https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8?WebM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Catamarca TV | AR
+https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Coto Brus TV | CR
+https://cloudvideo.servers10.com:8081/8030/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Retro Plus TV Señal 2 ✪ | CL
+https://video06.logicahost.com.br/aretroplustv02/aretroplustv02/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Red TVE Ventanas
+https://s2.tvdatta.com:3825/live/redtvelive.m3u8?WebM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Luz Naciente TV | CR
+https://streeming.protoscr.com:3858/live/streeminglive.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Autentica TV | PE
+https://live.obslivestream.com/autenticatvmux/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Via Alto Mayo TV | PE
+https://live.obslivestream.com/viaaltomayomux/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",OK TeVe | PE
+https://live.obslivestream.com/oktv/video.m3u8?token=Bk-DXAXulO1OV0&PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Controversia TV | PE
+https://live.obslivestream.com/controversiatv/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Telesangil HD [No 24/7](San Gil - Santander)
+https://183.giatvcdn.com/ssh101/ssh101/telesangil/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal 2 Repretel HD  (Nacional)[Geo-Blocked]
+https://d1z2wbg3v3ad8l.cloudfront.net/0_3/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TVP Culiacan | MX
+https://5ca3e84a76d30.streamlock.net:443/gpacifico1/smil:gpculiacan.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Salsagorda Television | US
+https://stmv1.voxtvhd.com.br/salsagorda/salsagorda/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",UMTV | MX
+https://60417ddeaf0d9.streamlock.net:443/montemorelos/videomontemorelos/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Colosal TV
+https://5d16127744872.streamlock.net/COLOSAL/COLOSAL/playlist.m3u8?WebM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TV Destak | BR
+https://video03.logicahost.com.br/pascoal/pascoal/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TVP Mazatlan | MX
+https://5ca3e84a76d30.streamlock.net:443/gpacifico4/smil:mazatlan.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Gospel Cartoon | BR
+https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Oromar
+https://streaming.oromartv.com/hls/oromartv_hi/index.m3u8?WebM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal 10 Chiapas | MX
+https://5ca9af4645e15.streamlock.net:443/chiapas/videochiapas/playlist.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CNT Mas TV HD
+https://edge.essastream.com/cntmas/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Antena 21 SD
+https://d1a97zgqlgov4d.cloudfront.net/2_3/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Teleradio Norte
+https://angelistic.live:3785/hybrid/play.m3u8?WebM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Informe TV HD
+https://edge.essastream.com/informetv/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TeveGlobo Xela HD [No 24/7] (Quetzaltenango)
+https://183.giatvcdn.com/giatv/giatv-tevegloboxela/tevegloboxela/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Dreiko TV | PA
+https://cloudvideo.servers10.com:8081/8020/index.m3u8?PlaylistM3UCL
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AYM Sports
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=5106
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal 6 CDMX
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6405
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Qwest TV (360p)
+https://qwest-jazz-plex.amagi.tv/360p-cc/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Reuters TV (1080p)
+https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist1080P.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Reuters TV (576p)
+https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist576P.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Qwest TV
+https://qwest-jazz-plex.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Qwest TV (240p)
+https://qwest-jazz-plex.amagi.tv/240p-cc/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Stingray Classica (1080p)
+https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/ab2001ec-760a-3ffc-94e5-f8a15e702859/5711200/manifest.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Stingray Naturescape (1080p)
+https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/f7ed86a4-b8ac-38e0-a745-710077a95be6/5711200/manifest.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Astro AEC
+http://cdn5.163189.xyz/163189/aec
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Stingray Classica (474p)
+https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/ab2001ec-760a-3ffc-94e5-f8a15e702859/1751200/manifest.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Reuters TV (240p)
+https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist240P.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Qello Concerts by Stingray (360p)
+https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/f3b3b889-e519-3156-810f-18850e58a304/1020800/manifest.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Movie Music by Stingray (720p)
+https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/dee3e3af-2706-3e77-a952-91b99f6d1819/3291200/manifest.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Stingray Naturescape (474p)
+https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/f7ed86a4-b8ac-38e0-a745-710077a95be6/1751200/manifest.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Stingray Classica (720p)
+https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/ab2001ec-760a-3ffc-94e5-f8a15e702859/3291200/manifest.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Movie Music by Stingray (474p)
+https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/dee3e3af-2706-3e77-a952-91b99f6d1819/1751200/manifest.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Stingray Classica (360p)
+https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/ab2001ec-760a-3ffc-94e5-f8a15e702859/1020800/manifest.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Stingray DJAZZ (720p)
+https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/73e02e1d-5121-3c33-b4f9-5fe1cc759880/3291200/manifest.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Stingray DJAZZ (360p)
+https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/73e02e1d-5121-3c33-b4f9-5fe1cc759880/1020800/manifest.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Qello Concerts by Stingray (1080p)
+https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/f3b3b889-e519-3156-810f-18850e58a304/5711200/manifest.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Stingray DJAZZ (474p)
+https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/73e02e1d-5121-3c33-b4f9-5fe1cc759880/1751200/manifest.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Qello Concerts by Stingray (720p)
+https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/f3b3b889-e519-3156-810f-18850e58a304/3291200/manifest.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Stingray DJAZZ (1080p)
+https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/73e02e1d-5121-3c33-b4f9-5fe1cc759880/5711200/manifest.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Stingray Green Noise
+https://lotus.stingray.com/manifest/ose-815ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Run Time Cine y Series
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2152
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Run Time France
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2160
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Run Time Latino
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2154
+#EXTINF:-1 group-title="新源-20261225-七轮补2",VoxAfrica em inglês
+https://1494836162.rsc.cdn77.org/LS-PRG-59570-1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Placid
+http://toy.vcdn.fyi/placid/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Milenio Televisión
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6403
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Run Time Acción
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2550
+#EXTINF:-1 group-title="新源-20261225-七轮补2",SBT Nacional (1080p)
+https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Informe TV
+http://edge.essastream.com/informetv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Run Time Familia
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=3528
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Run Time Terror
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=3529
+#EXTINF:-1 group-title="新源-20261225-七轮补2",NewTV睛彩篮球
+http://38.75.136.137:98/gslb/dsdqpub/jclq.m3u8?auth=testpub
+#EXTINF:-1 group-title="新源-20261225-七轮补2",四海钓鱼
+http://38.75.136.137:98/gslb/dsdqbv/shdy.m3u8?auth=test20251009
+#EXTINF:-1 group-title="新源-20261225-七轮补2",NewTV睛彩青少
+http://38.75.136.137:98/gslb/dsdqbv/jcqs.m3u8?auth=test20251009
+#EXTINF:-1 group-title="新源-20261225-七轮补2",深圳卫视4K
+http://38.75.136.137:98/gslb/dsdqpub/szws4k.m3u8?auth=testpub
+#EXTINF:-1 group-title="新源-20261225-七轮补2",NewTV睛彩篮球
+http://38.75.136.137:98/gslb/dsdqbv/jclq.m3u8?auth=test20251009
+#EXTINF:-1 group-title="新源-20261225-七轮补2",东方卫视4K
+http://38.75.136.137:98/gslb/dsdqbv/dfws4k.m3u8?auth=test20251009
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ABC News Australia (360p)
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_7.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",山东卫视4K
+http://38.75.136.137:98/gslb/dsdqbv/sdws4k.m3u8?auth=test20251009
+#EXTINF:-1 group-title="新源-20261225-七轮补2",NewTV睛彩竞技
+http://38.75.136.137:98/gslb/dsdqbv/jcjj.m3u8?auth=test20251009
+#EXTINF:-1 group-title="新源-20261225-七轮补2",IHOT爱院线
+http://38.75.136.137:98/gslb/dsdqpub/ihotayx.m3u8?auth=testpub
+#EXTINF:-1 group-title="新源-20261225-七轮补2",乐游
+http://38.75.136.137:98/gslb/dsdqbv/qjshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Run Time Espanyol
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=2649
+#EXTINF:-1 group-title="新源-20261225-七轮补2",湖南快乐垂钓
+http://38.75.136.137:98/gslb/dsdqbv/hnklcd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV15
+https://piccpndali.v.myalicdn.com/audio/cctv15_2.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Астрахань.Ru TV
+http://streaming.astrakhan.ru/astrakhanrulivehd/tracks-v5a1/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Астрахань 24 +1 [FHD]
+http://streaming.astrakhan.ru/astrakhan24/tracks-v1a1/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CNBC
+http://d029dcec.kazmazpaz.ru/iptv/FHKC2D3GGKYK3Q/962/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CNBC
+http://d029dcec.kazmazpaz.ru/iptv/FHKC2D3GGKYK3Q/6482/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ALJAZEERA
+http://d029dcec.kazmazpaz.ru/iptv/FHKC2D3GGKYK3Q/960/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CP 24 CA
+http://d029dcec.kazmazpaz.ru/iptv/FHKC2D3GGKYK3Q/6501/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",RT NEWS
+http://d029dcec.kazmazpaz.ru/iptv/FHKC2D3GGKYK3Q/840/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Radio Medjugorje Italia TV
+https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/chunklist_w1659315335.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Fascino Tv
+https://64b16f23efbee.streamlock.net/canale157/canale157/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Negocios TV
+http://streaming013.gestec-video.com/hls/negociostv.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Afrobeats (360p)
+https://stream.ecable.tv/afrobeats/tracks-v5a1/mono.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Afrobeats (240p)
+https://stream.ecable.tv/afrobeats/tracks-v6a1/mono.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CGTN
+http://d029dcec.kazmazpaz.ru/iptv/FHKC2D3GGKYK3Q/830/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV2
+http://49.70.189.165:60001/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Global Fashion Channel (1080p)
+https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/cdbe280e-0aea-4bbe-861f-fd115abcfec7_1080p.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV14
+http://49.70.189.165:60001/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Global Fashion Channel (540p)
+https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/cdbe280e-0aea-4bbe-861f-fd115abcfec7_540p.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Global Fashion Channel (720p)
+https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/cdbe280e-0aea-4bbe-861f-fd115abcfec7_720p.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Global Fashion Channel (360p)
+https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/cdbe280e-0aea-4bbe-861f-fd115abcfec7_360p.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV1
+http://61.136.172.236:9901/tsfile/live/0001_1.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV9
+http://180.113.167.105:60001/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Xite Hits (480p)
+https://xite-hitsuk-lg.amagi.tv/480p/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV8
+http://218.13.139.26:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV+2
+http://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV+1
+http://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CGTN
+http://58.57.40.22:9901/tsfile/live/1064_1.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV10
+http://49.70.189.165:60001/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV2
+http://61.136.172.236:9901/tsfile/live/0002_1.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Jin TV
+http://live.jintv.org/medialive/jintv.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CGTN
+https://english-liveali.cgtn.com/hls/yypdyyctzb/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV11
+http://218.13.139.26:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV5
+http://118.193.115.2:9901/tsfile/live/0005_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV1
+http://49.70.189.165:60001/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV10
+http://218.13.139.26:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV14
+http://183.11.239.36:808/hls/32/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV6
+http://113.90.154.189:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV5+
+http://116.77.33.98:44330/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",2026-12-16 18:05:25
+http://218.13.139.26:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV-NEWS
+http://183.11.239.36:808/hls/34/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",VoxAfrica em francês
+https://1927901613.rsc.cdn77.org/1927901613/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Астрахань.Ru TV
+https://streaming.astrakhan.ru/astrakhanrulivehd/tracks-v3a1/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV15
+http://49.70.189.165:60001/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Астрахань.Ru Sport
+https://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v1a1/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV13
+http://49.70.189.165:60001/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV9
+http://49.70.189.165:60001/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV8
+http://118.193.115.2:9901/tsfile/live/0008_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Al Jazeera English (420p)
+https://live-hls-web-aje-fa.getaj.net/AJE/04.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV3
+http://124.90.45.52:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Астрахань 24
+https://streaming.astrakhan.ru/astrakhan24/tracks-v3a1/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV6
+http://58.54.146.106:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CGTN
+http://183.250.156.180:9999/newlive/live/hls/18/live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Астрахань 24 HD
+https://streaming.astrakhan.ru/astrakhan24/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Астрахань.Ru Sport
+https://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v2a1/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV11
+http://39.165.39.49:85/tsfile/live/1011_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV17
+http://39.165.39.49:85/tsfile/live/1088_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Lifetime Movies (1080p)
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV9
+http://118.193.115.2:9901/tsfile/live/0009_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV4
+http://116.77.33.98:44330/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV1
+http://39.165.39.49:85/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV1
+http://39.165.39.49:85/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Xinjiang TV 2
+http://infolive.hongshannet.cn/RedHillEye/1781077833267957853648adb1cc9957853648adb1cc9.m3u8?auth_key=1812613833-0-0-4dabcc60fbe41e40712b37dbf24dc877
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV8
+http://39.165.39.49:85/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV5+
+http://39.165.39.49:85/tsfile/live/1089_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV5
+http://39.165.39.49:85/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV5+
+http://39.165.39.49:85/tsfile/live/1089_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV9
+http://39.165.39.49:85/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV10
+http://116.77.33.98:44330/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV10
+http://39.165.39.49:85/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV15
+http://39.165.39.49:85/tsfile/live/1086_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV12
+http://39.165.39.49:85/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV3
+http://39.165.39.49:85/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV7
+http://120.237.39.10:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV10
+http://120.237.39.10:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV14
+http://118.193.115.2:9901/tsfile/live/0014_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV13
+http://39.165.39.49:85/tsfile/live/1084_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV14
+http://39.165.39.49:85/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Aljazeera
+http://live-hls-web-aja.getaj.net/AJA/04.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV10
+http://39.165.39.49:85/tsfile/live/1010_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV17
+http://39.165.39.49:85/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV2
+http://39.165.39.49:85/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV7
+http://39.165.39.49:85/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV5
+http://39.165.39.49:85/tsfile/live/1005_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV15
+http://39.165.39.49:85/tsfile/live/1086_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV13
+http://39.165.39.49:85/tsfile/live/1084_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CGTN
+https://english-liveali.cgtn.com/hls/yypdyyctzb/yypdyyctzbhd/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",MTKR
+http://120.70.60.179:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Хабар
+http://120.70.60.179:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV13
+https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",24KZ
+http://120.70.60.179:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",qazaqstantv
+http://120.70.60.179:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Lanzhou Comprehensive News Channel
+http://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV12
+http://39.165.39.49:85/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Manas TV
+http://120.70.60.179:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV11
+http://111.61.236.247:9081/hls/11/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Qazsport
+http://120.70.60.179:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Lanzhou Culture & Tourism Channel
+http://liveplus.lzr.com.cn/wlpd/HD/live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Новое телевидение
+http://120.70.60.179:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Abai TV
+http://120.70.60.179:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Рика ТВ
+http://120.70.60.179:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV12
+https://piccpndali.v.myalicdn.com/audio/cctv12_2.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV4
+https://piccpndali.v.myalicdn.com/audio/cctveurope_2.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV4
+https://piccpndali.v.myalicdn.com/audio/cctvamerica_2.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV11
+http://112.27.5.218:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Астрахань.Ru TV
+https://streaming.astrakhan.ru/astrakhanrulivehd/tracks-v1a1/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Астрахань.Ru TV
+https://streaming.astrakhan.ru/astrakhanrulivehd/tracks-v2a1/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Arirang TV
+http://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Астрахань.Ru Sport
+https://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v3a1/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Yichang Sanxia Travel & Life Channel
+http://liveplay.ycrmt.cn/sxgd/lysh.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV13
+http://116.77.33.98:44330/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV11
+http://116.77.33.98:44330/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV6
+http://116.77.33.98:44330/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV8
+http://116.77.33.98:44330/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV3
+http://116.77.33.98:44330/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV14
+http://116.77.33.98:44330/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV2
+http://116.77.33.98:44330/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV1
+http://116.77.33.98:44330/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Al Jazeera English (540p)
+https://live-hls-web-aje-fa.getaj.net/AJE/03.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",上海东方影视
+http://38.75.136.137:98/gslb/dsdqbv/shdsjhd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV9
+http://116.77.33.98:44330/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV1
+http://play-hsbj.vzan.com/978354/446938712125478466/live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",РБК
+http://e2.online.video.rbc.ru/online2/rbctv_576p/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV9
+http://45.192.97.170:8880/play/1654.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV4
+http://45.192.97.170:8880/play/1648.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV13
+http://8.134.101.151/cctvnews.php?id=cctv13
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV6
+http://45.192.97.170:8880/play/98353.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Stiletv
+https://proxy.media.convergenze.it/stiletv/streams/oQOFd7JglHjO1631525551097.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV12
+http://45.192.97.170:8880/play/1586.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV11
+http://45.192.97.170:8880/play/98358.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV1
+http://45.192.97.170:8880/play/98347.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV14
+http://45.192.97.170:8880/play/1659.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV4
+http://45.192.97.170:8880/play/98350.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Xinjiang TV 2
+https://infolive.hongshannet.cn/RedHillEye/1781077833267957853648adb1cc9957853648adb1cc9.m3u8?auth_key=1812613833-0-0-4dabcc60fbe41e40712b37dbf24dc877
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV14
+http://45.192.97.170:8880/play/98361.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV15
+http://45.192.97.170:8880/play/1660.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV11
+http://45.192.97.170:8880/play/1656.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV5+
+http://45.192.97.170:8880/play/98352.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV6
+http://45.192.97.170:8880/play/98085.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV10
+http://45.192.97.170:8880/play/98357.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV1
+http://45.192.97.170:8880/play/1577.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV8
+http://45.192.97.170:8880/play/98087.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV3
+http://45.192.97.170:8880/play/98349.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV5+
+http://45.192.97.170:8880/play/1582.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV13
+http://45.192.97.170:8880/play/98360.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV15
+http://45.192.97.170:8880/play/98362.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV4
+http://45.192.97.170:8880/play/1580.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV4
+http://45.192.97.170:8880/play/98082.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV14
+http://45.192.97.170:8880/play/1587.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV10
+http://45.192.97.170:8880/play/98089.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV17
+http://45.192.97.170:8880/play/1662.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV2
+http://45.192.97.170:8880/play/98348.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV3
+http://45.192.97.170:8880/play/1647.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV8
+http://45.192.97.170:8880/play/98355.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV5
+http://45.192.97.170:8880/play/98351.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV17
+http://45.192.97.170:8880/play/98363.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV9
+http://45.192.97.170:8880/play/98356.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV12
+http://45.192.97.170:8880/play/98359.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV10
+http://45.192.97.170:8880/play/1585.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV14
+http://45.192.97.170:8880/play/98093.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV2
+http://45.192.97.170:8880/play/1646.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV5
+http://45.192.97.170:8880/play/1581.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV16
+http://45.192.97.170:8880/play/1661.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV8
+http://45.192.97.170:8880/play/1583.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV10
+http://45.192.97.170:8880/play/1655.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV15
+http://45.192.97.170:8880/play/1625.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV3
+http://45.192.97.170:8880/play/1612.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV5
+http://45.192.97.170:8880/play/1614.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV5+
+http://45.192.97.170:8880/play/1615.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV12
+http://8.134.101.151/cctvnews.php?id=cctv12
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV10
+http://45.192.97.170:8880/play/1620.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV14
+http://45.192.97.170:8880/play/1624.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV7
+http://45.192.97.170:8880/play/98354.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV9
+http://45.192.97.170:8880/play/1619.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV12
+http://45.192.97.170:8880/play/1622.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV2
+http://45.192.97.170:8880/play/1611.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV1
+http://45.192.97.170:8880/play/1610.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV4
+http://45.192.97.170:8880/play/1613.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV11
+http://45.192.97.170:8880/play/1621.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV6
+http://45.192.97.170:8880/play/1616.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV17
+http://45.192.97.170:8880/play/1626.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Звезда
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdlow.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV13
+http://45.192.97.170:8880/play/1623.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV-5+HD
+http://173.208.212.130:8181/1080p/cctv5p.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV7
+http://45.192.97.170:8880/play/265873.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV8
+http://zzssw01.55555.io:9901/tsfile/live/0008_1.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV10
+http://8.134.101.151/cctvnews.php?id=cctv10
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV9
+http://8.134.101.151/cctvnews.php?id=cctv9
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV2
+http://8.134.101.151/cctvnews.php?id=cctv2
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV7
+http://www.cdnstv.com:6398/hls/7/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV1
+http://www.cdnstv.com:6398/hls/1/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV9
+http://www.cdnstv.com:6398/hls/9/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV3
+http://www.cdnstv.com:6398/hls/3/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV4
+http://www.cdnstv.com:6398/hls/4/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV12
+http://www.cdnstv.com:6398/hls/12/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV11
+http://www.cdnstv.com:6398/hls/11/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV15
+http://www.cdnstv.com:6398/hls/15/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV5
+http://www.cdnstv.com:6398/hls/5/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",MercedEducationalTV
+http://maxotts.maxdigitaltv.com/x-media/C168/master.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",BagmatiTV
+http://maxotts.maxdigitaltv.com/x-media/C167/master.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Channel8
+http://50.7.38.210:8072/Channel8HD/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="新源-20261225-七轮补2",VIU
+http://50.7.38.210:8072/viu1_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Channel5
+http://50.7.38.210:8072/Channel5HD/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="新源-20261225-七轮补2",RTHK32
+http://50.7.38.210:8072/rhk32_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 group-title="新源-20261225-七轮补2",广东卫视4K
+http://38.75.136.137:98/gslb/dsdqpub/gdws4k.m3u8?auth=testpub
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AratuOn
+http://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",GuizhouTV
+http://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",XinjiangTV2
+http://hls.quklive.com/live/play-sh-21.quklive.com/1777511615189085.m3u8?auth_key=2092871636-a39d8614688744d0b170b856b086ba80-0-33900446b83fa0b5befeb6bedbcd51a0
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ViasatHistory
+http://315e5a5d.ottrast.com/iptv/8XFKA8883W9M5K/12101/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ViasatExplore
+http://315e5a5d.ottrast.com/iptv/8XFKA8883W9M5K/12085/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Duo6
+http://315e5a5d.ottrast.com/iptv/MM4E93NGF5LADZ/18018/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AXNWhite
+http://315e5a5d.ottrast.com/iptv/MM4E93NGF5LADZ/6950/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ChangshaNewsChannel
+https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AlWilayah
+http://nl.livekadeh.com/hls2/alwilayah_tv.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",STZTV
+http://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",BanyumasTV
+http://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",MQTV
+http://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",LookThoongTV
+http://livefta.malimarcdn.com/ftaedge00/lookthoongtv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",BigTV24x7
+http://d2gvyg6lvauoko.cloudfront.net/230226/bigtvmalyalam/chunks.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",DiscoveryScience(UnitedStates)
+http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AlkassFive
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSportsXtra6
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AICTV(576p)
+http://edge02.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",OSNYahala
+http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Italia2
+http://edge02.cdn.omxx.net/live/it/it/unit/italia-2/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AMCEuropePoland
+http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AlkassNine
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",EskaTVExtra
+http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv_extra/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",EskaRockTV
+http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_rock_tv/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ExtraLive
+http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Piwi+
+http://edge02.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",MBC+Power
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AlkassOne
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AlkassTen
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CanalHollywood
+http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ElHayatTV
+http://edge02.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Fatafeat
+http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Italia1
+http://edge02.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ExtraNews
+http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AmmanTV
+http://edge02.cdn.omxx.net/live/ar/jo/xx/amman/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CMT
+http://edge02.cdn.omxx.net/live/en/us/unit/cmt/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",MBC+Variety
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",BigTenNetwork
+http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",BahrainTV
+http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AttessiaTV(576p)
+http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINDrama1
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AlSafwa(540p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",NBATVCanada
+http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINMovies3Drama
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Planete+Crime
+http://edge02.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINMovies2Action
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Polonia1(576p)
+http://edge02.cdn.omxx.net/live/pl/pl/unit/polonia_1/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSeries2
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",DMC
+http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSports1
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",NovelasTV
+http://edge02.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSports3Turk
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AlkassFour
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSports4
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",OneTV(Algeria)
+http://edge02.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",OSNFamily
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSports3
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSports5
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",JeemTV
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSports9
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSports8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSportsNews
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSportsEnglish1
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSportsXtra4
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AMCEuropeSpain
+http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSports7
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",EchoroukNews
+http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSports
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",BerbereTV
+http://edge02.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSportsXtra5
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CStar
+http://edge02.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSportsXtra8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal+
+http://edge02.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canale5
+http://edge02.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Cinema1(540p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",MBCMax
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CBC(Egypt)
+http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CartoonitoMENA
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",OSNYahalaBilArabi
+http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",MBC3
+http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",K2(Italy)
+http://edge02.cdn.omxx.net/live/it/it/unit/k2/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",EchoroukTV
+http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Cine+Frisson
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",DisneyXD(UnitedStates)
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",PrimaSport5(1080i)
+http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ProCinema(576i)
+http://edge02.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Rai5
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-5/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",RaiSport
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",MixOne
+http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",RFMTV
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",R101TV
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-3/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",RaiMovie
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Russia-1
+http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",RTK1
+http://edge02.cdn.omxx.net/live/al/al/unit/rtk_1/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AnimalPlanetEurope(540p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Nickelodeon(Spain)
+http://edge02.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",SkyArte
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",RTK2
+http://edge02.cdn.omxx.net/live/al/al/unit/rtk_2/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",SkyCinemaComedy
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",SkyDocumentaries
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",SkyPrimafila16
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",SkyPrimafila18
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AXN(Spain)
+http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",SkyPrimafila10
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",SkyPrimafila5
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",SkySportTennis(Italy)
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",VSportGolf(540p)
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",SudanTV(576p)
+http://edge02.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSports4Turk
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",SkySportUno
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",VSportVinter
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",StarMoviesMiddleEast
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",VSportMotor
+http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",YleTeema&Fem
+http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_teema_fem_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",BahrainInternational
+http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",vijuTV1000(576p)
+http://185.121.1.163:8083/TV1000/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",vijuTV1000russkoe(576p)
+http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CartoonNetworkMENA
+http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSports2Turk
+http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Fann
+http://edge02.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",EnnaharTV
+http://edge02.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSports2
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",FoodNetworkEMEA
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",RaiYoyo
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-yoyo/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",OSNMoviesAction
+http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",IONTV
+http://edge02.cdn.omxx.net/live/en/us/unit/ion_tv/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AlkassEight
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AdenTV
+http://edge02.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",IRIB2(1082p)
+http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",IRIB3(1082p)
+http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AlkassThree
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINMovies1Premiere
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",OSNShowcase
+http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINMovies4Family
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",YleTV2
+http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv2_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Racer Network
+http://23.237.104.106:8080/USA_MAV_TV/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSports6
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",DisneyJunior(UnitedStates)
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",SkyCinemaDrama
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",RaiPremium
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",IRIBOmid(1082p)
+http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",NationalGeographicMiddleEast(540p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSportsXtra7
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",SkyCrime
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",SkySportMax
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",SkySerie[Not24/7]
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",DMCDrama
+http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",OSNSeriesPrime
+http://edge02.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",SSBCTV
+http://edge02.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CBCDrama
+http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSportsXtra3
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",OSNShowcaseClassics
+http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",vijuTV1000action
+http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CBCSofra
+http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",SVT2
+http://edge02.cdn.omxx.net/live/se/se/unit/svt_2/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Kanal5(Sweden)
+http://edge02.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",FILMBOX+One
+http://edge02.cdn.omxx.net/live/pl/pl/unit/kino_tv_fhd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AlkassSix
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Al-BawadiTV
+http://edge02.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSeries1
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Kanal9
+http://edge02.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beINSports1France
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",LuaLuaTV
+http://edge02.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AlshahedTV
+http://edge02.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Mega(Spain)
+http://edge02.cdn.omxx.net/live/es/es/unit/mega/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",OSNMezze
+http://edge02.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Planete+
+http://edge02.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AMC
+https://tvsen6.aynaott.com/sdgavberybaebyA/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",A&E (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/a_and_e/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AMC Europe Spain (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/amc_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Fox Business
+https://tvsen6.aynaott.com/foxbusinesszdhhdhd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",6 TV Telugu (576p)
+https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AMC Living
+http://edge02.cdn.omxx.net/live/es/es/unit/decasa/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beIN Sports USA
+https://tvsen6.aynaott.com/beinsportssftjsfhh/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Antena Stars (576i)
+http://edge02.cdn.omxx.net/live/ro/ro/unit/antena_stars/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",BabyTV Netherlands
+http://edge02.cdn.omxx.net/live/nl/nl/unit/baby_tv/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Vatican Media Channel
+https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/vatican_media_europa/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",BabyTV Spain (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/baby_tv/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",DiscoveryKidsLatinAmericaBrazil
+https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CBS Sports Network USA HD (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/cbs_sports_network/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Golf Channel
+https://tvsen6.aynaott.com/golfchanAFvgsgADf/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Al Kahera Wal Nas 2 (576p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CNN Headlines
+https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/90541a38-680a-49bd-b338-b360726f0422/3.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Bravo (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Cartoon Network Western Europe Sweden (720p)
+http://edge02.cdn.omxx.net/live/se/se/cartoon_network/cartoon_network/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Disney Channel (France) (720p)
+http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Digi Sport 3 (576i)
+http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Digi Sport 4 (1080i)
+http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Digi Sport 1 HD (1080i)
+http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_1_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Disney Junior (Bulgaria)
+http://edge02.cdn.omxx.net/live/bg/bg/disney/disney_junior/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Digi Sport 2 HD (1080i)
+http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_2_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",FILMBOX+ Comedy
+http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_family/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",FILMBOX+ Emotion
+http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_extra/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Game Show Network (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/game_show_network/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Golf Channel (United States) (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/golf_channel/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",FX (Mexico) (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Energy (Spain) (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/energy/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Hunan Politics & Law Channel
+https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Hannibal TV (720p)
+http://edge02.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Harbin Movie Channel
+http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Hya TV (1080p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Film Mania Romania (480p)
+https://live.colatvromania.com/filmmania/manifest
+#EXTINF:-1 group-title="新源-20261225-七轮补2",HGTV Arabia (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Lifetime (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/lifetime/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",MLB Network (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/mlb_network/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Le Monde en 24h
+https://stream.berosat.live/hls/monde24h-tv-index/monde24h-tv-index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",NFL RedZone (1080p) [Not 24/7]
+http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",NBC Sports California Plus (1080p) [Not 24/7]
+http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_california/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",NHL Network (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/nhl_network/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Nickelodeon (Poland) (404p)
+http://edge02.cdn.omxx.net/live/pl/pl/nickelodeon/nickelodeon/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",NBC Sports Boston (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_boston/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Prima TV (Romania) HD (1080i)
+http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_tv/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Ray TV HD
+https://streaming.tvnepal.com:19360/raynewsdaily/720p.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Medika TV
+https://hls02ns.antenaplay.ro/hls/medika-tv-sd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Kerala Today TV (1080p)
+https://live.skystream.in/live/krlatoday/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Ray TV HD SD (576p)
+https://streaming.tvnepal.com:19360/raynewsdaily/480p.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TCM (United States) (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TCM Middle East (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TET (1080p)
+http://edge02.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TV3 (Algeria) (1080p)
+http://edge02.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TCM (Spain) (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TCM Cinema (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TLC Arabia (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TV4 Sport Live 2 (1080p)
+http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TV4 Hits (1080p)
+http://edge02.cdn.omxx.net/live/no/no/unit/c_more_hits_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Taraf TV (576p)
+https://hls02ns.antenaplay.ro/hls/taraf-tv-sd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TV4 Sport Live 4 (720p)
+http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TV4 Sport Live 3 (720p)
+http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_3/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TeN (576p)
+http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Tamasha (1082p)
+http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Teletoon+ (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TiJi (France) (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Travel Channel EMEA (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Travel Channel (United States) (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/travel_channel/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Tring Tring (1080p)
+http://edge02.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",The Filipino Channel (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",UTRK
+https://stream.utrk.kg/tv/utrk2026/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",WELT (576p)
+https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Viasat Epic Drama Poland (1080p)
+http://edge02.cdn.omxx.net/live/pl/pl/unit/epic_drama_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",WWE Network (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/wwe_network/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",VinTV
+http://edge02.cdn.omxx.net/live/es/es/unit/enfamilia/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Warner TV (Spain)
+http://edge02.cdn.omxx.net/live/es/es/unit/warner_tv/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",XTRM (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/xtrm_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",beIN Sports USA (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",truTV (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/tru_tv_hd/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Zenebutik
+http://88.212.7.14/live/zenebutik/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",BBC News Latin America
+http://138.121.15.230:9002/BBC-NEWS/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CCTV5+
+http://go.kdsvip.top/ysp/cctv5p
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1530
+http://live.xmcdn.com/live/245/64.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1514
+http://live.xmcdn.com/live/793/64.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1468
+http://live.xmcdn.com/live/93/64.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1493
+http://live.xmcdn.com/live/131/64.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1491
+http://live.xmcdn.com/live/130/64.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1541
+http://live.xmcdn.com/live/248/64.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1550
+http://live.xmcdn.com/live/257/64.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1538
+http://live.xmcdn.com/live/249/64.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1552
+http://live.xmcdn.com/live/258/64.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1520
+http://live.xmcdn.com/live/287/64.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1524
+http://live.xmcdn.com/live/291/64.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1535
+http://live.xmcdn.com/live/74/64.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1522
+http://live.xmcdn.com/live/289/64.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1470
+http://live.xmcdn.com/live/94/64.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1511
+http://live.xmcdn.com/live/790/64.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1651
+http://lzlive.vojs.cn/rWjyus9/92/live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1652
+http://lzlive.vojs.cn/pL6NkZo/92/live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1654
+http://lzlive.vojs.cn/rTyLc36/92/live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1658
+http://lzlive.vojs.cn/jAmO6Ng/92/live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1650
+http://lzlive.vojs.cn/EWpb5Ov/92/live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1656
+http://lzlive.vojs.cn/caijing/92/live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1740
+http://stream3.xiancity.cn/1/sd/live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Unknown_1743
+http://stream3.xiancity.cn/4/sd/live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AlbTV Chicago
+https://t2.tvmak.com/tv/ALBTVCHICAGO.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AlbFilm 1
+https://t2.tvmak.com/tv/ALBFILMTV1.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",21 Plus
+https://t2.tvmak.com/tv/RTV21PLUS.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",21 Mix
+https://t2.tvmak.com/tv/RTV21MIX.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",MTV Kosova
+https://t2.tvmak.com/tv/mtvkosova.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Star Plus
+https://t2.tvmak.com/tv/STARPLUS.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",MRT2
+https://t2.tvmak.com/tv/MRT2.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Shenja TV
+https://t2.tvmak.com/tv/TVSHENJA.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Turbo Channel
+https://t2.tvmak.com/tv/turbochannel.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Vizion Plus
+https://t2.tvmak.com/tv/VIZIONPLUS.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Zico TV
+https://t2.tvmak.com/tv/zicotv.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",СТВ (576p) [Not 24/7]
+http://212.98.171.116/HLS/ctvby/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Global News Kingston (720p)
+https://live.corusdigitaldev.com/groupa/live/023a9e25-f0cf-4d97-af9f-5c665b7d45b9/live.isml/.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Global News Halifax (720p)
+https://live.corusdigitaldev.com/groupa/live/b60d1d57-2851-4c29-bf5c-36feed988e57/live.isml/.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Global News Winnipeg (720p)
+https://live.corusdigitaldev.com/groupb/live/564df695-94f9-4f27-b1b9-0a936ab01721/live.isml/.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Global News Montreal (720p)
+https://live.corusdigitaldev.com/groupa/live/6bfb7f13-9d9d-4211-9c50-fb56330e4ccd/live.isml/.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Global News Peterborough (720p)
+https://live.corusdigitaldev.com/groupa/live/5eb39b64-58e8-47d2-97ca-25e8cd760b63/live.isml/.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Teleunion (480p) [Not 24/7]
+http://server3.prostudionetwork.com:1945/teleunion/TU/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Ontario Parliamentary Network (720p)
+http://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Punkteins (Oberlausitz) (1080p)
+https://5852afe96c9bb.streamlock.net/easycast8-live/mp4:livestreamhd4/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",2TV (720p) [Not 24/7]
+https://tv.cdn.xsg.ge/gpb-2tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",KCL TV (720p) [Not 24/7]
+http://kcltv.livebox.co.in/kclhls/live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Ribereña TV (Bellavista) (480p) [Not 24/7]
+https://7.innovatestream.pe:19360/riberenatv/riberenatv.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Доктор (720p)
+http://88b9da48.kazmazpaz.ru/iptv/D7M94NBVB5DLFS/512/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Красногорск ТВ (480p) [Not 24/7]
+http://live-krtv.cdnvideo.ru/krtv/krtv.sdp/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TV Pi Canal Pirot (576p) [Not 24/7]
+http://stream.pikanal.rs/pikanal/pgm.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Наше Крутое HD (720p)
+http://ba5729d5.krasnafhg.ru/iptv/EAEWFFWBXPVVLY/915/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",IBN TV (360p)
+http://138.68.138.119:8080/low/5a8993709ea19/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Türkmen Owazy (406p) [Not 24/7]
+http://217.174.225.146/legacyhls/ch005_720/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Miras (406p) [Not 24/7]
+http://217.174.225.146/legacyhls/ch003_720/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Altyn Asyr (406p) [Not 24/7]
+http://217.174.225.146/legacyhls/ch001_720/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",myTV San Antonio TX (KCWX-TV) (240p)
+http://65.36.6.216:1935/live/kcwx.smil/chunklist_w1137540697_b350000_sleng.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Christian Youth Channel (CYC) (1080p)
+http://media.smc-host.com:1935/cycnow.com/cyc2/chunklist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CP 24 CA
+http://vasilius.akciatv.ru/iptv/RGD5Y7ZWRWP4UK/6501/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",BBCWorldNews
+http://vasilius.akciatv.ru/iptv/RGD5Y7ZWRWP4UK/545/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",BNN Bloomberg HD CA
+http://vasilius.akciatv.ru/iptv/RGD5Y7ZWRWP4UK/6465/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CBC News Network HD CA
+http://vasilius.akciatv.ru/iptv/RGD5Y7ZWRWP4UK/6442/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Headline News HD CA
+http://vasilius.akciatv.ru/iptv/RGD5Y7ZWRWP4UK/6483/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CNBC HD
+http://vasilius.akciatv.ru/iptv/RGD5Y7ZWRWP4UK/962/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Остросюжетное HD
+http://4197b1f4.kazaktelekom.org/iptv/NXLLLMU654RENM/904/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",MTV HD CA
+http://vasilius.akciatv.ru/iptv/RGD5Y7ZWRWP4UK/6461/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CNN
+http://vasilius.akciatv.ru/iptv/RGD5Y7ZWRWP4UK/6499/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CNN International Europe
+http://vasilius.akciatv.ru/iptv/RGD5Y7ZWRWP4UK/842/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Mezzo live HD
+http://vasilius.akciatv.ru/iptv/RGD5Y7ZWRWP4UK/707/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",MSNBC
+http://vasilius.akciatv.ru/iptv/RGD5Y7ZWRWP4UK/6470/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",MTV Club
+http://vasilius.akciatv.ru/iptv/RGD5Y7ZWRWP4UK/558/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Mezzo live HD
+http://vasilius.akciatv.ru/iptv/RGD5Y7ZWRWP4UK/208/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",NBC HD
+http://vasilius.akciatv.ru/iptv/RGD5Y7ZWRWP4UK/1081/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",LGF Talk
+https://edge16.vedge.infomaniak.com/livecast/ik:espacetv/chunklist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",FAST & FUNBOX HD
+https://dash4.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",english Club TV
+https://dash4.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Star Novelas
+https://video1.getstreamhosting.com:1936/StarPlusNovelas/live/main_stream.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",NEXT TV
+https://video1.getstreamhosting.com:1936/NextTV/live/main_stream.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",QS24.TV HD
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/126101/126101_264_live.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",K-TV HD
+https://streamcdnm1-a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/chunklist_b3392000.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Voyages+ FHD
+https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/07e41745-4900-4d3e-ba9e-526a6e821bdf/1ea1f2e1-1299-4db2-be2f-3c76a446f085/2.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Space (1080p)
+http://190.121.140.222:8081/SPACE/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Padel-time.tv
+https://padel-time.tv/hls/stream.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal RCN (1080p)
+http://181.78.17.228:8081/RCN-HD/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Caracol TV (1080p)
+http://181.78.17.228:8081/CARACOL-HD/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",MATELE HD
+https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/chunklist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Caracol TV (1080p)
+http://190.121.140.222:8081/CARACOL/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal 1 (576p)
+http://138.121.15.230:9002/CANAL-UNO/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal Institucional (576p)
+http://138.121.15.230:9002/CANAL-INSTITUCIONAL/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CINÉ+ family
+http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_famiz/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Clan (1080p)
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15620
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TVN (1080p)
+http://138.121.15.230:9002/TVN/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",OK Merseburg-Querfurt (1080p) [Not 24/7]
+https://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-merseburg_high/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Real Time IT HD
+https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Sony Channel (720p)
+https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ATV
+http://88.212.7.14/live/test_atv_hungary_1200_atk/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TeleNostalgia (720p)
+http://190.124.20.69/TeleNostalgia/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",arte (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/arte/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ATV Spirit
+http://88.212.7.14/live/test_atv_spirit/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",M6 SD (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Sky Sport Tennis (1080p)
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-tennis/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Rai 1 (1080p)
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-1/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Rai 3 (1080p)
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-3/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Rai 2 (1080p)
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-2/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Real Time (1080p)
+http://edge02.cdn.omxx.net/live/it/it/unit/real-time/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Distrito Comedia (720p)
+https://streaming.onnethn.com/DISTRITO_COMEDIA_HD/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Golden (1080p)
+http://190.121.140.222:8081/GOLDEN/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Mahaa Max (576p)
+https://samitaorigin.tangotv.in/MAHAAMAX/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Guarantee News (576p)
+https://samitaorigin.tangotv.in/GAURANTEENEWS/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",NDTV Rajasthan (576p)
+https://samitaorigin.tangotv.in/NDTVRAJASTHAN/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Hi Dost! (576p)
+https://samitaorigin.tangotv.in/HIDOST/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Republic TV (576p)
+https://mumt05.tangotv.in/87NeALx2REPUBLICTV/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Moon TV (576p)
+https://samitaorigin.tangotv.in/MOONTV/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",NewsX World (576p)
+https://samitaorigin.tangotv.in/NEWSXWORLD/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Prameya News7 (576p)
+https://samitaorigin.tangotv.in/PRAMEYANEWS7/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",R Plus Gold (576p)
+https://samitaorigin.tangotv.in/RPLUSGOLD/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",T News (576p)
+https://samitaorigin.tangotv.in/TNEWS/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Shubh Cinema TV (576p)
+https://samitaorigin.tangotv.in/SHUBHCINEMA/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CineMaraton (480p)
+https://live.colatvromania.com/cinemaraton/manifest
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Goldmines Bollywood (576p)
+https://samitaorigin.tangotv.in/GOLDMINESBOLLYWOOD/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Shubh TV (576p)
+https://samitaorigin.tangotv.in/SHUBHTV/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Gujarat First (576p)
+https://samitaorigin.tangotv.in/GUJARATFIRST/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",NDTV India (576p)
+https://samitaorigin.tangotv.in/NDTVINDIA/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Nativa (720p)
+http://190.93.224.42/NATIVA-TV/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Panamericana TV (1080p)
+http://190.93.224.42/PANAMERICANA/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TV Peru (720p)
+http://187.102.210.46/TVPERU/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Horse TV (576p)
+https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Zeleve TV
+https://7.innovatestream.pe:19360/zelevetv/zelevetv.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",EWTN Africa-Asia (576p)
+https://samitaorigin.tangotv.in/EWTN/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Animal Planet Latin America HD (720p)
+https://streaming.onnethn.com/ANIMAL_PLANET_HD/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TNT Latin America Pacific (1080p)
+http://190.121.140.222:8081/TNT/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TCM Latin America (1080p)
+http://190.121.140.222:8081/TCM/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Nicktoons (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/nicktoons/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ACC Network (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/acc_network/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TCM Middle East (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ESPN (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/espn/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",E! East (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/e/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ESPN 2 (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/espn2/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Tennis Channel (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/tennis_channel/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Comedy Central (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/comedy_central/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",AXN Latin America Andes (1080p)
+http://190.121.140.222:8081/AXN/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",MTV (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/mtv/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",NFL Network (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/nfl_network/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",NESN (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/nesn/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Food Network (480p)
+http://edge02.cdn.omxx.net/live/en/us/unit/food_network/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ESPN 2
+https://streaming.onnethn.com/ESPN2_HD/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ESPN 3
+https://streaming.onnethn.com/ESPN3_HD/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Sports Grid
+https://mumbai-edge.smartplaytv.in/SportsGrid/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Dazn 1
+http://wo0dyefk.dienalt.org/iptv/DV3AC2Q6YSR9XE/2531/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Dazn 2
+http://wo0dyefk.dienalt.org/iptv/DV3AC2Q6YSR9XE/2532/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Dazn 1
+http://wo0dyefk.dienalt.org/iptv/DV3AC2Q6YSR9XE/19158/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Dazn 3
+http://wo0dyefk.dienalt.org/iptv/DV3AC2Q6YSR9XE/7062/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Dazn 4
+http://wo0dyefk.dienalt.org/iptv/DV3AC2Q6YSR9XE/2534/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Dazn 5
+http://wo0dyefk.dienalt.org/iptv/DV3AC2Q6YSR9XE/2535/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ZIGGO SPORT 2 HD
+http://wo0dyefk.dienalt.org/iptv/DV3AC2Q6YSR9XE/2561/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",NOVA SPORT 1 HD
+http://wo0dyefk.dienalt.org/iptv/DV3AC2Q6YSR9XE/2555/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ZIGGO SPORT 3 HD
+http://wo0dyefk.dienalt.org/iptv/DV3AC2Q6YSR9XE/2559/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",ZIGGO SPORT LIVE
+http://wo0dyefk.dienalt.org/iptv/DV3AC2Q6YSR9XE/2560/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",RTP Antena 1 Madeira
+https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Rádio RTP Fado
+https://streaming-live.rtp.pt/liveradio/antena1fado80a/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Rádio RTP Zig Zag
+https://streaming-live.rtp.pt/liveradio/zigzag80a/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal 22
+https://5fc584f3f19c9.streamlock.net/canal22/videocanal22/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Rádio RTP Antena 1
+https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Rádio RTP Antena 3
+https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Rádio RTP Lusitânia
+https://streaming-live.rtp.pt/liveradio/lusitania80a/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Rádio RTP Ópera
+https://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Rádio RTP Jazzin'
+https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Rádio RTP Antena 2
+https://streaming-live.rtp.pt/liveradio/antena280a/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Rádio RTP Mundo
+https://streaming-live.rtp.pt/liveradio/rdpint80a/playlist.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Canal 11 Internacional
+https://dy4isoelz3s0x.cloudfront.net/0_hd.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CNN Portugal
+https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/CNN_Portugal.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",CNN Türk
+http://85.117.61.84/cnnturk/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Cine 5
+https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",TVI Ficção
+https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/TVI_Ficcao.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",MYWAY TV 2
+http://45.88.139.156/d/live/out.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/ebbynsyhdbxcfgxfgj/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/AfafgAdoetRtWZM57/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/rELXJLYUFGULIKBHBkdu/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/dsrhshRAfAvfsde/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/da6WMXAksrtyh/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/xdhsjujhxdjujzsrtu/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/ABCxzdsdNews/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/cp24zsdertdjuzsderjzj/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/xdfhdjhfjjAAAFGSDGG/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/MSNetworkstjhhhrts/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/foxnewszsderh/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/talkSPORTAdsdgsdfg/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",未命名
+https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",宇宙大福
+https://live.yang-1989.eu.org/bilibili/27791712
+#EXTINF:-1 group-title="新源-20261225-七轮补2",soywini
+https://live.yang-1989.eu.org/twitch/soywini_
+#EXTINF:-1 group-title="新源-20261225-七轮补2",雪羽婭露露
+https://live.yang-1989.eu.org/twitch/isyourlulu
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Channel 52
+http://str24.l9574.com/503.stream/tracks-v1a1/index.m3u8?%40ShamimHossainOfficial=
+#EXTINF:-1 group-title="新源-20261225-七轮补2",玩祭司的屑鱼w
+https://live.yang-1989.eu.org/bilibili/27781393
+#EXTINF:-1 group-title="新源-20261225-七轮补2",LofiGirl
+https://live.yang-1989.eu.org/bilibili/27519423
+#EXTINF:-1 group-title="新源-20261225-七轮补2",JJ斗地主冠军杯精选
+https://live.yang-1989.eu.org/yy/1355501191
+#EXTINF:-1 group-title="新源-20261225-七轮补2",Beep Beep
+https://mumbai-edge.smartplaytv.in/BeepBeep/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",POWER RANGERS
+https://mumbai-edge.smartplaytv.in/powerrangers/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",The LEGO
+https://mumbai-edge.smartplaytv.in/TheLego/index.m3u8
+#EXTINF:-1 group-title="新源-20261225-七轮补2",深圳超高
+http://38.75.136.137:98/gslb/dsdqpub/sz4k.m3u8?auth=testpub
+#EXTINF:-1 group-title="新源-20261225-七轮补2",女性时尚
+http://38.75.136.137:98/gslb/dsdqbv/nxss.m3u8?auth=test20251009
+#EXTINF:-1 group-title="新源-20261225-七轮补2",中国教育2
+http://38.75.136.137:98/gslb/dsdqbv/cetv2.m3u8?auth=test20251009
+#EXTINF:-1 group-title="新源-20261225-七轮补2",中国教育4
+http://38.75.136.137:98/gslb/dsdqbv/cetv4.m3u8?auth=test20251009
+#EXTINF:-1 group-title="新源-20261225-七轮补2",四海钓鱼
+http://38.75.136.137:98/gslb/dsdqpub/shdy.m3u8?auth=testpub
+#EXTINF:-1 group-title="新源-20261225-七轮补2",黑龙江卫视
+http://38.75.136.137:98/gslb/dsdqbv/hljwshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="新源-20261225-七轮补2",优漫卡通
+http://38.75.136.137:98/gslb/dsdqbv/ymkt.m3u8?auth=test20251009
+#EXTINF:-1 group-title="新源-20261225-七轮补2",厦门卫视
+http://38.75.136.137:98/gslb/dsdqbv/xmws.m3u8?auth=test20251009
