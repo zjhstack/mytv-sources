@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-# MediaTV 直播分类 · 03-卫视 · 2159 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
+# MediaTV 直播分类 · 03-卫视 · 2160 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
 #EXTINF:-1 tvg-name="浙江卫视[1920*1080]" group-title="03-卫视",浙江卫视[1920*1080]
 https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
@@ -2326,18 +2326,18 @@ http://60.13.52.236:65500/newlive/live/hls/26/live.m3u8
 http://218.13.139.26:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="天津卫视" group-title="03-卫视",天津卫视
 http://60.13.52.236:65500/newlive/live/hls/28/live.m3u8
-#EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
-http://61.143.43.2:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
-http://219.147.245.238:25480/newlive/live/hls/40/live.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
 http://120.198.84.146:9901/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
-http://120.198.95.220:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="内蒙古卫视" group-title="03-卫视",内蒙古卫视
-http://61.143.43.2:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="03-卫视",宁夏卫视
 http://120.198.86.186:9901/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
+http://61.143.43.2:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="03-卫视",内蒙古卫视
+http://61.143.43.2:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
+http://120.198.95.220:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
+http://219.147.245.238:25480/newlive/live/hls/40/live.m3u8
 #EXTINF:-1 tvg-name="四川卫视" group-title="03-卫视",四川卫视
 http://183.129.255.66:8480/hls/36/index.m3u8
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="03-卫视",宁夏卫视
@@ -2348,10 +2348,10 @@ http://120.198.95.220:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&down=1
 http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
 #EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
 http://45.192.97.170:8880/play/265887.m3u8
-#EXTINF:-1 tvg-name="湖北卫视" group-title="03-卫视",湖北卫视
-http://120.198.95.220:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
 http://120.198.84.146:9901/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖北卫视" group-title="03-卫视",湖北卫视
+http://120.198.95.220:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="03-卫视",黑龙江卫视
 http://120.40.39.246:352/newlive/live/hls/38/live.m3u8
 #EXTINF:-1 tvg-name="河南卫视" group-title="03-卫视",河南卫视
@@ -2382,14 +2382,14 @@ http://8.138.7.223/tv/xxqg1.php?id=hxws
 http://120.237.39.10:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
 http://120.238.94.82:9901/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="内蒙古卫视" group-title="03-卫视",内蒙古卫视
-http://120.198.86.186:9901/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="云南卫视" group-title="03-卫视",云南卫视
 http://45.192.97.170:8880/play/265901.m3u8
 #EXTINF:-1 tvg-name="青海卫视" group-title="03-卫视",青海卫视
 http://60.13.52.236:65500/newlive/live/hls/44/live.m3u8
 #EXTINF:-1 tvg-name="厦门卫视" group-title="03-卫视",厦门卫视
 http://120.198.86.186:9901/tsfile/live/1093_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="03-卫视",内蒙古卫视
+http://120.198.86.186:9901/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山东卫视" group-title="03-卫视",山东卫视
 http://120.198.95.220:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="大湾区卫视" group-title="03-卫视",大湾区卫视
@@ -2402,32 +2402,32 @@ http://113.26.251.182:8009/hls/57/index.m3u8
 http://61.138.99.166:10080/hls/99/index.m3u8
 #EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
 http://61.138.99.166:10080/hls/88/index.m3u8
-#EXTINF:-1 tvg-name="河北卫视" group-title="03-卫视",河北卫视
-http://61.138.99.166:10080/hls/78/index.m3u8
 #EXTINF:-1 tvg-name="兵团卫视" group-title="03-卫视",兵团卫视
 http://61.138.99.166:10080/hls/89/index.m3u8
+#EXTINF:-1 tvg-name="河北卫视" group-title="03-卫视",河北卫视
+http://61.138.99.166:10080/hls/78/index.m3u8
 #EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
 http://61.138.99.166:10080/hls/90/index.m3u8
-#EXTINF:-1 tvg-name="湖北卫视" group-title="03-卫视",湖北卫视
-http://45.192.97.170:8880/play/265892.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" group-title="03-卫视",湖南卫视
 http://120.198.95.220:9901/tsfile/live/1044_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="湖北卫视" group-title="03-卫视",湖北卫视
+http://45.192.97.170:8880/play/265892.m3u8
 #EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
 http://36.136.38.87:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="河南卫视" group-title="03-卫视",河南卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
 #EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
+#EXTINF:-1 tvg-name="河南卫视" group-title="03-卫视",河南卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
 #EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
 http://120.76.248.139/live/bfgd/4200000083.m3u8$LR•IPV4•29『线路12』
 #EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
 http://36.136.38.87:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="河南卫视" group-title="03-卫视",河南卫视
-http://120.198.95.220:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="山东卫视" group-title="03-卫视",山东卫视
-http://120.198.95.220:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
 http://36.136.38.87:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="山东卫视" group-title="03-卫视",山东卫视
+http://120.198.95.220:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="河南卫视" group-title="03-卫视",河南卫视
+http://120.198.95.220:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="江西卫视" group-title="03-卫视",江西卫视
 http://yncbn.ks-cdn.gitv.tv/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
 #EXTINF:-1 tvg-name="新疆卫视" group-title="03-卫视",新疆卫视
@@ -2438,12 +2438,12 @@ http://120.198.86.186:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=
 http://113.26.202.52:1299/tsfile/live/0116_1.m3u8
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="03-卫视",宁夏卫视
 http://61.138.99.166:10080/hls/93/index.m3u8
-#EXTINF:-1 tvg-name="内蒙古蒙语卫视" group-title="03-卫视",内蒙古蒙语卫视
-http://8.138.7.223/so/tool/live/20261205082241_00014.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8
 #EXTINF:-1 tvg-name="吉林卫视" group-title="03-卫视",吉林卫视
 http://36.136.38.87:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•9『线路7』
+#EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8
+#EXTINF:-1 tvg-name="内蒙古蒙语卫视" group-title="03-卫视",内蒙古蒙语卫视
+http://8.138.7.223/so/tool/live/20261205082241_00014.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="03-卫视",内蒙古卫视
 http://120.76.248.139/live/bfgd/4200000110.m3u8#http://play1-qk.nmtv.cn/live/1769652018126032.m3u8#https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#https://live.264788.xyz/channel/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#http://101.35.240.114:88/live.php?id=内蒙古卫视
 #EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
@@ -2452,20 +2452,20 @@ http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
 http://112.92.129.95:9898/hls/40/index.m3u8
 #EXTINF:-1 tvg-name="新疆卫视" group-title="03-卫视",新疆卫视
 http://183.11.239.36:808/hls/65/index.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" group-title="03-卫视",湖北卫视
+http://by4.nty.tv189.cn/live/tm-dxhbws-4000k.m3u8
 #EXTINF:-1 tvg-name="山西卫视" group-title="03-卫视",山西卫视
 http://120.198.95.220:9901/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="江西卫视" group-title="03-卫视",江西卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
-#EXTINF:-1 tvg-name="湖北卫视" group-title="03-卫视",湖北卫视
-http://by4.nty.tv189.cn/live/tm-dxhbws-4000k.m3u8
-#EXTINF:-1 tvg-name="山西卫视" group-title="03-卫视",山西卫视
-http://120.198.95.220:9901/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="山西卫视" group-title="03-卫视",山西卫视
 http://120.76.248.139/live/bfgd/4200000109.m3u8$LR•IPV4•29『线路3』
-#EXTINF:-1 tvg-name="湖南卫视" group-title="03-卫视",湖南卫视
-http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8#https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8#http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8#http://101.35.240.114:88/live.php?id=湖南卫视
+#EXTINF:-1 tvg-name="山西卫视" group-title="03-卫视",山西卫视
+http://120.198.95.220:9901/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
 http://36.136.38.87:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖南卫视" group-title="03-卫视",湖南卫视
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8#https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8#http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8#http://101.35.240.114:88/live.php?id=湖南卫视
 #EXTINF:-1 tvg-name="云南卫视" group-title="03-卫视",云南卫视
 http://120.198.95.220:9901/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="兵团卫视" group-title="03-卫视",兵团卫视
@@ -2474,22 +2474,22 @@ http://112.92.129.95:9898/hls/77/index.m3u8
 http://111.61.236.247:9081/hls/41/index.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
 https://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
-#EXTINF:-1 tvg-name="山东卫视" group-title="03-卫视",山东卫视
-http://120.238.94.82:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="贵州卫视" group-title="03-卫视",贵州卫视
 http://113.26.251.182:8009/hls/37/index.m3u8
 #EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
 http://120.198.95.220:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="山东卫视" group-title="03-卫视",山东卫视
+http://120.238.94.82:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
 http://120.198.95.220:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
 http://120.198.95.220:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="少儿卫视" group-title="03-卫视",少儿卫视
-http://120.198.95.220:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
 http://113.26.251.182:8009/hls/36/index.m3u8
 #EXTINF:-1 tvg-name="海南卫视" group-title="03-卫视",海南卫视
 http://by4.nty.tv189.cn/live/tm-yshnws-4000k.m3u8
+#EXTINF:-1 tvg-name="少儿卫视" group-title="03-卫视",少儿卫视
+http://120.198.95.220:9901/tsfile/live/1032_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河北卫视" group-title="03-卫视",河北卫视
 http://114.242.62.109:888/hls/46/index.m3u8
 #EXTINF:-1 tvg-name="广东卫视" group-title="03-卫视",广东卫视
@@ -2500,16 +2500,16 @@ http://120.198.95.220:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=
 http://36.136.38.87:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖北卫视高清" group-title="03-卫视",湖北卫视高清
 http://113.26.251.182:8009/hls/39/index.m3u8
-#EXTINF:-1 tvg-name="海南卫视" group-title="03-卫视",海南卫视
-http://113.26.251.182:8009/hls/56/index.m3u8
 #EXTINF:-1 tvg-name="青海卫视" group-title="03-卫视",青海卫视
 http://61.138.99.166:10080/hls/96/index.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
 http://111.61.236.247:9081/hls/40/index.m3u8
-#EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
+#EXTINF:-1 tvg-name="海南卫视" group-title="03-卫视",海南卫视
+http://113.26.251.182:8009/hls/56/index.m3u8
 #EXTINF:-1 tvg-name="河北卫视高清" group-title="03-卫视",河北卫视高清
 http://113.26.251.182:8009/hls/45/index.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
 #EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
 http://yncbn.ks-cdn.gitv.tv/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="03-卫视",云南卫视
@@ -2524,16 +2524,16 @@ http://111.61.236.247:9081/hls/42/index.m3u8
 http://113.26.251.182:8009/hls/45/index.m3u8#udp://113.26.251.182:8009:10001
 #EXTINF:-1 tvg-name="东方卫视4K" group-title="03-卫视",东方卫视4K
 http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-#EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
-http://111.61.236.247:9081/hls/27/index.m3u8
 #EXTINF:-1 tvg-name="湖北卫视" group-title="03-卫视",湖北卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
+http://111.61.236.247:9081/hls/27/index.m3u8
 #EXTINF:-1 tvg-name="江西卫视" group-title="03-卫视",江西卫视
 http://113.26.202.52:1299/tsfile/live/0138_1.m3u8
-#EXTINF:-1 tvg-name="湖南卫视高清" group-title="03-卫视",湖南卫视高清
-http://113.26.251.182:8009/hls/31/index.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视高清" group-title="03-卫视",黑龙江卫视高清
 http://113.26.251.182:8009/hls/44/index.m3u8
+#EXTINF:-1 tvg-name="湖南卫视高清" group-title="03-卫视",湖南卫视高清
+http://113.26.251.182:8009/hls/31/index.m3u8
 #EXTINF:-1 tvg-name="山东卫视" group-title="03-卫视",山东卫视
 http://61.138.99.166:1080/hls/83/index.m3u8
 #EXTINF:-1 tvg-name="重庆卫视" group-title="03-卫视",重庆卫视
@@ -2558,10 +2558,10 @@ http://36.136.38.87:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
 http://8.138.7.223/so/tool/live/20261205082241_00001.m3u8
 #EXTINF:-1 tvg-name="河北卫视" group-title="03-卫视",河北卫视
 http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
-#EXTINF:-1 tvg-name="江西卫视高清" group-title="03-卫视",江西卫视高清
-http://113.26.251.182:8009/hls/49/index.m3u8
 #EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
 http://39.165.39.49:85/tsfile/live/1149_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="江西卫视高清" group-title="03-卫视",江西卫视高清
+http://113.26.251.182:8009/hls/49/index.m3u8
 #EXTINF:-1 tvg-name="吉林卫视" group-title="03-卫视",吉林卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="03-卫视",内蒙古卫视
@@ -2582,16 +2582,16 @@ http://120.198.95.220:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=
 http://srs.iyb983.cn/video/CYS/index.m3u8
 #EXTINF:-1 tvg-name="山东卫视高清" group-title="03-卫视",山东卫视高清
 http://113.26.251.182:8009/hls/41/index.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
+http://113.26.202.52:1299/tsfile/live/0121_1.m3u8
 #EXTINF:-1 tvg-name="青海卫视" group-title="03-卫视",青海卫视
 http://113.26.251.182:8009/hls/53/index.m3u8
 #EXTINF:-1 tvg-name="厦门卫视" group-title="03-卫视",厦门卫视
 http://183.250.156.180:9999/newlive/live/hls/27/live.m3u8
-#EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
-http://113.26.202.52:1299/tsfile/live/0121_1.m3u8
-#EXTINF:-1 tvg-name="广东卫视" group-title="03-卫视",广东卫视
-http://mg.hmysapp.cn:177/gdtv.php?id=43
 #EXTINF:-1 tvg-name="深圳卫视高清" group-title="03-卫视",深圳卫视高清
 http://113.26.251.182:8009/hls/42/index.m3u8
+#EXTINF:-1 tvg-name="广东卫视" group-title="03-卫视",广东卫视
+http://mg.hmysapp.cn:177/gdtv.php?id=43
 #EXTINF:-1 tvg-name="山西卫视高清" group-title="03-卫视",山西卫视高清
 http://113.26.251.182:8009/hls/19/index.m3u8
 #EXTINF:-1 tvg-name="河北卫视" group-title="03-卫视",河北卫视
@@ -2604,20 +2604,20 @@ http://113.26.251.182:8009/hls/38/index.m3u8
 http://45.192.97.170:8880/play/1635.m3u8
 #EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
+#EXTINF:-1 tvg-name="西藏卫视" group-title="03-卫视",西藏卫视
+http://113.26.251.182:8009/hls/54/index.m3u8
 #EXTINF:-1 tvg-name="海南卫视" group-title="03-卫视",海南卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
 #EXTINF:-1 tvg-name="重庆卫视" group-title="03-卫视",重庆卫视
 http://gaoyitv.6600.org:9901/tsfile/live/faacts/0142_2.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="西藏卫视" group-title="03-卫视",西藏卫视
-http://113.26.251.182:8009/hls/54/index.m3u8
 #EXTINF:-1 tvg-name="四川卫视高清" group-title="03-卫视",四川卫视高清
 http://113.26.251.182:8009/hls/38/index.m3u8#udp://113.26.251.182:8009:10001
 #EXTINF:-1 tvg-name="天津卫视高清" group-title="03-卫视",天津卫视高清
 http://113.26.251.182:8009/hls/40/index.m3u8
-#EXTINF:-1 tvg-name="安多卫视" group-title="03-卫视",安多卫视
-http://8.138.7.223/so/tool/live/20261205082241_00020.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
 http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="安多卫视" group-title="03-卫视",安多卫视
+http://8.138.7.223/so/tool/live/20261205082241_00020.m3u8
 #EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
 http://120.40.39.246:352/newlive/live/hls/28/live.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="03-卫视",云南卫视
@@ -2632,52 +2632,52 @@ http://38.75.136.137:98/gslb/dsdqpub/gswshd.m3u8?auth=testpub
 http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="山西卫视" group-title="03-卫视",山西卫视
 http://113.25.252.226:9901/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
-http://45.192.97.170:8880/play/265904.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" group-title="03-卫视",湖南卫视
 http://120.238.84.45:9901/tsfile/live/1043_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
+http://45.192.97.170:8880/play/265904.m3u8
+#EXTINF:-1 tvg-name="河南卫视" group-title="03-卫视",河南卫视
+http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="广东卫视4K" group-title="03-卫视",广东卫视4K
 http://38.75.136.137:98/gslb/dsdqpub/gdws4k.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="海峡卫视" group-title="03-卫视",海峡卫视
 http://38.75.136.137:98/gslb/dsdqbv/hxws.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="河南卫视" group-title="03-卫视",河南卫视
-http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
 http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="广东卫视" group-title="03-卫视",广东卫视
-http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="重庆卫视" group-title="03-卫视",重庆卫视
 http://38.75.136.137:98/gslb/dsdqpub/cqwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="浙江卫视高清" group-title="03-卫视",浙江卫视高清
-http://113.26.251.182:8009/hls/35/index.m3u8
+#EXTINF:-1 tvg-name="广东卫视" group-title="03-卫视",广东卫视
+http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="青海卫视" group-title="03-卫视",青海卫视
 http://38.75.136.137:98/gslb/dsdqpub/qhws.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="贵州卫视" group-title="03-卫视",贵州卫视
 http://120.198.84.146:9901/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
-http://38.75.136.137:98/gslb/dsdqpub/bjwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="浙江卫视高清" group-title="03-卫视",浙江卫视高清
+http://113.26.251.182:8009/hls/35/index.m3u8
 #EXTINF:-1 tvg-name="新疆卫视" group-title="03-卫视",新疆卫视
 http://113.26.251.182:8009/hls/55/index.m3u8
-#EXTINF:-1 tvg-name="江西卫视" group-title="03-卫视",江西卫视
-http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="陕西卫视" group-title="03-卫视",陕西卫视
-http://38.75.136.137:98/gslb/dsdqpub/sxwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="03-卫视",内蒙古卫视
 http://38.75.136.137:98/gslb/dsdqpub/nmgws.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="陕西卫视" group-title="03-卫视",陕西卫视
+http://38.75.136.137:98/gslb/dsdqpub/sxwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
+http://38.75.136.137:98/gslb/dsdqpub/bjwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="江西卫视" group-title="03-卫视",江西卫视
+http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
 http://120.76.248.139/live/bfgd/4200000141.m3u8$LR•IPV4•29『线路12』
-#EXTINF:-1 tvg-name="海南卫视" group-title="03-卫视",海南卫视
-http://113.195.172.192:1808/hls/55/index.m3u8
 #EXTINF:-1 tvg-name="广东卫视" group-title="03-卫视",广东卫视
 http://45.192.97.170:8880/play/1675.m3u8
+#EXTINF:-1 tvg-name="海南卫视" group-title="03-卫视",海南卫视
+http://113.195.172.192:1808/hls/55/index.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
 http://61.138.99.166:1080/hls/66/index.m3u8
 #EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
 http://38.75.136.137:98/gslb/dsdqpub/ahwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
-http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="江苏卫视" group-title="03-卫视",江苏卫视
 http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
+http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="湖北卫视" group-title="03-卫视",湖北卫视
 http://38.75.136.137:98/gslb/dsdqpub/hbwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
@@ -2698,106 +2698,106 @@ http://173.208.212.130:8181/1080p/dnws.m3u8
 http://173.208.212.130:8181/720p/bjwshd.m3u8
 #EXTINF:-1 tvg-name="青海卫视" group-title="03-卫视",青海卫视
 http://107.150.60.122/live/qhws.m3u8
-#EXTINF:-1 tvg-name="河北卫视" group-title="03-卫视",河北卫视
-http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
 http://120.76.248.139/live/bfgd/4200000058.m3u8$LR•IPV4•29『线路11』
+#EXTINF:-1 tvg-name="河北卫视" group-title="03-卫视",河北卫视
+http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="深圳卫视4K" group-title="03-卫视",深圳卫视4K
 http://107.150.60.122/live/szws4k.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" group-title="03-卫视",陕西卫视
 http://107.150.60.122/live/snwshd.m3u8
-#EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
-http://107.150.60.122/live/dfwshd.m3u8
-#EXTINF:-1 tvg-name="陕西卫视" group-title="03-卫视",陕西卫视
-http://173.208.212.130:8181/1080p/snwshd.m3u8
-#EXTINF:-1 tvg-name="四川卫视" group-title="03-卫视",四川卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
 #EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
 http://173.208.212.130:8181/720p/szws.m3u8
+#EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
+http://107.150.60.122/live/dfwshd.m3u8
+#EXTINF:-1 tvg-name="四川卫视" group-title="03-卫视",四川卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" group-title="03-卫视",陕西卫视
+http://173.208.212.130:8181/1080p/snwshd.m3u8
 #EXTINF:-1 tvg-name="江苏卫视" group-title="03-卫视",江苏卫视
 http://173.208.212.130:8181/1080p/jsws.m3u8
-#EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
-http://198.204.228.26/live/dnwshd.m3u8
 #EXTINF:-1 tvg-name="西藏卫视" group-title="03-卫视",西藏卫视
 http://192.151.150.154/live/xzws.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
+http://107.150.60.122/live/zjwshd.m3u8
+#EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
+http://198.204.228.26/live/dnwshd.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="03-卫视",内蒙古卫视
 http://113.26.202.52:1299/tsfile/live/0109_1.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
-http://107.150.60.122/live/zjwshd.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
 http://198.204.228.26/live/zjwshd.m3u8
-#EXTINF:-1 tvg-name="青海卫视" group-title="03-卫视",青海卫视
-http://198.204.228.26/live/qhws.m3u8
 #EXTINF:-1 tvg-name="山西卫视" group-title="03-卫视",山西卫视
 http://173.208.212.130:8181/720p/sxwshd.m3u8
-#EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
-http://173.208.212.130:8181/720p/ahws.m3u8
+#EXTINF:-1 tvg-name="青海卫视" group-title="03-卫视",青海卫视
+http://198.204.228.26/live/qhws.m3u8
 #EXTINF:-1 tvg-name="浙江卫视4K" group-title="03-卫视",浙江卫视4K
 http://107.150.60.122/live/zjws4k.m3u8
-#EXTINF:-1 tvg-name="广东卫视" group-title="03-卫视",广东卫视
-http://107.150.60.122/live/gdwshd.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
+http://173.208.212.130:8181/720p/ahws.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
 http://173.208.212.130:8181/720p/dfws.m3u8
 #EXTINF:-1 tvg-name="青海卫视" group-title="03-卫视",青海卫视
 http://192.151.150.154/live/qhws.m3u8
+#EXTINF:-1 tvg-name="广东卫视" group-title="03-卫视",广东卫视
+http://107.150.60.122/live/gdwshd.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="03-卫视",黑龙江卫视
 http://36.136.38.87:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="大湾区卫视" group-title="03-卫视",大湾区卫视
 http://192.151.150.154/live/nfws.m3u8
-#EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
-http://192.151.150.154/live/ahwshd.m3u8
-#EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
-http://198.204.228.26/live/gxwshd.m3u8
 #EXTINF:-1 tvg-name="吉林卫视" group-title="03-卫视",吉林卫视
 http://by4.nty.tv189.cn/live/tm-ysjlws-4000k.m3u8
+#EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
+http://198.204.228.26/live/gxwshd.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
+http://192.151.150.154/live/ahwshd.m3u8
 #EXTINF:-1 tvg-name="江苏卫视" group-title="03-卫视",江苏卫视
 http://107.150.60.122/live/jswshd.m3u8
-#EXTINF:-1 tvg-name="江苏卫视4K" group-title="03-卫视",江苏卫视4K
-http://107.150.60.122/live/jsws4k.m3u8
 #EXTINF:-1 tvg-name="广东卫视HD" group-title="03-卫视",广东卫视HD
 http://192.151.150.154/live/gdwshd.m3u8
-#EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
-http://gaoyitv.6600.org:9901/tsfile/live/faacts/0122_2.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="江苏卫视4K" group-title="03-卫视",江苏卫视4K
+http://107.150.60.122/live/jsws4k.m3u8
 #EXTINF:-1 tvg-name="西藏卫视" group-title="03-卫视",西藏卫视
 http://107.150.60.122/live/xzws.m3u8
-#EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
-http://39.165.39.49:85/tsfile/live/1141_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="山东卫视4K" group-title="03-卫视",山东卫视4K
 http://192.187.124.34:81/live/sdws4k.m3u8
 #EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0122_2.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
+http://39.165.39.49:85/tsfile/live/1141_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
 http://173.208.212.130:8181/1080p/bjws.m3u8
-#EXTINF:-1 tvg-name="四川卫视4K" group-title="03-卫视",四川卫视4K
-http://192.187.124.34:81/live/scws4k.m3u8
-#EXTINF:-1 tvg-name="湖北卫视" group-title="03-卫视",湖北卫视
-http://198.204.228.26/live/hbwshd.m3u8
 #EXTINF:-1 tvg-name="新疆卫视" group-title="03-卫视",新疆卫视
 http://38.75.136.137:98/gslb/dsdqbv/xjws.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="江苏卫视4K" group-title="03-卫视",江苏卫视4K
-http://192.187.124.34:81/live/jsws4k.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" group-title="03-卫视",湖北卫视
+http://198.204.228.26/live/hbwshd.m3u8
+#EXTINF:-1 tvg-name="四川卫视4K" group-title="03-卫视",四川卫视4K
+http://192.187.124.34:81/live/scws4k.m3u8
 #EXTINF:-1 tvg-name="浙江卫视4K" group-title="03-卫视",浙江卫视4K
 http://192.187.124.34:81/live/zjws4k.m3u8
+#EXTINF:-1 tvg-name="江苏卫视4K" group-title="03-卫视",江苏卫视4K
+http://192.187.124.34:81/live/jsws4k.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
 http://yncbn.ks-cdn.gitv.tv/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="03-卫视",内蒙古卫视
 http://107.150.60.122/live/nmgws.m3u8
-#EXTINF:-1 tvg-name="湖北卫视" group-title="03-卫视",湖北卫视
-http://120.238.84.45:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
 http://107.150.60.122/live/dnwshd.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" group-title="03-卫视",湖北卫视
+http://120.238.84.45:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广东卫视" group-title="03-卫视",广东卫视
 http://173.208.212.130:8181/1080p/gdws.m3u8
-#EXTINF:-1 tvg-name="山东卫视4K" group-title="03-卫视",山东卫视4K
-http://192.151.150.154/live/sdws4k.m3u8
 #EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
 http://198.204.228.26/live/ahwshd.m3u8
+#EXTINF:-1 tvg-name="山东卫视4K" group-title="03-卫视",山东卫视4K
+http://192.151.150.154/live/sdws4k.m3u8
 #EXTINF:-1 tvg-name="广东卫视4k" group-title="03-卫视",广东卫视4k
 http://198.204.228.26/live/gdws4k.m3u8
 #EXTINF:-1 tvg-name="江苏卫视" group-title="03-卫视",江苏卫视
 http://198.204.228.26/live/jswshd.m3u8
-#EXTINF:-1 tvg-name="海峡卫视" group-title="03-卫视",海峡卫视
-http://198.204.228.26/live/hxws.m3u8
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="03-卫视",宁夏卫视
 http://107.150.60.122/live/nxws.m3u8
+#EXTINF:-1 tvg-name="海峡卫视" group-title="03-卫视",海峡卫视
+http://198.204.228.26/live/hxws.m3u8
 #EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
 http://107.150.60.122/live/szwshd.m3u8
 #EXTINF:-1 tvg-name="吉林卫视" group-title="03-卫视",吉林卫视
@@ -2810,10 +2810,10 @@ http://198.204.228.26/live/gdwshd.m3u8
 http://192.151.150.154/live/hbwshd.m3u8
 #EXTINF:-1 tvg-name="湖南卫视4K" group-title="03-卫视",湖南卫视4K
 http://192.187.124.34:81/live/hnws4k.m3u8
-#EXTINF:-1 tvg-name="河南卫视" group-title="03-卫视",河南卫视
-http://107.150.60.122/live/hawshd.m3u8
 #EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
 http://198.204.228.26/live/szwshd.m3u8
+#EXTINF:-1 tvg-name="河南卫视" group-title="03-卫视",河南卫视
+http://107.150.60.122/live/hawshd.m3u8
 #EXTINF:-1 tvg-name="山东卫视4K" group-title="03-卫视",山东卫视4K
 http://107.150.60.122/live/sdws4k.m3u8
 #EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
@@ -2838,30 +2838,30 @@ http://8.138.7.223/so/tool/live/20261205082241_00017.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/lnwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="江西卫视" group-title="03-卫视",江西卫视
 http://36.136.38.87:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•6『线路3』
-#EXTINF:-1 tvg-name="山东卫视" group-title="03-卫视",山东卫视
-http://38.75.136.137:98/gslb/dsdqbv/sdwshd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
-http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="兵团卫视" group-title="03-卫视",兵团卫视
 http://38.75.136.137:98/gslb/dsdqbv/btws.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
+http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="山东卫视" group-title="03-卫视",山东卫视
+http://38.75.136.137:98/gslb/dsdqbv/sdwshd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="03-卫视",甘肃卫视
+http://38.75.136.137:98/gslb/dsdqbv/gswshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="贵州卫视" group-title="03-卫视",贵州卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="03-卫视",黑龙江卫视
 http://yncbn.ks-cdn.gitv.tv/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
-#EXTINF:-1 tvg-name="甘肃卫视" group-title="03-卫视",甘肃卫视
-http://38.75.136.137:98/gslb/dsdqbv/gswshd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="03-卫视",黑龙江卫视
-http://120.40.39.246:352/newlive/live/hls/29/live.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" group-title="03-卫视",湖南卫视
 http://36.136.38.87:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="03-卫视",黑龙江卫视
+http://120.40.39.246:352/newlive/live/hls/29/live.m3u8
 #EXTINF:-1 tvg-name="江苏卫视4K" group-title="03-卫视",江苏卫视4K
 http://go.kdsvip.top/ysp/jsws
 #EXTINF:-1 tvg-name="大湾区卫视" group-title="03-卫视",大湾区卫视
 http://38.75.136.137:98/gslb/dsdqbv/nfws.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="旅游卫视" group-title="03-卫视",旅游卫视
-http://36.136.38.87:9901/tsfile/live/0114_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山西卫视" group-title="03-卫视",山西卫视
 http://113.26.202.52:1299/tsfile/live/0118_1.m3u8
+#EXTINF:-1 tvg-name="旅游卫视" group-title="03-卫视",旅游卫视
+http://36.136.38.87:9901/tsfile/live/0114_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="03-卫视",内蒙古卫视
 http://198.204.228.26/live/nmgws.m3u8
 #EXTINF:-1 tvg-name="广东卫视" group-title="03-卫视",广东卫视
@@ -2872,16 +2872,16 @@ http://go.kdsvip.top/ysp/henws
 http://36.136.38.87:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广东卫视" group-title="03-卫视",广东卫视
 http://120.198.95.220:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="西藏卫视" group-title="03-卫视",西藏卫视
-http://113.26.202.52:1299/tsfile/live/0111_1.m3u8
 #EXTINF:-1 tvg-name="四川卫视4K" group-title="03-卫视",四川卫视4K
 http://173.208.212.130:8181/720p/scwshd.m3u8
-#EXTINF:-1 tvg-name="湖北卫视" group-title="03-卫视",湖北卫视
-http://38.75.136.137:98/gslb/dsdqbv/hbwshd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="西藏卫视" group-title="03-卫视",西藏卫视
+http://113.26.202.52:1299/tsfile/live/0111_1.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" group-title="03-卫视",陕西卫视
 http://113.26.202.52:1299/tsfile/live/0136_1.m3u8
 #EXTINF:-1 tvg-name="重庆卫视" group-title="03-卫视",重庆卫视
 http://120.238.94.82:9901/tsfile/live/1078_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖北卫视" group-title="03-卫视",湖北卫视
+http://38.75.136.137:98/gslb/dsdqbv/hbwshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="03-卫视",宁夏卫视
 http://183.11.239.36:808/hls/106/index.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="03-卫视",云南卫视
@@ -2908,20 +2908,20 @@ http://36.136.38.87:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=1&authid=0
 http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
 http://120.40.39.246:352/newlive/live/hls/23/live.m3u8
-#EXTINF:-1 tvg-name="四川卫视" group-title="03-卫视",四川卫视
-http://120.40.39.246:352/newlive/live/hls/33/live.m3u8
 #EXTINF:-1 tvg-name="北京卫视4K" group-title="03-卫视",北京卫视4K
 http://go.kdsvip.top/ysp/bjws
+#EXTINF:-1 tvg-name="四川卫视" group-title="03-卫视",四川卫视
+http://120.40.39.246:352/newlive/live/hls/33/live.m3u8
 #EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
 http://192.151.150.154/live/gxwshd.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
-http://219.147.245.238:25480/newlive/live/hls/100/live.m3u8
-#EXTINF:-1 tvg-name="深圳卫视4K" group-title="03-卫视",深圳卫视4K
-http://go.kdsvip.top/ysp/szws
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="03-卫视",黑龙江卫视
-http://go.kdsvip.top/ysp/hljws
 #EXTINF:-1 tvg-name="四川卫视4K" group-title="03-卫视",四川卫视4K
 http://go.kdsvip.top/ysp/scws
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="03-卫视",黑龙江卫视
+http://go.kdsvip.top/ysp/hljws
+#EXTINF:-1 tvg-name="深圳卫视4K" group-title="03-卫视",深圳卫视4K
+http://go.kdsvip.top/ysp/szws
+#EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
+http://219.147.245.238:25480/newlive/live/hls/100/live.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
 http://120.40.39.246:352/newlive/live/hls/35/live.m3u8
 #EXTINF:-1 tvg-name="江苏卫视" group-title="03-卫视",江苏卫视
@@ -2970,18 +2970,18 @@ http://120.40.39.246:352/newlive/live/hls/21/live.m3u8
 http://go.kdsvip.top/ysp/lnws
 #EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
 http://112.99.193.34:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="西藏卫视" group-title="03-卫视",西藏卫视
-http://120.238.84.45:9901/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="新疆卫视" group-title="03-卫视",新疆卫视
 http://113.26.202.52:1299/tsfile/live/0110_1.m3u8
+#EXTINF:-1 tvg-name="西藏卫视" group-title="03-卫视",西藏卫视
+http://120.238.84.45:9901/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="贵州卫视" group-title="03-卫视",贵州卫视
 http://38.75.136.137:98/gslb/dsdqpub/gzwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="重庆卫视" group-title="03-卫视",重庆卫视
 http://182.91.124.224:8801/tsfile/live/1073_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
-http://219.147.245.238:25480/newlive/live/hls/105/live.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="03-卫视",云南卫视
 https://hwapi.yntv.net/ew265l/z1z6s5.m3u8
+#EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
+http://219.147.245.238:25480/newlive/live/hls/105/live.m3u8
 #EXTINF:-1 tvg-name="河南卫视" group-title="03-卫视",河南卫视
 http://120.238.84.45:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="03-卫视",黑龙江卫视
@@ -2992,10 +2992,10 @@ http://173.208.212.130:8181/720p/haws.m3u8$LR•10•IPV4『线路8』
 http://107.150.60.122/live/ahwshd.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="03-卫视",云南卫视
 http://219.147.245.238:25480/newlive/live/hls/41/live.m3u8
-#EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
-http://118.122.144.115:8888/newlive/live/hls/29/live.m3u8
 #EXTINF:-1 tvg-name="湖北卫视" group-title="03-卫视",湖北卫视
 http://120.40.39.246:352/newlive/live/hls/27/live.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
+http://118.122.144.115:8888/newlive/live/hls/29/live.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="03-卫视",黑龙江卫视
 http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="山东卫视4K" group-title="03-卫视",山东卫视4K
@@ -3014,18 +3014,18 @@ http://36.136.38.87:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0$
 https://tvbox.catvod.com/aliiptv/live/xkws.m3u8?h=2d40861ba19d09a657ef64afe0a8564f&e=1798179059
 #EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
 http://198.204.228.26/live/bjwshd.m3u8
-#EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
-http://36.136.38.87:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•8『线路4』
 #EXTINF:-1 tvg-name="贵州卫视" group-title="03-卫视",贵州卫视
 http://36.136.38.87:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•5『线路2』
 #EXTINF:-1 tvg-name="湖北卫视" group-title="03-卫视",湖北卫视
 http://173.208.212.130:8181/1080p/hbws.m3u8
+#EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
+http://36.136.38.87:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•8『线路4』
 #EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
 http://36.136.38.87:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•14『线路11』
-#EXTINF:-1 tvg-name="湖南卫视" group-title="03-卫视",湖南卫视
-http://yncbn.ks-cdn.gitv.tv/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
 #EXTINF:-1 tvg-name="人间卫视" group-title="03-卫视",人间卫视
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w614428743.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" group-title="03-卫视",湖南卫视
+http://yncbn.ks-cdn.gitv.tv/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
 #EXTINF:-1 tvg-name="河南卫视" group-title="03-卫视",河南卫视
 http://36.136.38.87:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•8『线路4』
 #EXTINF:-1 tvg-name="❤️河南卫视4K" group-title="03-卫视",❤️河南卫视4K
@@ -3078,20 +3078,20 @@ http://173.208.212.130:8181/720p/bjws.m3u8
 http://38.75.136.137:98/gslb/dsdqbv/cqwshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
 http://219.147.245.238:25480/newlive/live/hls/99/live.m3u8
-#EXTINF:-1 tvg-name="内蒙古卫视" group-title="03-卫视",内蒙古卫视
-http://38.75.136.137:98/gslb/dsdqbv/nmgws.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
 http://116.228.170.214:9003/hls/23/index.m3u8
 #EXTINF:-1 tvg-name="河北卫视" group-title="03-卫视",河北卫视
 http://45.192.97.170:8880/play/265905.m3u8
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="03-卫视",内蒙古卫视
+http://38.75.136.137:98/gslb/dsdqbv/nmgws.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="四川卫视4K" group-title="03-卫视",四川卫视4K
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scws4k
 #EXTINF:-1 tvg-name="湖南卫视" group-title="03-卫视",湖南卫视
 http://107.150.60.122/live/hnwshd.m3u8
-#EXTINF:-1 tvg-name="厦门卫视" group-title="03-卫视",厦门卫视
-http://38.75.136.137:98/gslb/dsdqbv/xmws.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="山东卫视" group-title="03-卫视",山东卫视
 http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8
+#EXTINF:-1 tvg-name="厦门卫视" group-title="03-卫视",厦门卫视
+http://38.75.136.137:98/gslb/dsdqbv/xmws.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
 http://120.196.235.42:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="贵州卫视" group-title="03-卫视",贵州卫视
@@ -3100,60 +3100,60 @@ http://173.208.212.130:8181/1080p/gzwshd.m3u8
 http://45.192.97.170:8880/play/10115.m3u8
 #EXTINF:-1 tvg-name="广东卫视" group-title="03-卫视",广东卫视
 http://120.238.85.131:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="江西卫视" group-title="03-卫视",江西卫视
-http://198.204.228.26/live/jxwshd.m3u8
-#EXTINF:-1 tvg-name="天津卫视" group-title="03-卫视",天津卫视
-https://piccpndks.v.kcdnvip.com/audio/tianjin_2/index.m3u8
 #EXTINF:-1 tvg-name="河北卫视" group-title="03-卫视",河北卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd
+#EXTINF:-1 tvg-name="天津卫视" group-title="03-卫视",天津卫视
+https://piccpndks.v.kcdnvip.com/audio/tianjin_2/index.m3u8
 #EXTINF:-1 tvg-name="吉林卫视" group-title="03-卫视",吉林卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd
+#EXTINF:-1 tvg-name="江西卫视" group-title="03-卫视",江西卫视
+http://198.204.228.26/live/jxwshd.m3u8
 #EXTINF:-1 tvg-name="兵团卫视" group-title="03-卫视",兵团卫视
 http://38.75.136.137:98/gslb/dsdqpub/btws.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="山东卫视" group-title="03-卫视",山东卫视
 http://116.228.170.214:9003/hls/36/index.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd
+#EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
+http://192.151.150.154/live/szwshd.m3u8
 #EXTINF:-1 tvg-name="重庆卫视" group-title="03-卫视",重庆卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd
 #EXTINF:-1 tvg-name="江苏卫视4k" group-title="03-卫视",江苏卫视4k
 http://198.204.228.26/live/jsws4k.m3u8
-#EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
-http://192.151.150.154/live/szwshd.m3u8
 #EXTINF:-1 tvg-name="江西卫视" group-title="03-卫视",江西卫视
 http://107.150.60.122/live/jxwshd.m3u8
 #EXTINF:-1 tvg-name="湖北卫视" group-title="03-卫视",湖北卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd
-#EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
-http://45.192.97.170:8880/play/1864.m3u8
 #EXTINF:-1 tvg-name="天津卫视" group-title="03-卫视",天津卫视
 http://120.238.84.45:9901/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
+http://45.192.97.170:8880/play/1864.m3u8
 #EXTINF:-1 tvg-name="重庆卫视" group-title="03-卫视",重庆卫视
 http://116.228.170.214:9003/hls/26/index.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="03-卫视",云南卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd
 #EXTINF:-1 tvg-name="江苏卫视" group-title="03-卫视",江苏卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd
-#EXTINF:-1 tvg-name="西藏卫视" group-title="03-卫视",西藏卫视
-http://by4.nty.tv189.cn/live/tm-dxxzws-4000k.m3u8
 #EXTINF:-1 tvg-name="农林卫视" group-title="03-卫视",农林卫视
 http://173.208.212.130:8181/1080p/snnl.m3u8
 #EXTINF:-1 tvg-name="农林卫视" group-title="03-卫视",农林卫视
 http://107.150.60.122/live/snnl.m3u8
-#EXTINF:-1 tvg-name="四川卫视" group-title="03-卫视",四川卫视
-http://219.147.245.238:25480/newlive/live/hls/85/live.m3u8
+#EXTINF:-1 tvg-name="西藏卫视" group-title="03-卫视",西藏卫视
+http://by4.nty.tv189.cn/live/tm-dxxzws-4000k.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" group-title="03-卫视",湖南卫视
 http://173.208.212.130:8181/720p/hnws4k.m3u8
+#EXTINF:-1 tvg-name="四川卫视" group-title="03-卫视",四川卫视
+http://219.147.245.238:25480/newlive/live/hls/85/live.m3u8
 #EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
 http://116.228.170.214:9003/hls/28/index.m3u8
-#EXTINF:-1 tvg-name="海峡卫视" group-title="03-卫视",海峡卫视
-http://107.150.60.122/live/hxws.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd
 #EXTINF:-1 tvg-name="旅游卫视" group-title="03-卫视",旅游卫视
 http://120.238.84.45:9901/tsfile/live/1075_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="江苏卫视4K" group-title="03-卫视",江苏卫视4K
 http://192.151.150.154/live/jsws4k.m3u8
-#EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd
+#EXTINF:-1 tvg-name="海峡卫视" group-title="03-卫视",海峡卫视
+http://107.150.60.122/live/hxws.m3u8
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="03-卫视",宁夏卫视
 http://by4.nty.tv189.cn/tm-ysnxws-4000k.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
@@ -3168,16 +3168,16 @@ http://173.208.212.130:8181/1080p/jswshd.m3u8
 http://116.228.170.214:9003/hls/24/index.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
 http://cssbyd.imwork.net:8082/hls/22/index.m3u8
-#EXTINF:-1 tvg-name="山西卫视" group-title="03-卫视",山西卫视
-http://116.228.170.214:9003/hls/46/index.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
 https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8
+#EXTINF:-1 tvg-name="山西卫视" group-title="03-卫视",山西卫视
+http://116.228.170.214:9003/hls/46/index.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd
-#EXTINF:-1 tvg-name="山东卫视" group-title="03-卫视",山东卫视
-http://120.76.248.139/live/bfgd/4200000099.m3u8$LR•7•IPV4『线路1』
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="03-卫视",甘肃卫视
 http://116.228.170.214:9003/hls/49/index.m3u8
+#EXTINF:-1 tvg-name="山东卫视" group-title="03-卫视",山东卫视
+http://120.76.248.139/live/bfgd/4200000099.m3u8$LR•7•IPV4『线路1』
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="03-卫视",内蒙古卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws
 #EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
@@ -3194,38 +3194,38 @@ http://120.76.248.139/live/bfgd/4200000102.m3u8$LR•6•IPV4『线路4』
 http://by4.nty.tv189.cn/live/tm-ysbtws-4000k.m3u8
 #EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
 http://yncbn.ks-cdn.gitv.tv/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
-#EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
-http://61.138.99.166:1080/hls/68/index.m3u8
+#EXTINF:-1 tvg-name="河北卫视" group-title="03-卫视",河北卫视
+http://116.228.170.214:9003/hls/39/index.m3u8
 #EXTINF:-1 tvg-name="西藏卫视" group-title="03-卫视",西藏卫视
 http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0#https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#http://101.35.240.114:88/live.php?id=西藏卫视
 #EXTINF:-1 tvg-name="四川卫视" group-title="03-卫视",四川卫视
 http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
-#EXTINF:-1 tvg-name="河北卫视" group-title="03-卫视",河北卫视
-http://116.228.170.214:9003/hls/39/index.m3u8
+#EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
+http://61.138.99.166:1080/hls/68/index.m3u8
 #EXTINF:-1 tvg-name="广东卫视" group-title="03-卫视",广东卫视
 http://120.238.84.45:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="青海卫视" group-title="03-卫视",青海卫视
-http://by4.nty.tv189.cn/live/tm-dxqhaiws-4000k.m3u8
 #EXTINF:-1 tvg-name="重庆卫视" group-title="03-卫视",重庆卫视
 http://by4.nty.tv189.cn/live/tm-xpcqws-4000k.m3u8
 #EXTINF:-1 tvg-name="山西卫视" group-title="03-卫视",山西卫视
 http://173.208.212.130:8181/1080p/sxwshd.m3u8
+#EXTINF:-1 tvg-name="青海卫视" group-title="03-卫视",青海卫视
+http://by4.nty.tv189.cn/live/tm-dxqhaiws-4000k.m3u8
 #EXTINF:-1 tvg-name="河南卫视" group-title="03-卫视",河南卫视
 http://116.228.170.214:9003/hls/35/index.m3u8
-#EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
-http://36.136.38.87:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•9『线路7』
 #EXTINF:-1 tvg-name="海南卫视" group-title="03-卫视",海南卫视
 http://116.228.170.214:9003/hls/42/index.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
+http://36.136.38.87:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•9『线路7』
 #EXTINF:-1 tvg-name="广东卫视" group-title="03-卫视",广东卫视
 http://116.228.170.214:9003/hls/25/index.m3u8
-#EXTINF:-1 tvg-name="💚陕西卫视" group-title="03-卫视",💚陕西卫视
-http://112.27.5.218:9901/tsfile/live/faacts/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="云南卫视" group-title="03-卫视",云南卫视
 http://36.136.38.87:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•6『线路1』
-#EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
-http://116.228.170.214:9003/hls/47/index.m3u8
+#EXTINF:-1 tvg-name="💚陕西卫视" group-title="03-卫视",💚陕西卫视
+http://112.27.5.218:9901/tsfile/live/faacts/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="贵州卫视" group-title="03-卫视",贵州卫视
 http://116.228.170.214:9003/hls/43/index.m3u8
+#EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
+http://116.228.170.214:9003/hls/47/index.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="03-卫视",云南卫视
 http://yncbn.ks-cdn.gitv.tv/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
@@ -3236,12 +3236,12 @@ http://219.147.245.238:25480/newlive/live/hls/46/live.m3u8
 http://120.238.84.45:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="四川卫视" group-title="03-卫视",四川卫视
 http://116.228.170.214:9003/hls/40/index.m3u8
-#EXTINF:-1 tvg-name="💚青海卫视" group-title="03-卫视",💚青海卫视
-http://112.27.5.218:9901/tsfile/live/faacts/0140_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
 http://45.192.97.170:8880/play/1854.m3u8
 #EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
 http://107.150.60.122/live/gxwshd.m3u8
+#EXTINF:-1 tvg-name="💚青海卫视" group-title="03-卫视",💚青海卫视
+http://112.27.5.218:9901/tsfile/live/faacts/0140_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="云南卫视" group-title="03-卫视",云南卫视
 http://120.238.84.45:9901/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
@@ -3256,22 +3256,22 @@ http://by4.nty.tv189.cn/live/tm-ysgdws-4000k.m3u8
 https://piccpndali.v.myalicdn.com/audio/qinghai_2.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" group-title="03-卫视",陕西卫视
 http://219.147.245.238:25480/newlive/live/hls/44/live.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="03-卫视",黑龙江卫视
-http://116.228.170.214:9003/hls/41/index.m3u8
-#EXTINF:-1 tvg-name="云南卫视" group-title="03-卫视",云南卫视
-http://36.136.38.87:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•15『线路6』
 #EXTINF:-1 tvg-name="四川卫视" group-title="03-卫视",四川卫视
 http://38.75.136.137:98/gslb/dsdqbv/scwshd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="云南卫视" group-title="03-卫视",云南卫视
+http://36.136.38.87:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•15『线路6』
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="03-卫视",黑龙江卫视
+http://116.228.170.214:9003/hls/41/index.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
 http://45.192.97.170:8880/play/11749.m3u8
 #EXTINF:-1 tvg-name="贵州卫视" group-title="03-卫视",贵州卫视
 http://120.238.84.45:9901/tsfile/live/1057_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
-http://61.138.99.166:1080/hls/85/index.m3u8
 #EXTINF:-1 tvg-name="青海卫视" group-title="03-卫视",青海卫视
 http://219.147.245.238:25480/newlive/live/hls/48/live.m3u8
 #EXTINF:-1 tvg-name="深圳卫视4K" group-title="03-卫视",深圳卫视4K
 http://38.75.136.137:98/gslb/dsdqpub/szws4k.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
+http://61.138.99.166:1080/hls/85/index.m3u8
 #EXTINF:-1 tvg-name="山西卫视" group-title="03-卫视",山西卫视
 http://219.147.245.238:25480/newlive/live/hls/43/live.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
@@ -3296,44 +3296,44 @@ http://120.238.84.45:9901/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&authid=0
 http://116.228.170.214:9003/hls/29/index.m3u8
 #EXTINF:-1 tvg-name="吉林卫视" group-title="03-卫视",吉林卫视
 http://116.228.170.214:9003/hls/37/index.m3u8
-#EXTINF:-1 tvg-name="江西卫视" group-title="03-卫视",江西卫视
-http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0#https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#http://101.35.240.114:88/live.php?id=江西卫视
 #EXTINF:-1 tvg-name="山东卫视4K" group-title="03-卫视",山东卫视4K
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdws4k
-#EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
-http://36.136.38.87:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•11『线路6』
+#EXTINF:-1 tvg-name="江西卫视" group-title="03-卫视",江西卫视
+http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0#https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#http://101.35.240.114:88/live.php?id=江西卫视
 #EXTINF:-1 tvg-name="陕西卫视" group-title="03-卫视",陕西卫视
 http://120.238.84.45:9901/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
+http://36.136.38.87:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•11『线路6』
 #EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
 http://222.90.21.30:9901/hls/20/index.m3u8
 #EXTINF:-1 tvg-name="少儿卫视" group-title="03-卫视",少儿卫视
 http://120.238.84.45:9901/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
-http://36.136.38.87:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•7『线路5』
 #EXTINF:-1 tvg-name="重庆卫视" group-title="03-卫视",重庆卫视
 http://219.147.245.238:25480/newlive/live/hls/94/live.m3u8
-#EXTINF:-1 tvg-name="天津卫视" group-title="03-卫视",天津卫视
-http://36.136.38.87:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•12『线路8』
+#EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
+http://36.136.38.87:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•7『线路5』
 #EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
 http://120.238.84.45:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="天津卫视" group-title="03-卫视",天津卫视
+http://36.136.38.87:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•12『线路8』
 #EXTINF:-1 tvg-name="四川卫视" group-title="03-卫视",四川卫视
 http://120.238.84.45:9901/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖北卫视" group-title="03-卫视",湖北卫视
 http://219.147.245.238:25480/newlive/live/hls/90/live.m3u8
-#EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
-http://120.238.84.45:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
 http://183.250.156.180:9999/newlive/live/hls/29/live.m3u8
-#EXTINF:-1 tvg-name="湖南卫视" group-title="03-卫视",湖南卫视
-http://116.228.170.214:9003/hls/31/index.m3u8
+#EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
+http://120.238.84.45:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="厦门卫视" group-title="03-卫视",厦门卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xmws
+#EXTINF:-1 tvg-name="湖南卫视" group-title="03-卫视",湖南卫视
+http://116.228.170.214:9003/hls/31/index.m3u8
 #EXTINF:-1 tvg-name="重庆卫视" group-title="03-卫视",重庆卫视
 http://183.62.8.58:50085/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="宁夏卫视" group-title="03-卫视",宁夏卫视
-http://120.238.84.45:9901/tsfile/live/1076_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="江苏卫视" group-title="03-卫视",江苏卫视
 http://116.228.170.214:9003/hls/34/index.m3u8
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="03-卫视",宁夏卫视
+http://120.238.84.45:9901/tsfile/live/1076_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="吉林卫视" group-title="03-卫视",吉林卫视
 http://219.147.245.238:25480/newlive/live/hls/97/live.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
@@ -3358,20 +3358,20 @@ http://120.198.95.220:9901/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&down=1
 http://219.147.245.238:25480/newlive/live/hls/89/live.m3u8
 #EXTINF:-1 tvg-name="四川卫视" group-title="03-卫视",四川卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd
-#EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
-http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="河南卫视" group-title="03-卫视",河南卫视
 http://45.192.97.170:8880/play/1868.m3u8
-#EXTINF:-1 tvg-name="山东卫视" group-title="03-卫视",山东卫视
-http://116.77.33.98:44330/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
+http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="陕西卫视" group-title="03-卫视",陕西卫视
 http://38.75.136.137:98/gslb/dsdqpub/snwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="重庆卫视" group-title="03-卫视",重庆卫视
-http://120.198.95.220:9901/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="山东卫视" group-title="03-卫视",山东卫视
+http://116.77.33.98:44330/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="03-卫视",宁夏卫视
 http://218.13.170.98:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•13『线路6』
 #EXTINF:-1 tvg-name="陕西卫视" group-title="03-卫视",陕西卫视
 http://45.192.97.170:8880/play/1878.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" group-title="03-卫视",重庆卫视
+http://120.198.95.220:9901/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山东卫视4k" group-title="03-卫视",山东卫视4k
 http://198.204.228.26/live/sdws4k.m3u8
 #EXTINF:-1 tvg-name="广东卫视" group-title="03-卫视",广东卫视
@@ -3420,10 +3420,10 @@ http://219.147.245.238:25480/newlive/live/hls/91/live.m3u8
 http://198.204.228.26/live/btws.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
 http://192.151.150.154/live/dfws4k.m3u8
-#EXTINF:-1 tvg-name="海南卫视" group-title="03-卫视",海南卫视
-http://218.13.170.98:9901/tsfile/live/1020_1.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
 http://173.208.212.130:8181/1080p/dfwshd.m3u8
+#EXTINF:-1 tvg-name="海南卫视" group-title="03-卫视",海南卫视
+http://218.13.170.98:9901/tsfile/live/1020_1.m3u8
 #EXTINF:-1 tvg-name="广东卫视4K" group-title="03-卫视",广东卫视4K
 http://173.208.212.130:8181/720p/gdws4k.m3u8
 #EXTINF:-1 tvg-name="新疆卫视" group-title="03-卫视",新疆卫视
@@ -3512,6 +3512,8 @@ http://198.204.228.26/live/scws4k.m3u8
 http://27.129.145.110:4433/hls/28/index.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" group-title="03-卫视",陕西卫视
 http://198.204.228.26/live/snwshd.m3u8
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="03-卫视",内蒙古卫视
+http://8.138.7.223/so/tool/live/20261205082241_00013.m3u8
 #EXTINF:-1 tvg-name="浙江卫视4K" group-title="03-卫视",浙江卫视4K
 http://38.75.136.137:98/gslb/dsdqbv/zjws4k.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="大湾区卫视" group-title="03-卫视",大湾区卫视
@@ -3544,10 +3546,10 @@ http://27.129.145.110:4433/hls/26/index.m3u8
 http://38.75.136.137:98/gslb/dsdqbv/jsws4k.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
 http://113.195.172.192:1808/hls/118/index.m3u8
-#EXTINF:-1 tvg-name="山西卫视" group-title="03-卫视",山西卫视
-http://198.204.228.26/live/sxwshd.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
 http://36.110.54.118:866/hls/28/index.m3u8
+#EXTINF:-1 tvg-name="山西卫视" group-title="03-卫视",山西卫视
+http://198.204.228.26/live/sxwshd.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8
 #EXTINF:-1 tvg-name="山西卫视" group-title="03-卫视",山西卫视
@@ -3617,9 +3619,9 @@ http://173.208.212.130:8181/720p/gdws.m3u8
 #EXTINF:-1 tvg-name="吉林卫视" group-title="03-卫视",吉林卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" group-title="03-卫视",湖南卫视
-http://218.13.170.98:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="湖南卫视" group-title="03-卫视",湖南卫视
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" group-title="03-卫视",湖南卫视
+http://218.13.170.98:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河北卫视" group-title="03-卫视",河北卫视
 http://45.192.97.170:8880/play/1867.m3u8
 #EXTINF:-1 tvg-name="广东卫视" group-title="03-卫视",广东卫视
@@ -3654,10 +3656,10 @@ https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
 http://218.13.170.98:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="❤️广东卫视4K" group-title="03-卫视",❤️广东卫视4K
 http://59.172.112.202:8000/hls/23/index.m3u8
-#EXTINF:-1 tvg-name="河南卫视" group-title="03-卫视",河南卫视
-http://173.208.212.130:8181/720p/haws.m3u8
 #EXTINF:-1 tvg-name="❤️江苏卫视4K" group-title="03-卫视",❤️江苏卫视4K
 http://59.172.112.202:8000/hls/20/index.m3u8
+#EXTINF:-1 tvg-name="河南卫视" group-title="03-卫视",河南卫视
+http://173.208.212.130:8181/720p/haws.m3u8
 #EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
 http://183.250.156.180:9999/newlive/live/hls/40/live.m3u8
 #EXTINF:-1 tvg-name="江西卫视" group-title="03-卫视",江西卫视
@@ -3704,10 +3706,10 @@ http://120.40.39.246:352/newlive/live/hls/20/live.m3u8
 http://218.13.170.98:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="天津卫视" group-title="03-卫视",天津卫视
 http://38.75.136.137:98/gslb/dsdqbv/tjwshd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="重庆卫视" group-title="03-卫视",重庆卫视
-http://218.13.170.98:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="03-卫视",宁夏卫视
 http://49.234.31.101:7316/tsfile/live/1092_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="重庆卫视" group-title="03-卫视",重庆卫视
+http://218.13.170.98:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
 http://218.13.170.98:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
@@ -3784,10 +3786,10 @@ http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub
 http://45.192.97.170:8880/play/265895.m3u8
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="03-卫视",宁夏卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8
-#EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
-http://38.75.136.137:98/gslb/dsdqbv/dnwshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="厦门卫视" group-title="03-卫视",厦门卫视
 http://dassby.qqff.top:99/live/厦门卫视/index.m3u8
+#EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
+http://38.75.136.137:98/gslb/dsdqbv/dnwshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="江苏卫视4K" group-title="03-卫视",江苏卫视4K
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jsws4k
 #EXTINF:-1 tvg-name="海南卫视" group-title="03-卫视",海南卫视
@@ -4142,10 +4144,10 @@ http://206.187.210.30/sf/yt.php?l=0&type=play&id=snnl
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=snnl
 #EXTINF:-1 tvg-name="💚河北卫视" group-title="03-卫视",💚河北卫视
 http://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1893427200&k=590149d139a9820d4a4e5c89383199b1
-#EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
-http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
 #EXTINF:-1 tvg-name="大湾区卫视" group-title="03-卫视",大湾区卫视
 http://183.239.108.37:1698/hls/15/index.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
+http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
 http://173.208.212.130:8181/720p/zjwshd.m3u8
 #EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
@@ -4182,128 +4184,128 @@ http://173.208.212.130:8181/720p/scws4k.m3u8
 http://218.104.239.114:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
 http://123.138.216.44:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•8『线路3』
-#EXTINF:-1 tvg-name="青海卫视" group-title="03-卫视",青海卫视
-http://120.238.84.45:9901/tsfile/live/1073_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="重庆卫视HD" group-title="03-卫视",重庆卫视HD
 http://192.151.150.154/live/cqwshd.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" group-title="03-卫视",陕西卫视
 http://218.13.139.26:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="💚云南卫视" group-title="03-卫视",💚云南卫视
-http://221.7.49.226:50085/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
 http://218.13.139.26:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="贵州卫视" group-title="03-卫视",贵州卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd
+#EXTINF:-1 tvg-name="青海卫视" group-title="03-卫视",青海卫视
+http://120.238.84.45:9901/tsfile/live/1073_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="💚云南卫视" group-title="03-卫视",💚云南卫视
+http://221.7.49.226:50085/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="三沙卫视" group-title="03-卫视",三沙卫视
 https://tv1288.xyz/hainantv.php?proxy=1&id=ssws
+#EXTINF:-1 tvg-name="贵州卫视" group-title="03-卫视",贵州卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
 http://198.204.228.26/live/lnwshd.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" group-title="03-卫视",湖南卫视
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" group-title="03-卫视",湖南卫视
 http://173.208.234.146/live/hnws.m3u8
-#EXTINF:-1 tvg-name="河南卫视" group-title="03-卫视",河南卫视
-http://38.75.136.137:98/gslb/dsdqbv/hawshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="03-卫视",黑龙江卫视
 https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/chunks.m3u8
+#EXTINF:-1 tvg-name="河南卫视" group-title="03-卫视",河南卫视
+http://38.75.136.137:98/gslb/dsdqbv/hawshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="华藏卫视" group-title="03-卫视",华藏卫视
 http://61.216.67.119:1935/HZTV/HZTV/chunklist.m3u8
-#EXTINF:-1 tvg-name="东方卫视4K" group-title="03-卫视",东方卫视4K
-http://bp-resource-dfl.bestv.cn/148/3/video.m3u8#https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-#EXTINF:-1 tvg-name="辽宁卫视HD" group-title="03-卫视",辽宁卫视HD
-http://192.151.150.154/live/lnwshd.m3u8
-#EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
-http://123.138.216.44:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•5『线路3』
 #EXTINF:-1 tvg-name="重庆卫视" group-title="03-卫视",重庆卫视
 http://218.13.139.26:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="贵州卫视" group-title="03-卫视",贵州卫视
 http://198.204.228.26/live/gzwshd.m3u8
-#EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
-http://173.208.212.130:8181/1080p/lnws.m3u8
-#EXTINF:-1 tvg-name="💚重庆卫视" group-title="03-卫视",💚重庆卫视
-http://zh.sqitv.com:888/hls/62/index.m3u8
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="03-卫视",黑龙江卫视
-https://epg.pw/stream/c6c1262d0b35e59eac22bf513395f00f8b60cc5eab41f598412cdf8269312f32.m3u8
-#EXTINF:-1 tvg-name="💚四川卫视" group-title="03-卫视",💚四川卫视
-http://221.7.49.226:50085/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="农林卫视" group-title="03-卫视",农林卫视
-http://222.90.21.30:9901/hls/66/index.m3u8#http://gxlive.snrtv.com/nlws-SD.m3u8
-#EXTINF:-1 tvg-name="吉林卫视" group-title="03-卫视",吉林卫视
-http://218.13.139.26:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="辽宁卫视HD" group-title="03-卫视",辽宁卫视HD
+http://192.151.150.154/live/lnwshd.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" group-title="03-卫视",安徽卫视
+http://123.138.216.44:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•5『线路3』
+#EXTINF:-1 tvg-name="东方卫视4K" group-title="03-卫视",东方卫视4K
+http://bp-resource-dfl.bestv.cn/148/3/video.m3u8#https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 #EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
 http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+#EXTINF:-1 tvg-name="💚四川卫视" group-title="03-卫视",💚四川卫视
+http://221.7.49.226:50085/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="💚重庆卫视" group-title="03-卫视",💚重庆卫视
+http://zh.sqitv.com:888/hls/62/index.m3u8
+#EXTINF:-1 tvg-name="农林卫视" group-title="03-卫视",农林卫视
+http://222.90.21.30:9901/hls/66/index.m3u8#http://gxlive.snrtv.com/nlws-SD.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="03-卫视",黑龙江卫视
 http://27.129.145.110:4433/hls/34/index.m3u8
+#EXTINF:-1 tvg-name="吉林卫视" group-title="03-卫视",吉林卫视
+http://218.13.139.26:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="03-卫视",黑龙江卫视
+https://epg.pw/stream/c6c1262d0b35e59eac22bf513395f00f8b60cc5eab41f598412cdf8269312f32.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
+http://173.208.212.130:8181/1080p/lnws.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
 http://183.129.255.66:8480/hls/30/index.m3u8
-#EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
-http://58.56.162.102:4466/newlive/live/hls/26/live.m3u8
 #EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
 http://218.13.139.26:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="青海卫视" group-title="03-卫视",青海卫视
 http://120.238.84.45:9901/tsfile/live/1073_1.m3u8?key=txiptv&playlive=1&authid=0$LR•IPV4•10『线路7』
-#EXTINF:-1 tvg-name="青海卫视" group-title="03-卫视",青海卫视
-http://218.13.139.26:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
-http://192.151.150.154/live/dnwshd.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
+http://58.56.162.102:4466/newlive/live/hls/26/live.m3u8
 #EXTINF:-1 tvg-name="湖南卫视HD" group-title="03-卫视",湖南卫视HD
 http://38.75.136.137:98/gslb/dsdqpub/hnwshd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="天津卫视" group-title="03-卫视",天津卫视
-http://221.226.51.220:50081/newlive/live/hls/26/live.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
-http://192.151.150.154/live/zjwshd.m3u8
+#EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
+http://192.151.150.154/live/dnwshd.m3u8
+#EXTINF:-1 tvg-name="青海卫视" group-title="03-卫视",青海卫视
+http://218.13.139.26:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="03-卫视",黑龙江卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd
-#EXTINF:-1 tvg-name="大湾区卫视" group-title="03-卫视",大湾区卫视
-https://fn.130519.xyz/gddwq/index.m3u8?servicetype=1&&IASHttpSessionId=RR778520250111113355399717&ispcode=1108
+#EXTINF:-1 tvg-name="天津卫视" group-title="03-卫视",天津卫视
+http://221.226.51.220:50081/newlive/live/hls/26/live.m3u8
 #EXTINF:-1 tvg-name="江西卫视" group-title="03-卫视",江西卫视
 http://173.208.212.130:8181/720p/jxwshd.m3u8
-#EXTINF:-1 tvg-name="江西卫视" group-title="03-卫视",江西卫视
-http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0$LR•8•IPV4『线路7』
 #EXTINF:-1 tvg-name="广西卫视" group-title="03-卫视",广西卫视
 http://38.75.136.137:98/gslb/dsdqbv/gxwshd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
-http://39.165.39.49:85/tsfile/live/1130_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="贵州卫视" group-title="03-卫视",贵州卫视
-http://107.150.60.122/live/gzwshd.m3u8
+#EXTINF:-1 tvg-name="大湾区卫视" group-title="03-卫视",大湾区卫视
+https://fn.130519.xyz/gddwq/index.m3u8?servicetype=1&&IASHttpSessionId=RR778520250111113355399717&ispcode=1108
+#EXTINF:-1 tvg-name="浙江卫视" group-title="03-卫视",浙江卫视
+http://192.151.150.154/live/zjwshd.m3u8
+#EXTINF:-1 tvg-name="江西卫视" group-title="03-卫视",江西卫视
+http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0$LR•8•IPV4『线路7』
 #EXTINF:-1 tvg-name="农林卫视" group-title="03-卫视",农林卫视
 http://222.90.21.30:9901/hls/66/index.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" group-title="03-卫视",贵州卫视
+http://107.150.60.122/live/gzwshd.m3u8
+#EXTINF:-1 tvg-name="北京卫视" group-title="03-卫视",北京卫视
+http://39.165.39.49:85/tsfile/live/1130_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="东方卫视4K" group-title="03-卫视",东方卫视4K
+https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 #EXTINF:-1 tvg-name="海南卫视" group-title="03-卫视",海南卫视
 http://183.237.71.182:40000/hls/45/index.m3u8
 #EXTINF:-1 tvg-name="河北卫视" group-title="03-卫视",河北卫视
 http://218.13.139.26:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="东方卫视4K" group-title="03-卫视",东方卫视4K
-https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 #EXTINF:-1 tvg-name="兵团卫视" group-title="03-卫视",兵团卫视
 http://192.151.150.154/live/btws.m3u8
-#EXTINF:-1 tvg-name="兵团卫视" group-title="03-卫视",兵团卫视
-http://107.150.60.122/live/btws.m3u8
-#EXTINF:-1 tvg-name="藏语卫视" group-title="03-卫视",藏语卫视
-http://123.207.224.130:123/xizang/xizang.php?id=xzzy
-#EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
-http://192.151.150.154/live/dfwshd.m3u8
-#EXTINF:-1 tvg-name="💚北京卫视" group-title="03-卫视",💚北京卫视
-http://114.241.110.52:85/tsfile/live/16/1016_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="西藏卫视" group-title="03-卫视",西藏卫视
+http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0$LR•6•IPV4『线路5』
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="03-卫视",黑龙江卫视
 http://107.150.60.122/live/hljwshd.m3u8
 #EXTINF:-1 tvg-name="江苏卫视4K" group-title="03-卫视",江苏卫视4K
 http://8.138.7.223/tv/jsws4k.php
-#EXTINF:-1 tvg-name="西藏卫视" group-title="03-卫视",西藏卫视
-http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0$LR•6•IPV4『线路5』
+#EXTINF:-1 tvg-name="兵团卫视" group-title="03-卫视",兵团卫视
+http://107.150.60.122/live/btws.m3u8
+#EXTINF:-1 tvg-name="💚北京卫视" group-title="03-卫视",💚北京卫视
+http://114.241.110.52:85/tsfile/live/16/1016_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="藏语卫视" group-title="03-卫视",藏语卫视
+http://123.207.224.130:123/xizang/xizang.php?id=xzzy
+#EXTINF:-1 tvg-name="东方卫视" group-title="03-卫视",东方卫视
+http://192.151.150.154/live/dfwshd.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="03-卫视",云南卫视
 http://221.226.51.220:50081/newlive/live/hls/33/live.m3u8
-#EXTINF:-1 tvg-name="💚江西卫视" group-title="03-卫视",💚江西卫视
-http://221.7.49.226:50085/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="东南卫视" group-title="03-卫视",东南卫视
 http://live.zohi.tv/video/s10001-fztv-3/index.m3u8#http://148.135.93.213/live.php?id=东南卫视
-#EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
-http://221.226.51.220:50081/newlive/live/hls/32/live.m3u8
-#EXTINF:-1 tvg-name="江苏卫视" group-title="03-卫视",江苏卫视
-http://192.151.150.154/live/jswshd.m3u8
-#EXTINF:-1 tvg-name="新疆卫视" group-title="03-卫视",新疆卫视
-http://49.234.31.101:7033/tsfile/live/1073_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="💚江西卫视" group-title="03-卫视",💚江西卫视
+http://221.7.49.226:50085/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="新疆卫视3" group-title="03-卫视",新疆卫视3
 http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="江苏卫视" group-title="03-卫视",江苏卫视
+http://192.151.150.154/live/jswshd.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" group-title="03-卫视",深圳卫视
+http://221.226.51.220:50081/newlive/live/hls/32/live.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" group-title="03-卫视",新疆卫视
+http://49.234.31.101:7033/tsfile/live/1073_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="03-卫视",辽宁卫视
 http://38.75.136.137:98/gslb/dsdqbv/lnwshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="江西卫视" group-title="03-卫视",江西卫视
