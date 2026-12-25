@@ -1,21 +1,21 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-# MediaTV 直播分类 · 04-体育 · 141 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
-#EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
-http://183.62.8.58:50085/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0$广东电信
+# MediaTV 直播分类 · 04-体育 · 158 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
 #EXTINF:-1 tvg-name="体育休闲" group-title="04-体育",体育休闲
 http://gxlive.snrtv.com/sx7-SD.m3u8
+#EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
+http://183.62.8.58:50085/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0$广东电信
 #EXTINF:-1 tvg-name="风云足球" group-title="04-体育",风云足球
 http://183.11.239.36:808/hls/133/index.m3u8
 #EXTINF:-1 tvg-name="高尔夫，网球" group-title="04-体育",高尔夫，网球
 http://183.11.239.36:808/hls/174/index.m3u8
 #EXTINF:-1 tvg-name="风云足球" group-title="04-体育",风云足球
 http://120.76.248.139/live/bfgd/4200000225.m3u8
-#EXTINF:-1 tvg-name="辽宁体育" group-title="04-体育",辽宁体育
-http://120.76.248.139/live/bfgd/4200000611.m3u8
-#EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
-http://218.13.138.139:59901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路14
 #EXTINF:-1 tvg-name="环球旅游" group-title="04-体育",环球旅游
 http://120.76.248.139/live/bfgd/4200000147.m3u8
+#EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
+http://218.13.138.139:59901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路14
+#EXTINF:-1 tvg-name="辽宁体育" group-title="04-体育",辽宁体育
+http://120.76.248.139/live/bfgd/4200000611.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://xhyx.gz.cn:1698/hls/4/index.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
@@ -36,10 +36,10 @@ http://120.196.235.42:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=
 http://120.196.235.42:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="IPTV5体育" group-title="04-体育",IPTV5体育
 http://60.13.52.236:65500/newlive/live/hls/5/live.m3u8
-#EXTINF:-1 tvg-name="劲爆体育" group-title="04-体育",劲爆体育
-http://120.238.94.82:9901/tsfile/live/1086_1.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://120.238.94.82:9901/tsfile/live/1012_1.m3u8
+#EXTINF:-1 tvg-name="劲爆体育" group-title="04-体育",劲爆体育
+http://120.238.94.82:9901/tsfile/live/1086_1.m3u8
 #EXTINF:-1 tvg-name="风云足球" group-title="04-体育",风云足球
 http://120.198.84.146:9901/tsfile/live/1086_1.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
@@ -68,12 +68,16 @@ http://120.237.39.10:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&down=1
 http://hls.njgb.com/live_hls/3/playlist.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://tv.8610000.cn:555/gdtv/gdtv.php?id=47
+#EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
+http://49.234.31.101:7033/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="劲爆体育" group-title="04-体育",劲爆体育
 http://120.238.94.82:9901/tsfile/live/1086_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山东体育休闲" group-title="04-体育",山东体育休闲
 http://144.123.165.186:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://mg.hmysapp.cn:177/gdtv.php?id=47
+#EXTINF:-1 tvg-name="山东体育休闲" group-title="04-体育",山东体育休闲
+http://222.134.245.16:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://120.198.95.220:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
@@ -86,6 +90,8 @@ http://120.238.84.45:9901/tsfile/live/1087_1.m3u8?key=txiptv&playlive=1&authid=0
 http://120.198.95.220:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="风云足球" group-title="04-体育",风云足球
 http://120.198.84.146:9901/tsfile/live/1086_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="Pluto TV·体育" group-title="04-体育",Pluto TV·体育
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608030eff4b6f70007e1684c/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="陕西体育休闲" group-title="04-体育",陕西体育休闲
 http://8.138.7.223/so/tool/live/20261205082241_00030.m3u8
 #EXTINF:-1 tvg-name="风云足球" group-title="04-体育",风云足球
@@ -96,6 +102,8 @@ http://47.97.252.137:8088/tvlive/cctv5hd.m3u8?node=3
 http://113.26.251.182:8009/hls/86/index.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://cdn5.163189.xyz/163189/gdty
+#EXTINF:-1 tvg-name="Pluto TV·不败体育" group-title="04-体育",Pluto TV·不败体育
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/64c3b106dac71b00080a26d2/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="陕西体育休闲" group-title="04-体育",陕西体育休闲
 http://38.75.136.137:98/gslb/dsdqbv/sntv7.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="劲爆体育" group-title="04-体育",劲爆体育
@@ -158,6 +166,10 @@ http://198.204.228.26/live/gdty.m3u8
 http://107.150.60.122/live/btv6.m3u8
 #EXTINF:-1 tvg-name="NewTV睛彩篮球" group-title="04-体育",NewTV睛彩篮球
 http://38.75.136.137:98/gslb/dsdqpub/jclq.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="风云足球" group-title="04-体育",风云足球
+http://49.234.31.101:7033/tsfile/live/1087_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="爱尔达体育3台" group-title="04-体育",爱尔达体育3台
+https://hami.gxdx.org/hami/1745.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
 #EXTINF:-1 tvg-name="陕西体育休闲" group-title="04-体育",陕西体育休闲
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sntv7
 #EXTINF:-1 tvg-name="睛彩篮球" group-title="04-体育",睛彩篮球
@@ -174,6 +186,8 @@ http://50.7.38.210:8072/animalplanet_twn/playlist.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnty
 #EXTINF:-1 tvg-name="环球旅游" group-title="04-体育",环球旅游
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hqly
+#EXTINF:-1 tvg-name="爱尔达体育4台" group-title="04-体育",爱尔达体育4台
+https://hami.gxdx.org/hami/2055.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
 #EXTINF:-1 tvg-name="陕西体育休闲" group-title="04-体育",陕西体育休闲
 http://173.208.212.130:8181/720p/sntv7.m3u8
 #EXTINF:-1 tvg-name="山东体育" group-title="04-体育",山东体育
@@ -190,6 +204,8 @@ https://tv.ygo233.top/relay/gdtv-47.m3u8
 http://107.150.60.122/live/sntv7.m3u8
 #EXTINF:-1 tvg-name="陕西体育休闲" group-title="04-体育",陕西体育休闲
 http://192.151.150.154/live/sntv7.m3u8
+#EXTINF:-1 tvg-name="爱尔达体育2台" group-title="04-体育",爱尔达体育2台
+https://hami.gxdx.org/hami/1743.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
 #EXTINF:-1 tvg-name="纬来体育" group-title="04-体育",纬来体育
 http://50.7.38.210:8072/videolandsport/playlist.m3u8
 #EXTINF:-1 tvg-name="北京体育休闲" group-title="04-体育",北京体育休闲
@@ -200,12 +216,18 @@ http://173.208.212.130:8181/1080p/sntv7.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyzq
 #EXTINF:-1 tvg-name="劲爆体育HD" group-title="04-体育",劲爆体育HD
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jbtyhd
+#EXTINF:-1 tvg-name="五星体育" group-title="04-体育",五星体育
+http://38.75.136.137:98/gslb/dsdqpub/wxtyhd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="高尔夫网球" group-title="04-体育",高尔夫网球
 http://47.97.252.137:8088/daili/gefwq.m3u8?line=0
+#EXTINF:-1 tvg-name="高尔夫网球" group-title="04-体育",高尔夫网球
+http://204.12.221.218:8181/3m1080p/gefwq.m3u8
 #EXTINF:-1 tvg-name="陕西体育休闲" group-title="04-体育",陕西体育休闲
 http://198.204.228.26/live/sntv7.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdty
+#EXTINF:-1 tvg-name="风云足球" group-title="04-体育",风云足球
+http://204.12.221.218:8181/3m1080p/fyzq.m3u8
 #EXTINF:-1 tvg-name="五星体育" group-title="04-体育",五星体育
 http://198.204.228.26/live/wxtyhd.m3u8
 #EXTINF:-1 tvg-name="睛彩篮球" group-title="04-体育",睛彩篮球
@@ -222,6 +244,10 @@ https://rpn.bozztv.com/gusa/gusa-TVSCartoonNetwork/index.m3u8
 https://satellitepull.cnr.cn/live/wxsdtyxxgb/playlist.m3u8
 #EXTINF:-1 tvg-name="妖姬贺气球王3 - 妖姬贺气球王3 - 粤语金曲，好歌不断~" group-title="04-体育",妖姬贺气球王3 - 妖姬贺气球王3 - 粤语金曲，好歌不断~
 https://baheyi.pages.dev/laifeng/51744
+#EXTINF:-1 tvg-name="天津体育" group-title="04-体育",天津体育
+http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="天津体育" group-title="04-体育",天津体育
+http://107.150.60.122/live/tjtv5.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="04-体育",广东体育
 http://120.198.86.251:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路15
 #EXTINF:-1 tvg-name="喵糖球-疯狂三角洲启动" group-title="04-体育",喵糖球-疯狂三角洲启动
@@ -252,8 +278,14 @@ http://173.208.212.130:8181/720p/jbtyhd.m3u8
 http://198.204.228.26/live/jbtyhd.m3u8
 #EXTINF:-1 tvg-name="睛彩篮球" group-title="04-体育",睛彩篮球
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=jclq
+#EXTINF:-1 tvg-name="天津体育" group-title="04-体育",天津体育
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv5
+#EXTINF:-1 tvg-name="動物星球HD" group-title="04-体育",動物星球HD
+https://cc.qquu.bid/nas2-hotel/stream/live1004.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="NBA AntenaPlay (576p)" group-title="04-体育",NBA AntenaPlay (576p)
 https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8
+#EXTINF:-1 tvg-name="风云足球" group-title="04-体育",风云足球
+http://sagrad.org:8181/3m1080p/fyzq.m3u8
 #EXTINF:-1 tvg-name="山东体育" group-title="04-体育",山东体育
 http://223.78.65.165:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="睛彩篮球" group-title="04-体育",睛彩篮球
@@ -266,6 +298,8 @@ http://utv1.hqtvzb.com:9999/hls/world.m3u8
 http://tv.pull.hebtv.com/jishi/yingshijupindao.m3u8?t=1893427200&k=2bbbb53c494c02c044ed8805c541df4e
 #EXTINF:-1 tvg-name="BTV体育" group-title="04-体育",BTV体育
 http://114.241.110.52:85/tsfile/live/25/1025_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="国际空间站俯瞰地球" group-title="04-体育",国际空间站俯瞰地球
+https://live.metshop.top/bilibili/14047
 #EXTINF:-1 tvg-name="高尔夫网球" group-title="04-体育",高尔夫网球
 http://206.187.210.30/sf/yt.php?l=0&type=play&id=gefwq
 #EXTINF:-1 tvg-name="山东体育" group-title="04-体育",山东体育

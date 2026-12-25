@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-# 央卫视精选 · 4241 条 · 2026-12-25 第九轮补源
+# 央卫视精选 · 4337 条 · 2026-12-25 第十轮
 #EXTINF:-1 tvg-name="北京卫视" group-title="央卫视",北京卫视
 http://58.54.146.106:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="兵团卫视" group-title="央卫视",兵团卫视
@@ -8482,3 +8482,195 @@ http://218.104.239.114:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid
 http://play.kankanlive.com/live/1698423397390920.m3u8#http://139.213.240.6:4203/rtp/239.0.2.100:5670
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="央卫视",内蒙古卫视
 http://8.138.7.223/so/tool/live/20261205082241_00013.m3u8
+#EXTINF:-1 tvg-name="延边卫视" group-title="央卫视",延边卫视
+http://8.138.7.223/so/tool/live/20261205082241_00002.m3u8
+#EXTINF:-1 tvg-name="北京卫视" group-title="央卫视",北京卫视
+http://8.138.7.223/so/tool/live/20261201111447_00016.m3u8
+#EXTINF:-1 tvg-name="海峡卫视" group-title="央卫视",海峡卫视
+http://8.138.7.223/tv/hxws.m3u8
+#EXTINF:-1 tvg-name="农林卫视" group-title="央卫视",农林卫视
+http://sagrad.org:8181/3m1080p/snnl.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" group-title="央卫视",深圳卫视
+http://38.75.136.137:98/gslb/dsdqbv/szwshd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="深圳卫视" group-title="央卫视",深圳卫视
+http://204.12.221.218:8181/3m1080p/szwshd.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" group-title="央卫视",深圳卫视
+http://sagrad.org:8181/3m1080p/szws.m3u8
+#EXTINF:-1 tvg-name="吉林卫视" group-title="央卫视",吉林卫视
+http://gd.109926.xyz:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="四川卫视" group-title="央卫视",四川卫视
+http://204.12.221.218:8181/3m1080p/scws.m3u8
+#EXTINF:-1 tvg-name="东南卫视" group-title="央卫视",东南卫视
+http://sagrad.org:8181/3m1080p/dnws.m3u8
+#EXTINF:-1 tvg-name="北京卫视" group-title="央卫视",北京卫视
+http://204.12.221.218:8181/3m1080p/bjws.m3u8
+#EXTINF:-1 tvg-name="北京卫视" group-title="央卫视",北京卫视
+http://sagrad.org:8181/3m1080p/bjws.m3u8
+#EXTINF:-1 tvg-name="四川卫视" group-title="央卫视",四川卫视
+http://sagrad.org:8181/3m1080p/scws.m3u8
+#EXTINF:-1 tvg-name="广东卫视" group-title="央卫视",广东卫视
+http://sagrad.org:8181/3m1080p/gdws.m3u8
+#EXTINF:-1 tvg-name="广东卫视" group-title="央卫视",广东卫视
+http://204.12.221.218:8181/3m1080p/gdwshd.m3u8
+#EXTINF:-1 tvg-name="广西卫视" group-title="央卫视",广西卫视
+http://204.12.221.218:8181/3m1080p/gxws.m3u8
+#EXTINF:-1 tvg-name="天津卫视" group-title="央卫视",天津卫视
+http://204.12.221.218:8181/3m1080p/tjwshd.m3u8
+#EXTINF:-1 tvg-name="天津卫视" group-title="央卫视",天津卫视
+http://204.12.221.218:8181/3m1080p/tjws.m3u8
+#EXTINF:-1 tvg-name="天津卫视" group-title="央卫视",天津卫视
+http://sagrad.org:8181/3m1080p/tjws.m3u8
+#EXTINF:-1 tvg-name="山东卫视" group-title="央卫视",山东卫视
+http://sagrad.org:8181/3m1080p/sdws.m3u8
+#EXTINF:-1 tvg-name="山东卫视" group-title="央卫视",山东卫视
+http://204.12.221.218:8181/3m1080p/sdws.m3u8
+#EXTINF:-1 tvg-name="央视台球" group-title="央卫视",央视台球
+http://204.12.221.218:8181/3m1080p/ystq.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" group-title="央卫视",湖南卫视
+http://sagrad.org:8181/3m1080p/hnws.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" group-title="央卫视",浙江卫视
+http://sagrad.org:8181/3m1080p/zjws.m3u8
+#EXTINF:-1 tvg-name="东方卫视" group-title="央卫视",东方卫视
+http://sagrad.org:8181/3m1080p/dfws.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" group-title="央卫视",江苏卫视
+http://sagrad.org:8181/3m1080p/jsws.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" group-title="央卫视",安徽卫视
+http://204.12.221.218:8181/3m1080p/ahwshd.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" group-title="央卫视",安徽卫视
+http://sagrad.org:8181/3m1080p/ahws.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" group-title="央卫视",湖北卫视
+http://sagrad.org:8181/3m1080p/hbwshd.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" group-title="央卫视",湖北卫视
+http://sagrad.org:8181/3m1080p/hbws.m3u8
+#EXTINF:-1 tvg-name="湖北卫视" group-title="央卫视",湖北卫视
+http://204.12.221.218:8181/3m1080p/hbws.m3u8
+#EXTINF:-1 tvg-name="云南卫视" group-title="央卫视",云南卫视
+http://sagrad.org:8181/3m1080p/ynwshd.m3u8
+#EXTINF:-1 tvg-name="云南卫视" group-title="央卫视",云南卫视
+http://sagrad.org:8181/3m1080p/ynws.m3u8
+#EXTINF:-1 tvg-name="云南卫视" group-title="央卫视",云南卫视
+http://204.12.221.218:8181/3m1080p/ynws.m3u8
+#EXTINF:-1 tvg-name="江西卫视" group-title="央卫视",江西卫视
+http://sagrad.org:8181/3m1080p/jxws.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" group-title="央卫视",重庆卫视
+http://204.12.221.218:8181/3m1080p/cqws.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" group-title="央卫视",陕西卫视
+http://gd.109926.xyz:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="陕西卫视" group-title="央卫视",陕西卫视
+http://sagrad.org:8181/3m1080p/snwshd.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" group-title="央卫视",陕西卫视
+http://sagrad.org:8181/3m1080p/snws.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" group-title="央卫视",陕西卫视
+http://204.12.221.218:8181/3m1080p/snws.m3u8
+#EXTINF:-1 tvg-name="贵州卫视" group-title="央卫视",贵州卫视
+http://sagrad.org:8181/3m1080p/gzws.m3u8
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="央卫视",辽宁卫视
+http://sagrad.org:8181/3m1080p/lnws.m3u8
+#EXTINF:-1 tvg-name="陕西卫视" group-title="央卫视",陕西卫视
+http://stream.snrtv.com/sxbc-star-aoCEW0.m3u8
+#EXTINF:-1 tvg-name="北京卫视4K" group-title="央卫视",北京卫视4K
+http://121.19.134.70:808/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV少儿" group-title="央卫视",CCTV少儿
+http://112.99.193.34:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV音乐" group-title="央卫视",CCTV音乐
+http://112.99.193.34:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="三沙卫视" group-title="央卫视",三沙卫视
+http://198.204.228.26/live/ssws.m3u8
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="央卫视",甘肃卫视
+http://121.19.134.70:808/tsfile/live/0141_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="央卫视",甘肃卫视
+http://49.234.31.101:7033/tsfile/live/1074_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="海南卫视" group-title="央卫视",海南卫视
+http://121.19.134.70:808/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="星空卫视" group-title="央卫视",星空卫视
+http://49.234.31.101:7033/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="新疆卫视" group-title="央卫视",新疆卫视
+http://121.19.134.70:808/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="厦门卫视" group-title="央卫视",厦门卫视
+http://49.234.31.101:7033/tsfile/live/1076_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="旅游卫视" group-title="央卫视",旅游卫视
+http://49.234.31.101:7033/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="兵团卫视" group-title="央卫视",兵团卫视
+http://49.234.31.101:7033/tsfile/live/1075_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="青海卫视" group-title="央卫视",青海卫视
+http://121.19.134.70:808/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="浙江卫视" group-title="央卫视",浙江卫视
+http://45.192.97.170:8880/play/1869.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" group-title="央卫视",安徽卫视
+http://45.192.97.170:8880/play/1862.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" group-title="央卫视",安徽卫视
+https://piccpndks.v.kcdnvip.com/audio/anhui_2/index.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" group-title="央卫视",湖南卫视
+http://45.192.97.170:8880/play/1873.m3u8
+#EXTINF:-1 tvg-name="广东卫视" group-title="央卫视",广东卫视
+https://piccpndks.v.kcdnvip.com/audio/guangdong_2/index.m3u8
+#EXTINF:-1 tvg-name="天津卫视" group-title="央卫视",天津卫视
+http://49.234.31.101:7033/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="青海卫视" group-title="央卫视",青海卫视
+http://49.234.31.101:7033/tsfile/live/1069_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="央卫视",内蒙古卫视
+http://49.234.31.101:7033/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="西藏卫视" group-title="央卫视",西藏卫视
+http://49.234.31.101:7033/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖南卫视" group-title="央卫视",湖南卫视
+http://121.19.134.70:808/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="贵州卫视" group-title="央卫视",贵州卫视
+http://121.19.134.70:808/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="天津卫视" group-title="央卫视",天津卫视
+http://121.19.134.70:808/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河南卫视" group-title="央卫视",河南卫视
+http://121.19.134.70:808/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="东南卫视" group-title="央卫视",东南卫视
+http://121.19.134.70:808/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="山东卫视" group-title="央卫视",山东卫视
+http://121.19.134.70:808/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="吉林卫视" group-title="央卫视",吉林卫视
+http://121.19.134.70:808/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河北卫视" group-title="央卫视",河北卫视
+http://121.19.134.70:808/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="重庆卫视" group-title="央卫视",重庆卫视
+http://121.19.134.70:808/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖北卫视" group-title="央卫视",湖北卫视
+http://121.19.134.70:808/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="东方卫视" group-title="央卫视",东方卫视
+http://121.19.134.70:808/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="央卫视",宁夏卫视
+http://121.19.134.70:808/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="四川卫视" group-title="央卫视",四川卫视
+http://121.19.134.70:808/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="江西卫视" group-title="央卫视",江西卫视
+http://121.19.134.70:808/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东卫视" group-title="央卫视",广东卫视
+http://121.19.134.70:808/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="江苏卫视" group-title="央卫视",江苏卫视
+http://121.19.134.70:808/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="央卫视",黑龙江卫视
+http://121.19.134.70:808/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="北京卫视" group-title="央卫视",北京卫视
+http://121.19.134.70:808/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="央卫视",辽宁卫视
+http://121.19.134.70:808/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="东方卫视" group-title="央卫视",东方卫视
+http://49.234.31.101:7033/tsfile/live/1043_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖南卫视" group-title="央卫视",湖南卫视
+https://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 tvg-name="🇨🇳 央视卫视地方 (vbskycn)" group-title="央卫视",🇨🇳 央视卫视地方 (vbskycn)
+https://zoe.im/tvbox/shared/lives/vbskycn-iptv4.m3u
+#EXTINF:-1 tvg-name="安徽卫视" group-title="央卫视",安徽卫视
+http://204.12.221.218:8181/3m1080p/ahws.m3u8
+#EXTINF:-1 tvg-name="澳门莲花卫视" group-title="央卫视",澳门莲花卫视
+https://play-sh-qudao.quklive.com/live/1793853943346050.m3u8?token=d3af80e636f8ae067221ef3e31884480-834d21f7af36a57ecbea6834d5e14bc9&auth_key=2109213943-baec122a884d0dc319e3c9ab35376f52-0-8d6175cf97efd15869ff5050daa0d867
+#EXTINF:-1 tvg-name="中央电视台电影频道 (CCTV-6)" group-title="央卫视",中央电视台电影频道 (CCTV-6)
+http://74.91.26.218:82/live/cctv6hd.m3u8
+#EXTINF:-1 tvg-name="中央电视台电视剧频道 (CCTV-8)" group-title="央卫视",中央电视台电视剧频道 (CCTV-8)
+http://69.30.245.50/live/cctv8.m3u8
+#EXTINF:-1 tvg-name="中央电视台奥林匹克频道 (CCTV-16)" group-title="央卫视",中央电视台奥林匹克频道 (CCTV-16)
+http://198.204.240.250:82/live/cctv16hd.m3u8
+#EXTINF:-1 tvg-name="山西卫视" group-title="央卫视",山西卫视
+http://204.12.221.218:8181/3m1080p/sxws.m3u8
+#EXTINF:-1 tvg-name="三沙卫视" group-title="央卫视",三沙卫视
+http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="河南卫视" group-title="央卫视",河南卫视
+http://39.165.39.49:19901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="CCTV-16 奥林匹克" group-title="央卫视",CCTV-16 奥林匹克
+http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0

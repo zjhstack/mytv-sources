@@ -1,13 +1,13 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-# MediaTV 直播分类 · 12-购物 · 21 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
-#EXTINF:-1 tvg-name="快乐购" group-title="12-购物",快乐购
-http://218.77.84.102:85/tsfile/live/155/2010_1.m3u8?key=txiptv$湖南/永州/电信
+# MediaTV 直播分类 · 12-购物 · 22 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
 #EXTINF:-1 tvg-name="电视指南" group-title="12-购物",电视指南
 http://183.11.239.36:808/hls/13/index.m3u8
 #EXTINF:-1 tvg-name="快乐购" group-title="12-购物",快乐购
-http://218.77.84.102:85/tsfile/live/155/2010_1.m3u8?key=txiptv
+http://218.77.84.102:85/tsfile/live/155/2010_1.m3u8?key=txiptv$湖南/永州/电信
 #EXTINF:-1 tvg-name="电视指南" group-title="12-购物",电视指南
 http://120.76.248.139/live/bfgd/4200000164.m3u8
+#EXTINF:-1 tvg-name="快乐购" group-title="12-购物",快乐购
+http://218.77.84.102:85/tsfile/live/155/2010_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="广东南方购物" group-title="12-购物",广东南方购物
 http://112.92.129.96:9898/hls/13/index.m3u8
 #EXTINF:-1 tvg-name="南方购物" group-title="12-购物",南方购物
@@ -36,6 +36,8 @@ http://47.97.252.137:8088/daili/dszn.m3u8?line=0
 http://stream1.shopch.jp/HLS/out3/prog_index.m3u8
 #EXTINF:-1 tvg-name="电视指南" group-title="12-购物",电视指南
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=dszn
+#EXTINF:-1 tvg-name="电视指南" group-title="12-购物",电视指南
+http://204.12.221.218:8181/3m1080p/dszn.m3u8
 #EXTINF:-1 tvg-name="东方购物" group-title="12-购物",东方购物
 http://ocj2.kksmg.com/ocj1/ocj1.m3u8
 #EXTINF:-1 tvg-name="河北三佳购物" group-title="12-购物",河北三佳购物

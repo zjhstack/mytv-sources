@@ -1,11 +1,11 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-# MediaTV 直播分类 · 11-教育 · 111 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
+# MediaTV 直播分类 · 11-教育 · 129 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
 #EXTINF:-1 tvg-name="CETV4" group-title="11-教育",CETV4
 http://183.11.239.36:808/hls/79/index.m3u8
-#EXTINF:-1 tvg-name="CETV2" group-title="11-教育",CETV2
-http://183.11.239.36:808/hls/78/index.m3u8
 #EXTINF:-1 tvg-name="湖南教育" group-title="11-教育",湖南教育
 http://218.77.84.102:85/tsfile/live/156/2011_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="CETV2" group-title="11-教育",CETV2
+http://183.11.239.36:808/hls/78/index.m3u8
 #EXTINF:-1 tvg-name="山东教育" group-title="11-教育",山东教育
 http://183.11.239.36:808/hls/72/index.m3u8
 #EXTINF:-1 tvg-name="CETV早教" group-title="11-教育",CETV早教
@@ -26,10 +26,10 @@ http://120.237.39.10:9901/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&down=1
 http://120.198.95.220:9901/tsfile/live/1039_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="CETV2" group-title="11-教育",CETV2
 http://61.138.99.166:10080/hls/18/index.m3u8
-#EXTINF:-1 tvg-name="湖南教育" group-title="11-教育",湖南教育
-http://218.77.84.102:85/tsfile/live/156/2011_1.m3u8?key=txiptv$湖南/永州/电信
 #EXTINF:-1 tvg-name="山东教育" group-title="11-教育",山东教育
 http://dassby.qqff.top:99/live/山东教育卫视/index.m3u8
+#EXTINF:-1 tvg-name="湖南教育" group-title="11-教育",湖南教育
+http://218.77.84.102:85/tsfile/live/156/2011_1.m3u8?key=txiptv$湖南/永州/电信
 #EXTINF:-1 tvg-name="CETV4" group-title="11-教育",CETV4
 http://8.138.7.223/so/tool/live/20261201111421_00026.m3u8
 #EXTINF:-1 tvg-name="CETV4" group-title="11-教育",CETV4
@@ -40,10 +40,10 @@ http://116.228.170.214:9003/hls/19/index.m3u8
 http://120.198.84.146:9901/tsfile/live/1095_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CETV4" group-title="11-教育",CETV4
 http://61.138.99.166:10080/hls/19/index.m3u8
-#EXTINF:-1 tvg-name="平顶山教育" group-title="11-教育",平顶山教育
-http://219.150.204.175:81/hls/live1.m3u8
 #EXTINF:-1 tvg-name="CETV1" group-title="11-教育",CETV1
 https://piccpndali.v.myalicdn.com/audio/cetv1_2.m3u8
+#EXTINF:-1 tvg-name="平顶山教育" group-title="11-教育",平顶山教育
+http://219.150.204.175:81/hls/live1.m3u8
 #EXTINF:-1 tvg-name="邯郸科技教育" group-title="11-教育",邯郸科技教育
 https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8?zhebd
 #EXTINF:-1 tvg-name="荆门教育" group-title="11-教育",荆门教育
@@ -62,6 +62,10 @@ https://piccpndali.v.myalicdn.com/audio/cetv2_2.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-2/G_CETV-2.m3u8
 #EXTINF:-1 tvg-name="CETV-1" group-title="11-教育",CETV-1
 http://120.76.248.139/live/bfgd/4200000135.m3u8
+#EXTINF:-1 tvg-name="山东教育" group-title="11-教育",山东教育
+http://121.19.134.70:808/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="山东教育" group-title="11-教育",山东教育
+http://112.99.193.34:9901/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CETV2" group-title="11-教育",CETV2
 http://8.138.7.223/so/tool/live/20261201111421_00025.m3u8
 #EXTINF:-1 tvg-name="邯郸科技教育" group-title="11-教育",邯郸科技教育
@@ -70,8 +74,12 @@ https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
 http://120.76.248.139/live/bfgd/4200000492.m3u8
 #EXTINF:-1 tvg-name="CETV1" group-title="11-教育",CETV1
 http://120.76.248.139/live/bfgd/4200000135.m3u8$LR•5•IPV4『线路4』
+#EXTINF:-1 tvg-name="山东教育" group-title="11-教育",山东教育
+http://49.234.31.101:7033/tsfile/live/1084_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="中国教育3" group-title="11-教育",中国教育3
 https://piccpndali.v.myalicdn.com/audio/cetv3_2.m3u8
+#EXTINF:-1 tvg-name="现代教育" group-title="11-教育",现代教育
+http://49.234.31.101:7033/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="早期教育" group-title="11-教育",早期教育
 http://120.198.84.146:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="辽宁教育青少" group-title="11-教育",辽宁教育青少
@@ -92,10 +100,12 @@ http://120.198.95.220:9901/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=
 http://113.26.251.182:8009/hls/79/index.m3u8
 #EXTINF:-1 tvg-name="中国教育2" group-title="11-教育",中国教育2
 http://38.75.136.137:98/gslb/dsdqpub/cetv2.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="中国教育4" group-title="11-教育",中国教育4
-http://38.75.136.137:98/gslb/dsdqpub/cetv4.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="泰国远程教育11台 (1080p)" group-title="11-教育",泰国远程教育11台 (1080p)
+https://cdn-live.dltv.ac.th/smil:origin03-dltv-11-adaptive.smil/chunklist_b1328000_slth.m3u8
 #EXTINF:-1 tvg-name="CETV1" group-title="11-教育",CETV1
 http://38.75.136.137:98/gslb/dsdqbv/cetv1hd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="中国教育4" group-title="11-教育",中国教育4
+http://38.75.136.137:98/gslb/dsdqpub/cetv4.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="档干教育" group-title="11-教育",档干教育
 http://12371wbndbd.a.bdydns.com/12371wbnd/dangyuanwang_2/index.m3u8
 #EXTINF:-1 tvg-name="中国教育" group-title="11-教育",中国教育
@@ -104,16 +114,16 @@ http://113.26.251.182:8009/hls/16/index.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CETV1" group-title="11-教育",CETV1
 http://120.238.94.82:9901/tsfile/live/1082_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CETV1" group-title="11-教育",CETV1
+http://by4.nty.tv189.cn/live/tm-yszgjy1-4000k.m3u8
 #EXTINF:-1 tvg-name="CETV2" group-title="11-教育",CETV2
 http://198.204.228.26/live/cetv2.m3u8
 #EXTINF:-1 tvg-name="CETV1" group-title="11-教育",CETV1
-http://by4.nty.tv189.cn/live/tm-yszgjy1-4000k.m3u8
-#EXTINF:-1 tvg-name="CETV-1" group-title="11-教育",CETV-1
-http://198.204.228.26/live/cetv1hd.m3u8
+http://173.208.212.130:8181/720p/cetv4.m3u8
 #EXTINF:-1 tvg-name="上海教育" group-title="11-教育",上海教育
 http://107.150.60.122/live/shjy.m3u8
-#EXTINF:-1 tvg-name="CETV1" group-title="11-教育",CETV1
-http://173.208.212.130:8181/720p/cetv4.m3u8
+#EXTINF:-1 tvg-name="CETV-1" group-title="11-教育",CETV-1
+http://198.204.228.26/live/cetv1hd.m3u8
 #EXTINF:-1 tvg-name="CETV4" group-title="11-教育",CETV4
 http://198.204.228.26/live/cetv4.m3u8
 #EXTINF:-1 tvg-name="CETV1" group-title="11-教育",CETV1
@@ -128,6 +138,8 @@ http://107.150.60.122/live/hnjy.m3u8
 http://173.208.212.130:8181/720p/cetv1hd.m3u8
 #EXTINF:-1 tvg-name="金色学堂" group-title="11-教育",金色学堂
 http://107.150.60.122/live/jspd.m3u8
+#EXTINF:-1 tvg-name="邯郸科技教育" group-title="11-教育",邯郸科技教育
+http://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="湖南教育" group-title="11-教育",湖南教育
 http://198.204.228.26/live/hnjy.m3u8
 #EXTINF:-1 tvg-name="辽宁教育青少" group-title="11-教育",辽宁教育青少
@@ -170,10 +182,12 @@ http://38.75.136.137:98/gslb/dsdqbv/cetv2.m3u8?auth=test20251009
 http://173.208.212.130:8181/1080p/shjy.m3u8
 #EXTINF:-1 tvg-name="中国教育" group-title="11-教育",中国教育
 http://192.151.150.154/live/cetv1hd.m3u8
-#EXTINF:-1 tvg-name="山东教育" group-title="11-教育",山东教育
-http://192.151.150.154/live/sdjy.m3u8
 #EXTINF:-1 tvg-name="福建教育" group-title="11-教育",福建教育
 http://192.151.150.154/live/fjjy.m3u8
+#EXTINF:-1 tvg-name="山东教育" group-title="11-教育",山东教育
+http://192.151.150.154/live/sdjy.m3u8
+#EXTINF:-1 tvg-name="泰国远程教育12台 (1080p)" group-title="11-教育",泰国远程教育12台 (1080p)
+https://cdn-live.dltv.ac.th/smil:origin03-dltv-12-adaptive.smil/chunklist_b1328000_slth.m3u8
 #EXTINF:-1 tvg-name="CETV-2" group-title="11-教育",CETV-2
 http://107.150.60.122/live/cetv2.m3u8
 #EXTINF:-1 tvg-name="湖南教育" group-title="11-教育",湖南教育
@@ -182,12 +196,28 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hnjy
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnjy
 #EXTINF:-1 tvg-name="福建教育" group-title="11-教育",福建教育
 http://107.150.60.122/live/fjjy.m3u8
+#EXTINF:-1 tvg-name="泰国远程教育14台 (1080p)" group-title="11-教育",泰国远程教育14台 (1080p)
+https://cdn-live.dltv.ac.th/smil:origin03-dltv-14-adaptive.smil/chunklist_b1328000_slth.m3u8
+#EXTINF:-1 tvg-name="泰国远程教育8台 (1080p)" group-title="11-教育",泰国远程教育8台 (1080p)
+https://cdn-live.dltv.ac.th/smil:origin02-dltv-08-adaptive.smil/chunklist_b1328000_slth.m3u8
 #EXTINF:-1 tvg-name="巴音郭楞州教育" group-title="11-教育",巴音郭楞州教育
 https://tvout.loulannews.com/bztv/4.m3u8?auth_key=1776679213-0-0-555047a122363c702a7fadbe494fdb0a
+#EXTINF:-1 tvg-name="泰国远程教育6台 (1080p)" group-title="11-教育",泰国远程教育6台 (1080p)
+https://cdn-live.dltv.ac.th/smil:origin02-dltv-06-adaptive.smil/chunklist_b1328000_slth.m3u8
+#EXTINF:-1 tvg-name="泰国远程教育15台 (1080p)" group-title="11-教育",泰国远程教育15台 (1080p)
+https://cdn-live.dltv.ac.th/smil:origin03-dltv-15-adaptive.smil/chunklist_b1328000_slth.m3u8
 #EXTINF:-1 tvg-name="福建教育" group-title="11-教育",福建教育
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fjjy
+#EXTINF:-1 tvg-name="泰国远程教育10台 (1080p)" group-title="11-教育",泰国远程教育10台 (1080p)
+https://cdn-live.dltv.ac.th/smil:origin02-dltv-10-adaptive.smil/chunklist_b1328000_slth.m3u8
 #EXTINF:-1 tvg-name="CETV-4" group-title="11-教育",CETV-4
 http://107.150.60.122/live/cetv4.m3u8
+#EXTINF:-1 tvg-name="泰国远程教育7台 (1080p)" group-title="11-教育",泰国远程教育7台 (1080p)
+https://cdn-live.dltv.ac.th/smil:origin02-dltv-07-adaptive.smil/chunklist_b1328000_slth.m3u8
+#EXTINF:-1 tvg-name="泰国远程教育2台 (1080p)" group-title="11-教育",泰国远程教育2台 (1080p)
+https://cdn-live.dltv.ac.th/smil:origin01-dltv-02-adaptive.smil/chunklist_b1328000_slth.m3u8
+#EXTINF:-1 tvg-name="泰国远程教育5台 (1080p)" group-title="11-教育",泰国远程教育5台 (1080p)
+https://cdn-live.dltv.ac.th/smil:origin01-dltv-05-adaptive.smil/chunklist_b1328000_slth.m3u8
 #EXTINF:-1 tvg-name="CETV-4" group-title="11-教育",CETV-4
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cetv4
 #EXTINF:-1 tvg-name="吉林教育" group-title="11-教育",吉林教育
@@ -198,6 +228,12 @@ http://173.208.212.130:8181/1080p/hnjy.m3u8
 http://192.151.150.154/live/cetv2.m3u8
 #EXTINF:-1 tvg-name="中国教育4" group-title="11-教育",中国教育4
 http://192.151.150.154/live/cetv4.m3u8
+#EXTINF:-1 tvg-name="泰国远程教育1台 (1080p)" group-title="11-教育",泰国远程教育1台 (1080p)
+https://cdn-live.dltv.ac.th/smil:origin01-dltv-01-adaptive.smil/chunklist_b1328000_slth.m3u8
+#EXTINF:-1 tvg-name="泰国远程教育13台 (1080p)" group-title="11-教育",泰国远程教育13台 (1080p)
+https://cdn-live.dltv.ac.th/smil:origin03-dltv-13-adaptive.smil/chunklist_b1328000_slth.m3u8
+#EXTINF:-1 tvg-name="泰国远程教育3台 (1080p)" group-title="11-教育",泰国远程教育3台 (1080p)
+https://cdn-live.dltv.ac.th/smil:origin01-dltv-03-adaptive.smil/chunklist_b1328000_slth.m3u8
 #EXTINF:-1 tvg-name="金色学堂" group-title="11-教育",金色学堂
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jspd
 #EXTINF:-1 tvg-name="湖北教育" group-title="11-教育",湖北教育

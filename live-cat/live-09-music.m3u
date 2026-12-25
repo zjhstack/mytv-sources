@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-# MediaTV 直播分类 · 09-音乐戏曲 · 157 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
+# MediaTV 直播分类 · 09-音乐戏曲 · 165 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
 #EXTINF:-1 tvg-name="梨园" group-title="09-音乐戏曲",梨园
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549$LR•IPV4
 #EXTINF:-1 tvg-name="梨园" group-title="09-音乐戏曲",梨园
@@ -12,6 +12,8 @@ https://satellitepull.cnr.cn/live/wx32jiangxyygb/playlist.m3u8
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=0e8e1d6b77a829767b586a2e0efb42d7&wsTime=1797361402
 #EXTINF:-1 tvg-name="梨园" group-title="09-音乐戏曲",梨园
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=30a4b97291bb1359ec62cfe85cf5bd31&wsTime=1797368617
+#EXTINF:-1 tvg-name="梨园" group-title="09-音乐戏曲",梨园
+https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=154e52346ec5e81d6f8c4a44d2151c45&wsTime=1798092256
 #EXTINF:-1 tvg-name="梨园" group-title="09-音乐戏曲",梨园
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=350a87c6f17f0ad4c89f24402566e008&wsTime=1794531833
 #EXTINF:-1 tvg-name="梨园" group-title="09-音乐戏曲",梨园
@@ -36,20 +38,20 @@ http://112.92.129.96:9898/hls/14/index.m3u8
 http://120.196.235.42:9901/tsfile/live/1096_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="梨园频道" group-title="09-音乐戏曲",梨园频道
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=982980a97922c7ef72bf7cf39b178969&wsTime=1796029423
-#EXTINF:-1 tvg-name="风云音乐" group-title="09-音乐戏曲",风云音乐
-http://120.198.84.146:9901/tsfile/live/1081_1.m3u8
 #EXTINF:-1 tvg-name="岭南戏曲" group-title="09-音乐戏曲",岭南戏曲
 http://120.198.84.146:9901/tsfile/live/1004_1.m3u8
-#EXTINF:-1 tvg-name="梨园" group-title="09-音乐戏曲",梨园
-https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=f9c640e624b4825d88524609db4d8239&wsTime=1798081409
+#EXTINF:-1 tvg-name="风云音乐" group-title="09-音乐戏曲",风云音乐
+http://120.198.84.146:9901/tsfile/live/1081_1.m3u8
 #EXTINF:-1 tvg-name="梨园频道" group-title="09-音乐戏曲",梨园频道
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=ed55d73ac42b03c7692e45488eec8f92&wsTime=1795032201
 #EXTINF:-1 tvg-name="梨园频道" group-title="09-音乐戏曲",梨园频道
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=082356ff4ccbc615c94342bfc19047a0&wsTime=1798052597
-#EXTINF:-1 tvg-name="梨园频道" group-title="09-音乐戏曲",梨园频道
-https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=1ef93a29d9d3262cc1124e99473f661e&wsTime=1796900633
+#EXTINF:-1 tvg-name="梨园" group-title="09-音乐戏曲",梨园
+https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=f9c640e624b4825d88524609db4d8239&wsTime=1798081409
 #EXTINF:-1 tvg-name="梨园频道" group-title="09-音乐戏曲",梨园频道
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=532521848ad417c183d0c1136492a5f1&wsTime=1797552267
+#EXTINF:-1 tvg-name="梨园频道" group-title="09-音乐戏曲",梨园频道
+https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=1ef93a29d9d3262cc1124e99473f661e&wsTime=1796900633
 #EXTINF:-1 tvg-name="梨园频道" group-title="09-音乐戏曲",梨园频道
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=e6941dadebb1a25898833f8333525e11&wsTime=1795118601
 #EXTINF:-1 tvg-name="梨园" group-title="09-音乐戏曲",梨园
@@ -64,10 +66,10 @@ http://dassby.qqff.top:99/live/梨园/index.m3u8
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=186a63f31b38b4fb90f7b84cab0e8f7a&wsTime=1797818591
 #EXTINF:-1 tvg-name="郴州音乐交通广播 FM102.8[0*0]" group-title="09-音乐戏曲",郴州音乐交通广播 FM102.8[0*0]
 http://ls.qingting.fm/live/86747.m3u8
-#EXTINF:-1 tvg-name="梨园" group-title="09-音乐戏曲",梨园
-https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=65d46e1020fab89a5b41a83f3154193c&wsTime=1797354280
 #EXTINF:-1 tvg-name="济南音乐广播(MUSIC887)[0*0]" group-title="09-音乐戏曲",济南音乐广播(MUSIC887)[0*0]
 http://ls.qingting.fm/live/1671.m3u8
+#EXTINF:-1 tvg-name="梨园" group-title="09-音乐戏曲",梨园
+https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=65d46e1020fab89a5b41a83f3154193c&wsTime=1797354280
 #EXTINF:-1 tvg-name="岭南戏曲" group-title="09-音乐戏曲",岭南戏曲
 http://120.238.84.45:9901/tsfile/live/1095_1.m3u8?key=txiptv&playlive=1&authid=0$IPV4•线路7
 #EXTINF:-1 tvg-name="梨园" group-title="09-音乐戏曲",梨园
@@ -102,10 +104,10 @@ http://39.165.39.49:85/tsfile/live/1118_1.m3u8?key=txiptv&playlive=0&authid=0
 http://120.198.84.146:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="鹤壁交通音乐广播 FM93.5[0*0]" group-title="09-音乐戏曲",鹤壁交通音乐广播 FM93.5[0*0]
 http://ls.qingting.fm/live/3032681.m3u8
-#EXTINF:-1 tvg-name="襄阳音乐广播[0*0]" group-title="09-音乐戏曲",襄阳音乐广播[0*0]
-http://ls.qingting.fm/live/5057.m3u8
 #EXTINF:-1 tvg-name="厦门音乐广播0*0][0*0]" group-title="09-音乐戏曲",厦门音乐广播0*0][0*0]
 http://ls.qingting.fm/live/1739.m3u8
+#EXTINF:-1 tvg-name="襄阳音乐广播[0*0]" group-title="09-音乐戏曲",襄阳音乐广播[0*0]
+http://ls.qingting.fm/live/5057.m3u8
 #EXTINF:-1 tvg-name="山东音乐广播 FM99.1[0*0]" group-title="09-音乐戏曲",山东音乐广播 FM99.1[0*0]
 http://ls.qingting.fm/live/1665.m3u8
 #EXTINF:-1 tvg-name="贵州电台音乐广播 FM91.6[0*0]" group-title="09-音乐戏曲",贵州电台音乐广播 FM91.6[0*0]
@@ -122,10 +124,12 @@ http://ls.qingting.fm/live/23865.m3u8
 http://ls.qingting.fm/live/4969.m3u8
 #EXTINF:-1 tvg-name="岭南戏曲" group-title="09-音乐戏曲",岭南戏曲
 http://120.238.94.82:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="岭南戏曲" group-title="09-音乐戏曲",岭南戏曲
-http://mg.hmysapp.cn:177/gdtv.php?id=15
 #EXTINF:-1 tvg-name="重庆音乐广播 FM88.10*0][0*0]" group-title="09-音乐戏曲",重庆音乐广播 FM88.10*0][0*0]
 http://ls.qingting.fm/live/647.m3u8
+#EXTINF:-1 tvg-name="岭南戏曲" group-title="09-音乐戏曲",岭南戏曲
+http://mg.hmysapp.cn:177/gdtv.php?id=15
+#EXTINF:-1 tvg-name="梨园" group-title="09-音乐戏曲",梨园
+https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=1d79e700b1a0283c572e0e2953cb9af0&wsTime=1798157065
 #EXTINF:-1 tvg-name="北京音乐广播" group-title="09-音乐戏曲",北京音乐广播
 https://brtv-radiolive.rbc.cn/alive/fm974.m3u8
 #EXTINF:-1 tvg-name="烟台音乐广播" group-title="09-音乐戏曲",烟台音乐广播
@@ -142,6 +146,8 @@ https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&tx
 http://play-radio-stream3.hndt.com/now/Or5au0KN/playlist.m3u8
 #EXTINF:-1 tvg-name="星河音乐台" group-title="09-音乐戏曲",星河音乐台
 http://stream.hndt.com/live/1061/playlist.m3u8
+#EXTINF:-1 tvg-name="Pluto TV·VH1音乐传奇" group-title="09-音乐戏曲",Pluto TV·VH1音乐传奇
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62e8cc10ca869f00078efca8/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="风云音乐" group-title="09-音乐戏曲",风云音乐
 http://120.238.84.45:9901/tsfile/live/1089_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="风云音乐" group-title="09-音乐戏曲",风云音乐
@@ -164,20 +170,26 @@ http://stream3.hndt.com/now/yorSd1X2/playlist.m3u8
 http://stream3.hndt.com/now/ufjjbZxV/playlist.m3u8
 #EXTINF:-1 tvg-name="龙华戏剧" group-title="09-音乐戏曲",龙华戏剧
 https://8.fast.hidns.vip/163189/lhxj
+#EXTINF:-1 tvg-name="风云音乐" group-title="09-音乐戏曲",风云音乐
+http://49.234.31.101:7033/tsfile/live/1089_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="AMC音乐" group-title="09-音乐戏曲",AMC音乐
 https://AMChls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="风云音乐" group-title="09-音乐戏曲",风云音乐
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyyy
 #EXTINF:-1 tvg-name="风云音乐" group-title="09-音乐戏曲",风云音乐
 http://173.208.212.130:8181/720p/fyyy.m3u8
-#EXTINF:-1 tvg-name="江西音乐广播" group-title="09-音乐戏曲",江西音乐广播
-http://satellitepull.cnr.cn/live/wx32jiangxyygb/playlist.m3u8
+#EXTINF:-1 tvg-name="梨园" group-title="09-音乐戏曲",梨园
+https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=0bdec2ec15a1bb7c9b036430ff2b5912&wsTime=1798095867
 #EXTINF:-1 tvg-name="龙华戏剧" group-title="09-音乐戏曲",龙华戏剧
 https://hrtv.118138.xyz/hr/6b6Z5Y2O5oiP5Ymn.m3u8
+#EXTINF:-1 tvg-name="江西音乐广播" group-title="09-音乐戏曲",江西音乐广播
+http://satellitepull.cnr.cn/live/wx32jiangxyygb/playlist.m3u8
 #EXTINF:-1 tvg-name="风尚音乐" group-title="09-音乐戏曲",风尚音乐
 http://107.150.60.122/live/hsfsyy.m3u8
 #EXTINF:-1 tvg-name="梨园频道" group-title="09-音乐戏曲",梨园频道
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=784a80ccf7d0980f027ecc432d780514&wsTime=1796162644
+#EXTINF:-1 tvg-name="岭南戏曲" group-title="09-音乐戏曲",岭南戏曲
+http://49.234.31.101:7033/tsfile/live/1078_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="风云音乐" group-title="09-音乐戏曲",风云音乐
 http://38.75.136.137:98/gslb/dsdqbv/fyyy.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="民谣音乐台" group-title="09-音乐戏曲",民谣音乐台
@@ -210,6 +222,8 @@ http://stream.hndt.com/live/yinyue/playlist.m3u8
 http://47.97.252.137:8088/daili/fyyy.m3u8?line=0
 #EXTINF:-1 tvg-name="河南音乐广播" group-title="09-音乐戏曲",河南音乐广播
 https://stream.hndt.com/live/yinyue/playlist.m3u8
+#EXTINF:-1 tvg-name="MTV 音乐电视 (美国) (1080p) (MTV (United States))" group-title="09-音乐戏曲",MTV 音乐电视 (美国) (1080p) (MTV (United States))
+http://23.237.104.106:8080/USA_MTV/index.m3u8
 #EXTINF:-1 tvg-name="深圳飞扬音乐台" group-title="09-音乐戏曲",深圳飞扬音乐台
 http://ls.qingting.fm/live/1271.m3u8
 #EXTINF:-1 tvg-name="MVMT Culture" group-title="09-音乐戏曲",MVMT Culture
@@ -222,18 +236,20 @@ https://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8
 http://satellitepull.cnr.cn/live/wxhainyygb/playlist.m3u8
 #EXTINF:-1 tvg-name="云南音乐广播" group-title="09-音乐戏曲",云南音乐广播
 https://satellitepull.cnr.cn/live/wxynyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="江苏音乐广播" group-title="09-音乐戏曲",江苏音乐广播
-https://satellitepull.cnr.cn/live/wx32jsyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="山东音乐广播" group-title="09-音乐戏曲",山东音乐广播
-https://satellitepull.cnr.cn/live/wxsdyygb/playlist.m3u8
 #EXTINF:-1 tvg-name="云南音乐广播" group-title="09-音乐戏曲",云南音乐广播
 http://satellitepull.cnr.cn/live/wxynyygb/playlist.m3u8
+#EXTINF:-1 tvg-name="山东音乐广播" group-title="09-音乐戏曲",山东音乐广播
+https://satellitepull.cnr.cn/live/wxsdyygb/playlist.m3u8
+#EXTINF:-1 tvg-name="江苏音乐广播" group-title="09-音乐戏曲",江苏音乐广播
+https://satellitepull.cnr.cn/live/wx32jsyygb/playlist.m3u8
 #EXTINF:-1 tvg-name="贵州音乐广播" group-title="09-音乐戏曲",贵州音乐广播
 http://satellitepull.cnr.cn/live/wx32gzyygb/playlist.m3u8
 #EXTINF:-1 tvg-name="心灵音乐馆" group-title="09-音乐戏曲",心灵音乐馆
 http://play-radio-stream3.hndt.com/now/AFqvb0VX/playlist.m3u8
 #EXTINF:-1 tvg-name="风云音乐" group-title="09-音乐戏曲",风云音乐
 http://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8
+#EXTINF:-1 tvg-name="风云音乐" group-title="09-音乐戏曲",风云音乐
+http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="黑龙江音乐广播" group-title="09-音乐戏曲",黑龙江音乐广播
 https://satellitepull.cnr.cn/live/wx32hljyygb/playlist.m3u8
 #EXTINF:-1 tvg-name="宁夏音乐广播" group-title="09-音乐戏曲",宁夏音乐广播
@@ -246,12 +262,12 @@ http://satellitepull.cnr.cn/live/wxahyygb/playlist.m3u8
 http://satellitepull.cnr.cn/live/wxsxxyygb/playlist.m3u8
 #EXTINF:-1 tvg-name="江苏音乐广播" group-title="09-音乐戏曲",江苏音乐广播
 http://satellitepull.cnr.cn/live/wx32jsyygb/playlist.m3u8
-#EXTINF:-1 tvg-name="青海交通音乐广播" group-title="09-音乐戏曲",青海交通音乐广播
-http://satellitepull.cnr.cn/live/wx32qhjtyygb/playlist.m3u8
 #EXTINF:-1 tvg-name="海南音乐广播" group-title="09-音乐戏曲",海南音乐广播
 https://satellitepull.cnr.cn/live/wxhainyygb/playlist.m3u8
 #EXTINF:-1 tvg-name="河北音乐广播" group-title="09-音乐戏曲",河北音乐广播
 http://satellitepull.cnr.cn/live/wxhebyygb/playlist.m3u8
+#EXTINF:-1 tvg-name="青海交通音乐广播" group-title="09-音乐戏曲",青海交通音乐广播
+http://satellitepull.cnr.cn/live/wx32qhjtyygb/playlist.m3u8
 #EXTINF:-1 tvg-name="安徽戏曲广播·动听995" group-title="09-音乐戏曲",安徽戏曲广播·动听995
 https://satellitepull.cnr.cn/live/wxahxqgb/playlist.m3u8
 #EXTINF:-1 tvg-name="宁夏音乐广播" group-title="09-音乐戏曲",宁夏音乐广播

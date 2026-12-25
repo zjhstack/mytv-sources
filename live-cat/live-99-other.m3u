@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-# MediaTV 直播分类 · 99-其他 · 1092 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
+# MediaTV 直播分类 · 99-其他 · 1240 条 · 2026-12-25 · 已判真直播（无 ENDLIST、MEDIA-SEQUENCE 推进）
 #EXTINF:-1 tvg-name="" group-title="99-其他",
 http://zbbf2.ahbztv.com/live/418.m3u8
 #EXTINF:-1 tvg-name="亳州农村" group-title="99-其他",亳州农村
@@ -16,14 +16,14 @@ https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&tx
 https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=821a6d62b373b5e656fb03ebf996f89b&wsTime=1798142600
 #EXTINF:-1 tvg-name="四海钓鱼" group-title="99-其他",四海钓鱼
 http://120.76.248.139/live/bfgd/4200000229.m3u8
-#EXTINF:-1 tvg-name="老故事" group-title="99-其他",老故事
-http://183.11.239.36:808/hls/26/index.m3u8
 #EXTINF:-1 tvg-name="武术" group-title="99-其他",武术
 https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=bbd1cd6a4a10144ca7a428c7a1b2c62e&wsTime=1798002242
-#EXTINF:-1 tvg-name="汽摩" group-title="99-其他",汽摩
-http://183.11.239.36:808/hls/66/index.m3u8
+#EXTINF:-1 tvg-name="老故事" group-title="99-其他",老故事
+http://183.11.239.36:808/hls/26/index.m3u8
 #EXTINF:-1 tvg-name="财富天下" group-title="99-其他",财富天下
 http://183.11.239.36:808/hls/75/index.m3u8
+#EXTINF:-1 tvg-name="汽摩" group-title="99-其他",汽摩
+http://183.11.239.36:808/hls/66/index.m3u8
 #EXTINF:-1 tvg-name="兵器科技" group-title="99-其他",兵器科技
 http://183.11.239.36:808/hls/21/index.m3u8
 #EXTINF:-1 tvg-name="女性时尚" group-title="99-其他",女性时尚
@@ -54,28 +54,28 @@ http://221.226.51.220:50081/newlive/live/hls/179/live.m3u8
 http://120.196.235.42:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="梅州" group-title="99-其他",梅州
 http://120.196.235.42:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="野外" group-title="99-其他",野外
+http://120.196.235.42:9901/tsfile/live/1110_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="云浮" group-title="99-其他",云浮
 http://120.196.235.42:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="江门" group-title="99-其他",江门
 http://120.196.235.42:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="野外" group-title="99-其他",野外
-http://120.196.235.42:9901/tsfile/live/1110_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="房产" group-title="99-其他",房产
-http://120.196.235.42:9901/tsfile/live/1107_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="河源" group-title="99-其他",河源
-http://120.196.235.42:9901/tsfile/live/1100_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="上海新视觉" group-title="99-其他",上海新视觉
 http://112.27.5.218:9901/tsfile/live/faacts/1043_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河源" group-title="99-其他",河源
+http://120.196.235.42:9901/tsfile/live/1100_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="房产" group-title="99-其他",房产
+http://120.196.235.42:9901/tsfile/live/1107_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="收视指南" group-title="99-其他",收视指南
 http://120.196.235.42:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="南京教科" group-title="99-其他",南京教科
-http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
-#EXTINF:-1 tvg-name="魅力时尚" group-title="99-其他",魅力时尚
-http://120.196.235.42:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="惠州" group-title="99-其他",惠州
 http://120.196.235.42:9901/tsfile/live/1103_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="揭阳" group-title="99-其他",揭阳
 http://120.196.235.42:9901/tsfile/live/1044_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="南京教科" group-title="99-其他",南京教科
+http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8
+#EXTINF:-1 tvg-name="魅力时尚" group-title="99-其他",魅力时尚
+http://120.196.235.42:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="梅州1" group-title="99-其他",梅州1
 http://120.198.84.146:9901/tsfile/live/1002_1.m3u8
 #EXTINF:-1 tvg-name="梅州" group-title="99-其他",梅州
@@ -84,12 +84,12 @@ http://120.196.235.42:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=
 http://120.198.84.146:9901/tsfile/live/1085_1.m3u8
 #EXTINF:-1 tvg-name="文物宝库" group-title="99-其他",文物宝库
 https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=c3d828c24900e556e7d56450e202348f&wsTime=1795118601
+#EXTINF:-1 tvg-name="文物宝库" group-title="99-其他",文物宝库
+http://39.165.39.49:85/tsfile/live/1119_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="IPTV-野外" group-title="99-其他",IPTV-野外
 http://120.198.84.146:9901/tsfile/live/1017_1.m3u8
 #EXTINF:-1 tvg-name="风尚河南" group-title="99-其他",风尚河南
 http://39.165.39.49:85/tsfile/live/1125_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="文物宝库" group-title="99-其他",文物宝库
-http://39.165.39.49:85/tsfile/live/1119_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="杭州TV1" group-title="99-其他",杭州TV1
 http://124.90.45.52:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="中央新影-老故事" group-title="99-其他",中央新影-老故事
@@ -98,26 +98,26 @@ http://120.198.84.146:9901/tsfile/live/1077_1.m3u8
 http://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=d25d69ffbdea03549a8e4fcb8f1b9ad7&wsTime=1798157065
 #EXTINF:-1 tvg-name="新动漫" group-title="99-其他",新动漫
 http://120.198.84.146:9901/tsfile/live/1050_1.m3u8
-#EXTINF:-1 tvg-name="梅州2" group-title="99-其他",梅州2
-http://120.198.84.146:9901/tsfile/live/1003_1.m3u8
 #EXTINF:-1 tvg-name="中学生" group-title="99-其他",中学生
 http://120.198.84.146:9901/tsfile/live/1100_1.m3u8
-#EXTINF:-1 tvg-name="中甲联赛" group-title="99-其他",中甲联赛
-http://120.198.84.146:9901/tsfile/live/1089_1.m3u8
+#EXTINF:-1 tvg-name="梅州2" group-title="99-其他",梅州2
+http://120.198.84.146:9901/tsfile/live/1003_1.m3u8
 #EXTINF:-1 tvg-name="红星" group-title="99-其他",红星
 http://120.198.86.186:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="中甲联赛" group-title="99-其他",中甲联赛
+http://120.198.84.146:9901/tsfile/live/1089_1.m3u8
 #EXTINF:-1 tvg-name="山东齐鲁" group-title="99-其他",山东齐鲁
 http://58.56.162.102:4466/newlive/live/hls/48/live.m3u8
-#EXTINF:-1 tvg-name="山东农科" group-title="99-其他",山东农科
-http://58.57.40.22:9901/tsfile/live/1022_1.m3u8
 #EXTINF:-1 tvg-name="文物宝库" group-title="99-其他",文物宝库
 https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=0dc28277c5260bf08de2004bb44b6aa2&wsTime=1796900633
+#EXTINF:-1 tvg-name="山东农科" group-title="99-其他",山东农科
+http://58.57.40.22:9901/tsfile/live/1022_1.m3u8
 #EXTINF:-1 tvg-name="湖南爱晚" group-title="99-其他",湖南爱晚
 http://218.77.84.102:85/tsfile/live/150/2006_1.m3u8?key=txiptv$湖南/永州/电信
-#EXTINF:-1 tvg-name="澎湃景区" group-title="99-其他",澎湃景区
-https://play-a2.quklive.com/live/1765245429980053.m3u8
 #EXTINF:-1 tvg-name="上虞新商都" group-title="99-其他",上虞新商都
 http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed\r\n#http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8#http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="澎湃景区" group-title="99-其他",澎湃景区
+https://play-a2.quklive.com/live/1765245429980053.m3u8
 #EXTINF:-1 tvg-name="龙井" group-title="99-其他",龙井
 http://stream8.jlntv.cn/ljtv/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-name="姚江文化" group-title="99-其他",姚江文化
@@ -126,30 +126,30 @@ http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?
 http://live.enai1.cn/playlist/845.m3u8
 #EXTINF:-1 tvg-name="浙江钱江" group-title="99-其他",浙江钱江
 https://ali-xwl.cztv.com/live/channel021080Plxw.m3u8
-#EXTINF:-1 tvg-name="山西社会与法治" group-title="99-其他",山西社会与法治
-http://113.26.251.182:8009/hls/22/index.m3u8
 #EXTINF:-1 tvg-name="辽宁青少" group-title="99-其他",辽宁青少
 http://dassby.qqff.top:99/live/辽宁教育青少/index.m3u8
+#EXTINF:-1 tvg-name="山西社会与法治" group-title="99-其他",山西社会与法治
+http://113.26.251.182:8009/hls/22/index.m3u8
 #EXTINF:-1 tvg-name="游戏风云" group-title="99-其他",游戏风云
 http://dassby.qqff.top:99/live/游戏风云/index.m3u8
 #EXTINF:-1 tvg-name="文物宝库" group-title="99-其他",文物宝库
 https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=6922e4aa61479359bf7dcda431f5cf5a&wsTime=1791193106
-#EXTINF:-1 tvg-name="文物宝库" group-title="99-其他",文物宝库
-https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=aac9f6cfe4090d30e10ac64a85410bf6&wsTime=1797552267
 #EXTINF:-1 tvg-name="玛纳斯" group-title="99-其他",玛纳斯
 http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd
 #EXTINF:-1 tvg-name="文物宝库" group-title="99-其他",文物宝库
-https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=321497df3fdc17dd6d6ce1a20d8f1298&wsTime=1798009468
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=aac9f6cfe4090d30e10ac64a85410bf6&wsTime=1797552267
 #EXTINF:-1 tvg-name="辽宁北方" group-title="99-其他",辽宁北方
 http://dassby.qqff.top:99/live/辽宁北方/index.m3u8
-#EXTINF:-1 tvg-name="黑龙江文体" group-title="99-其他",黑龙江文体
-https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8
+#EXTINF:-1 tvg-name="文物宝库" group-title="99-其他",文物宝库
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=321497df3fdc17dd6d6ce1a20d8f1298&wsTime=1798009468
 #EXTINF:-1 tvg-name="四川宣传片" group-title="99-其他",四川宣传片
 http://118.122.144.115:8888/newlive/live/hls/41/live.m3u8
-#EXTINF:-1 tvg-name="黑龙江影" group-title="99-其他",黑龙江影
-https://idclive.hljtv.com:4430/live/hljys_hd.m3u8?zheild
+#EXTINF:-1 tvg-name="黑龙江文体" group-title="99-其他",黑龙江文体
+https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8
 #EXTINF:-1 tvg-name="山歌" group-title="99-其他",山歌
 http://120.198.95.220:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="黑龙江影" group-title="99-其他",黑龙江影
+https://idclive.hljtv.com:4430/live/hljys_hd.m3u8?zheild
 #EXTINF:-1 tvg-name="黑龙江文体" group-title="99-其他",黑龙江文体
 https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8?zheild
 #EXTINF:-1 tvg-name="文物宝库" group-title="99-其他",文物宝库
@@ -208,40 +208,42 @@ http://stream8.jlntv.cn/jytv/sd/live.m3u8?zjild
 http://ls.qingting.fm/live/1650/64k.m3u8#https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd
 #EXTINF:-1 tvg-name="客家文艺" group-title="99-其他",客家文艺
 http://120.238.85.131:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="昭通电视一套[773*416]" group-title="99-其他",昭通电视一套[773*416]
-https://hwapi.yntv.net:443/ew265l/5fkqnm.m3u8
 #EXTINF:-1 tvg-name="上虞文化" group-title="99-其他",上虞文化
 http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="昭通电视一套[773*416]" group-title="99-其他",昭通电视一套[773*416]
+https://hwapi.yntv.net:443/ew265l/5fkqnm.m3u8
 #EXTINF:-1 tvg-name="山东文旅" group-title="99-其他",山东文旅
 http://58.57.40.22:9901/tsfile/live/1023_1.m3u8
 #EXTINF:-1 tvg-name="BTV科教" group-title="99-其他",BTV科教
 http://103.72.172.253:8041/hls/347295318/index.m3u8
-#EXTINF:-1 tvg-name="粤荟萃" group-title="99-其他",粤荟萃
-http://120.196.235.42:9901/tsfile/live/1108_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="河北三农" group-title="99-其他",河北三农
+http://121.19.134.70:808/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河北4K" group-title="99-其他",河北4K
 https://event.pull.hebtv.com:443/live/live101.m3u8
+#EXTINF:-1 tvg-name="粤荟萃" group-title="99-其他",粤荟萃
+http://120.196.235.42:9901/tsfile/live/1108_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="文物宝库" group-title="99-其他",文物宝库
 https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=e9a94e2026946c38746db32b5f6771d4&wsTime=1797491075
 #EXTINF:-1 tvg-name="山歌" group-title="99-其他",山歌
 http://120.196.235.42:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="兵团卫" group-title="99-其他",兵团卫
-http://120.198.95.220:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="武术" group-title="99-其他",武术
 https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=ad8bbaf8ef799fe23ca730d84969ef13&wsTime=1798009468
-#EXTINF:-1 tvg-name="河北农民" group-title="99-其他",河北农民
-http://ls.qingting.fm/live/1650.m3u8#https://ls.qingting.fm/live/1650/64k.m3u8#https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd
+#EXTINF:-1 tvg-name="兵团卫" group-title="99-其他",兵团卫
+http://120.198.95.220:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="文物宝库" group-title="99-其他",文物宝库
 https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=ca2a89d9b6d9b0343e248cd1f38f7a26&wsTime=1798081409
+#EXTINF:-1 tvg-name="河北农民" group-title="99-其他",河北农民
+http://ls.qingting.fm/live/1650.m3u8#https://ls.qingting.fm/live/1650/64k.m3u8#https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd
 #EXTINF:-1 tvg-name="珠海" group-title="99-其他",珠海
 http://120.196.235.42:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河北农民" group-title="99-其他",河北农民
 http://ls.qingting.fm/live/1650.m3u8
 #EXTINF:-1 tvg-name="丰顺" group-title="99-其他",丰顺
 http://120.238.94.82:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="阿拉善" group-title="99-其他",阿拉善
-http://play1-qk.nmtv.cn/live/1735547046115053.m3u8
 #EXTINF:-1 tvg-name="山歌" group-title="99-其他",山歌
 http://120.196.235.42:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="阿拉善" group-title="99-其他",阿拉善
+http://play1-qk.nmtv.cn/live/1735547046115053.m3u8
 #EXTINF:-1 tvg-name="延边2" group-title="99-其他",延边2
 http://stream5.jlntv.cn/wq/playlist.m3u8#http://stream8.jlntv.cn/ljtv/playlist.m3u8
 #EXTINF:-1 tvg-name="呼图壁一套" group-title="99-其他",呼图壁一套
@@ -250,10 +252,10 @@ http://222.80.186.118:8088/live/video.m3u8
 https://hwapi.yntv.net:443/7y80ii/7672o4.m3u8
 #EXTINF:-1 tvg-name="兵器科技" group-title="99-其他",兵器科技
 http://115.150.63.77:9902/tsfile/live/1029_1.m3u8
-#EXTINF:-1 tvg-name="苏州4K" group-title="99-其他",苏州4K
-https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
 #EXTINF:-1 tvg-name="文物宝库" group-title="99-其他",文物宝库
 https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=a68a41c7d4c586af405f51975cbe38aa&wsTime=1798131874
+#EXTINF:-1 tvg-name="苏州4K" group-title="99-其他",苏州4K
+https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
 #EXTINF:-1 tvg-name="梅州" group-title="99-其他",梅州
 http://120.238.94.82:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="江夏" group-title="99-其他",江夏
@@ -282,10 +284,10 @@ http://39.165.39.49:85/tsfile/live/1115_1.m3u8?key=txiptv&playlive=0&authid=0
 http://120.76.248.139/live/bfgd/4200000168.m3u8
 #EXTINF:-1 tvg-name="女性时尚" group-title="99-其他",女性时尚
 http://111.61.236.247:9081/hls/59/index.m3u8
-#EXTINF:-1 tvg-name="乌海" group-title="99-其他",乌海
-http://play1-qk.nmtv.cn/live/1735546358166026.m3u8
 #EXTINF:-1 tvg-name="黑龙江文体" group-title="99-其他",黑龙江文体
 http://112.99.193.34:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="乌海" group-title="99-其他",乌海
+http://play1-qk.nmtv.cn/live/1735546358166026.m3u8
 #EXTINF:-1 tvg-name="北方导视" group-title="99-其他",北方导视
 http://120.76.248.139/live/bfgd/4200000187.m3u8
 #EXTINF:-1 tvg-name="梅州" group-title="99-其他",梅州
@@ -296,10 +298,10 @@ https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE
 http://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 #EXTINF:-1 tvg-name="呼和浩特" group-title="99-其他",呼和浩特
 http://play1-qk.nmtv.cn/live/1735545967595013.m3u8
-#EXTINF:-1 tvg-name="梅州导视" group-title="99-其他",梅州导视
-http://120.238.94.82:9901/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="甘肃移动电视" group-title="99-其他",甘肃移动电视
 https://live.gstv.com.cn/live/j6od116.m3u8
+#EXTINF:-1 tvg-name="梅州导视" group-title="99-其他",梅州导视
+http://120.238.94.82:9901/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="收视指南" group-title="99-其他",收视指南
 http://120.198.84.146:9901/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="武术" group-title="99-其他",武术
@@ -330,6 +332,8 @@ http://8.138.7.223/so/tool/live/20261205082325_00009.m3u8
 http://stream8.jlntv.cn/dhtv/playlist.m3u8?zjild#http://stream8.jlntv.cn/dhtv/playlist.m3u8
 #EXTINF:-1 tvg-name="梅州" group-title="99-其他",梅州
 http://120.198.84.146:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="TBS 西 (720p) [Geo-blocked] (TBS West)" group-title="99-其他",TBS 西 (720p) [Geo-blocked] (TBS West)
+https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-name="浙江好易购" group-title="99-其他",浙江好易购
 https://ali-xwl.cztv.com/live/channel11720Pnew.m3u8
 #EXTINF:-1 tvg-name="长沙政法" group-title="99-其他",长沙政法
@@ -340,16 +344,16 @@ http://stream8.jlntv.cn/dhtv/playlist.m3u8
 http://stream8.jlntv.cn/cbstv/playlist.m3u8
 #EXTINF:-1 tvg-name="武术世界" group-title="99-其他",武术世界
 http://39.165.39.49:85/tsfile/live/1121_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="冬奥记实" group-title="99-其他",冬奥记实
-http://120.198.84.146:9901/tsfile/live/1096_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="梅州导视" group-title="99-其他",梅州导视
 http://120.238.94.82:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="延边-2" group-title="99-其他",延边-2
-http://stream8.jlntv.cn/ljtv/playlist.m3u8
-#EXTINF:-1 tvg-name="中旺電視" group-title="99-其他",中旺電視
-http://38.64.72.148/hls/modn/list/4010/chunklist1.m3u8
+#EXTINF:-1 tvg-name="冬奥记实" group-title="99-其他",冬奥记实
+http://120.198.84.146:9901/tsfile/live/1096_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="西安丝路" group-title="99-其他",西安丝路
 http://xatv-yt.xiancity.cn/live/5/index.m3u8
+#EXTINF:-1 tvg-name="中旺電視" group-title="99-其他",中旺電視
+http://38.64.72.148/hls/modn/list/4010/chunklist1.m3u8
+#EXTINF:-1 tvg-name="延边-2" group-title="99-其他",延边-2
+http://stream8.jlntv.cn/ljtv/playlist.m3u8
 #EXTINF:-1 tvg-name="中旺電視" group-title="99-其他",中旺電視
 http://38.64.72.148:80/hls/modn/list/4010/chunklist0.m3u8
 #EXTINF:-1 tvg-name="锡林郭勒" group-title="99-其他",锡林郭勒
@@ -376,46 +380,96 @@ http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8?%E5%85%B3%E6%B3%A
 http://stream8.jlntv.cn/dhtv/playlist.m3u8?zjild
 #EXTINF:-1 tvg-name="上虞新商都" group-title="99-其他",上虞新商都
 http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8$LR•IPV4
-#EXTINF:-1 tvg-name="上虞新商都" group-title="99-其他",上虞新商都
-http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed\r\n
 #EXTINF:-1 tvg-name="山西社会与法治" group-title="99-其他",山西社会与法治
 http://8.138.7.223/so/tool/live/20261205081408_00021.m3u8
+#EXTINF:-1 tvg-name="上虞新商都" group-title="99-其他",上虞新商都
+http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8?zzhed\r\n
 #EXTINF:-1 tvg-name="五华1" group-title="99-其他",五华1
 http://120.238.94.82:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="珲春" group-title="99-其他",珲春
 http://stream8.jlntv.cn/hctv/playlist.m3u8
 #EXTINF:-1 tvg-name="贵州移动电视" group-title="99-其他",贵州移动电视
 https://qnhi-hls.gzstv.com/livegztv-hi/CH13_hi.m3u8
-#EXTINF:-1 tvg-name="美国MTV LIVE" group-title="99-其他",美国MTV LIVE
-http://23.237.104.106:8080/USA_MTV_LIVE/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="GRTN健康" group-title="99-其他",GRTN健康
 http://mg.hmysapp.cn:177/gdtv.php?id=99
+#EXTINF:-1 tvg-name="美国MTV LIVE" group-title="99-其他",美国MTV LIVE
+http://23.237.104.106:8080/USA_MTV_LIVE/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="Pluto TV·变种X" group-title="99-其他",Pluto TV·变种X
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60802c209a26320007c92ad5/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·仙女座" group-title="99-其他",Pluto TV·仙女座
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60802d37ee238e0007c94e64/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·成交" group-title="99-其他",Pluto TV·成交
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/64ec5c6644fe100009d114ae/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·爱情片" group-title="99-其他",Pluto TV·爱情片
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa4a4cc92820007b663af/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·拳头银行" group-title="99-其他",Pluto TV·拳头银行
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60e4507a06171800072339a3/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="中甲联赛" group-title="99-其他",中甲联赛
 http://120.198.84.146:9901/tsfile/live/1089_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="Pluto TV·眼镜蛇11特警队" group-title="99-其他",Pluto TV·眼镜蛇11特警队
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/625e6cc905e09f00073addee/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·西部片" group-title="99-其他",Pluto TV·西部片
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62e7fb67478a5b0007e6c50c/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·VH1女孩力量" group-title="99-其他",Pluto TV·VH1女孩力量
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/655208ff53fc9700084a834e/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·VH1回到90年代" group-title="99-其他",Pluto TV·VH1回到90年代
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6552085aab05240008b05f6c/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·阿凡达" group-title="99-其他",Pluto TV·阿凡达
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/624da1cd2af90c0007c13205/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·旅游" group-title="99-其他",Pluto TV·旅游
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63c923944207be0007fd0887/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·淘气小兵兵" group-title="99-其他",Pluto TV·淘气小兵兵
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62e8ddbbaed0390007b258a6/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="女性时尚" group-title="99-其他",女性时尚
 http://183.11.239.36:808/hls/12/index.m3u8
+#EXTINF:-1 tvg-name="Pluto TV·Deluxe休闲高清" group-title="99-其他",Pluto TV·Deluxe休闲高清
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6278ec6c33d85a00077ad814/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·胜利之歌" group-title="99-其他",Pluto TV·胜利之歌
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63c012504faf1c0007abfa93/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·兄弟姐妹" group-title="99-其他",Pluto TV·兄弟姐妹
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61925ea79541940007d20881/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="中学生" group-title="99-其他",中学生
 http://120.198.84.146:9901/tsfile/live/1100_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="Pluto TV·间谍" group-title="99-其他",Pluto TV·间谍
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/655207f8b9c8a700082c7951/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="TNT (美国) 西 (720p) [Geo-blocked] (TNT (United States) West)" group-title="99-其他",TNT (美国) 西 (720p) [Geo-blocked] (TNT (United States) West)
+https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
+#EXTINF:-1 tvg-name="Pluto TV·壁炉" group-title="99-其他",Pluto TV·壁炉
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/612ce23f51cce000078eeed5/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·疯狂汽车秀" group-title="99-其他",Pluto TV·疯狂汽车秀
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/64c109a4798def0008a6e03e/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="四川每经AI电视[1920*1080]" group-title="99-其他",四川每经AI电视[1920*1080]
 http://swiftplay.hxkjmedia.com/tv/yytestW.m3u8
-#EXTINF:-1 tvg-name="法治" group-title="99-其他",法治
-http://120.196.235.42:9901/tsfile/live/1111_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="Pluto TV·神秘博士" group-title="99-其他",Pluto TV·神秘博士
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62e7f8db27ce19000732d1aa/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·世界扑克巡回赛" group-title="99-其他",Pluto TV·世界扑克巡回赛
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608016e446d73500075ea7e0/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·证人" group-title="99-其他",Pluto TV·证人
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61fbd3f0733df400076c9a2d/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="贵州|天元围棋" group-title="99-其他",贵州|天元围棋
 http://120.76.248.139/live/bfgd/4200000633.m3u8
+#EXTINF:-1 tvg-name="Pluto TV·疯狂房产" group-title="99-其他",Pluto TV·疯狂房产
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/626bb07a58b8dd0007e9f36e/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="法治" group-title="99-其他",法治
+http://120.196.235.42:9901/tsfile/live/1111_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="中学生" group-title="99-其他",中学生
 http://183.11.239.36:808/hls/24/index.m3u8
+#EXTINF:-1 tvg-name="Pluto TV·山丘" group-title="99-其他",Pluto TV·山丘
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6466007181844c000967f80a/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·游艇展" group-title="99-其他",Pluto TV·游艇展
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63eb58aa60bc8f0008caa8f8/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="惠州" group-title="99-其他",惠州
 http://120.198.95.220:9901/tsfile/live/1058_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="长沙政法" group-title="99-其他",长沙政法
 https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/CSZFMPP360.m3u8
 #EXTINF:-1 tvg-name="动漫秀场高清" group-title="99-其他",动漫秀场高清
 http://113.26.251.182:8009/hls/80/index.m3u8
+#EXTINF:-1 tvg-name="乌兰察布" group-title="99-其他",乌兰察布
+http://play1-qk.nmtv.cn/live/1735546836103043.m3u8
 #EXTINF:-1 tvg-name="法治天地高清" group-title="99-其他",法治天地高清
 http://113.26.251.182:8009/hls/87/index.m3u8
 #EXTINF:-1 tvg-name="湖南|hnjykt" group-title="99-其他",湖南|hnjykt
 http://120.76.248.139/live/bfgd/4200000350.m3u8
-#EXTINF:-1 tvg-name="乌兰察布" group-title="99-其他",乌兰察布
-http://play1-qk.nmtv.cn/live/1735546836103043.m3u8
 #EXTINF:-1 tvg-name="安全百科" group-title="99-其他",安全百科
 http://stream3.hndt.com/now/4pcovD2L/playlist.m3u8
 #EXTINF:-1 tvg-name="舞迷心窍" group-title="99-其他",舞迷心窍
@@ -424,6 +478,8 @@ http://play-radio-stream3.hndt.com/now/WBhgSD3A/playlist.m3u8
 http://120.198.95.220:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="贵州科教健康" group-title="99-其他",贵州科教健康
 https://qnhi-hls.gzstv.com/livegztv-hi/CH06_hi.m3u8
+#EXTINF:-1 tvg-name="Pluto TV·叛逆者" group-title="99-其他",Pluto TV·叛逆者
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/634926e4b51d2d00077819a2/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="中央新影老故事" group-title="99-其他",中央新影老故事
 http://120.198.84.146:9901/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="梅州" group-title="99-其他",梅州
@@ -442,22 +498,32 @@ https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8
 http://120.198.84.146:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="梅州" group-title="99-其他",梅州
 http://120.198.95.220:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="新动漫" group-title="99-其他",新动漫
+http://dassby.qqff.top:99/live/新动漫/index.m3u8
+#EXTINF:-1 tvg-name="7台·圣费尔南多 (7TV San Fernando)" group-title="99-其他",7台·圣费尔南多 (7TV San Fernando)
+https://streaming004.gestec-video.com/hls/7TVSANFERNANDO.m3u8
 #EXTINF:-1 tvg-name="文化旅游" group-title="99-其他",文化旅游
 https://live.0593tv.cn/live/d1znvar7tabf.m3u8
 #EXTINF:-1 tvg-name="IPTV野外" group-title="99-其他",IPTV野外
 http://120.198.84.146:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="反抗·RTVE节目 (La Revuelta (RTVE))" group-title="99-其他",反抗·RTVE节目 (La Revuelta (RTVE))
+https://rtvelivestream.rtve.es/eventual/gofast/playm5_main.m3u8
 #EXTINF:-1 tvg-name="中旺電視" group-title="99-其他",中旺電視
 http://38.64.72.148/hls/modn/list/4010/chunklist0.m3u8
 #EXTINF:-1 tvg-name="梅州" group-title="99-其他",梅州
 http://120.238.85.131:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="主用直播10" group-title="99-其他",主用直播10
+https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8
 #EXTINF:-1 tvg-name="兵团五师双河影" group-title="99-其他",兵团五师双河影
 http://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8?zxinjd
-#EXTINF:-1 tvg-name="黑龙江文体" group-title="99-其他",黑龙江文体
-http://8.138.7.223/so/tool/live/20261205081545_00014.m3u8
 #EXTINF:-1 tvg-name="河北农民" group-title="99-其他",河北农民
 https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd$LR•IPV4
+#EXTINF:-1 tvg-name="黑龙江文体" group-title="99-其他",黑龙江文体
+http://8.138.7.223/so/tool/live/20261205081545_00014.m3u8
 #EXTINF:-1 tvg-name="文体旅游" group-title="99-其他",文体旅游
 http://39.165.39.49:85/tsfile/live/1094_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="Pluto TV·欢笑" group-title="99-其他",Pluto TV·欢笑
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63eb573ba99571000897135b/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="吕梁-1高清" group-title="99-其他",吕梁-1高清
 http://113.26.251.182:8009/hls/25/index.m3u8
 #EXTINF:-1 tvg-name="乐游高清" group-title="99-其他",乐游高清
@@ -474,16 +540,52 @@ http://183.250.156.180:9999/newlive/live/hls/23/live.m3u8
 http://47.97.252.137:8088/tvlive/cctv7hd.m3u8?node=4
 #EXTINF:-1 tvg-name="4K超" group-title="99-其他",4K超
 http://mg.hmysapp.cn:177/gdtv.php?id=16
+#EXTINF:-1 tvg-name="Pluto TV·惊悚片" group-title="99-其他",Pluto TV·惊悚片
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa5e995132a00075f7005/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="山西黄河" group-title="99-其他",山西黄河
 http://113.26.251.182:8009/hls/24/index.m3u8
+#EXTINF:-1 tvg-name="Pluto TV·第七天堂" group-title="99-其他",Pluto TV·第七天堂
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6245d3792792150007e20634/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·恐怖片" group-title="99-其他",Pluto TV·恐怖片
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61c09e3ac210ed0007606620/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·非法咨询" group-title="99-其他",Pluto TV·非法咨询
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60b9dc99521a1400079bdfba/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·改造" group-title="99-其他",Pluto TV·改造
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6304ee20112ca70007d8accc/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·科幻" group-title="99-其他",Pluto TV·科幻
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61728bb9ee3773000840c1fa/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·纽卡斯尔海岸" group-title="99-其他",Pluto TV·纽卡斯尔海岸
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/619263ee9541940007d20d60/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·笑一笑" group-title="99-其他",Pluto TV·笑一笑
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6093f48c95132a00075fd859/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·流行" group-title="99-其他",Pluto TV·流行
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6093f7b5bb49b90007cecaad/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·明星" group-title="99-其他",Pluto TV·明星
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6093f6f8351eb0000754afb8/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·游戏" group-title="99-其他",Pluto TV·游戏
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/626192c51c279b00072c4553/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·飞车追逐" group-title="99-其他",Pluto TV·飞车追逐
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/65a939fad77d450008863835/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·法医档案" group-title="99-其他",Pluto TV·法医档案
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/64ec5cf50f73a800081310a5/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·美食" group-title="99-其他",Pluto TV·美食
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa718a8ec810007d87fee/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="星河" group-title="99-其他",星河
+http://49.234.31.101:7033/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="Pluto TV·VH1嘻哈说唱" group-title="99-其他",Pluto TV·VH1嘻哈说唱
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6465fef47cb4b100086ee7bd/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·课间" group-title="99-其他",Pluto TV·课间
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62619544b1bf740007b4154b/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="湖南爱晚" group-title="99-其他",湖南爱晚
 http://38.75.136.137:98/gslb/dsdqbv/hngg.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="江苏|财富天下" group-title="99-其他",江苏|财富天下
 http://120.76.248.139/live/bfgd/4200000231.m3u8
-#EXTINF:-1 tvg-name="游戏风云高清" group-title="99-其他",游戏风云高清
-http://113.26.251.182:8009/hls/81/index.m3u8
 #EXTINF:-1 tvg-name="NewTV睛彩竞技" group-title="99-其他",NewTV睛彩竞技
 http://38.75.136.137:98/gslb/dsdqbv/jcjj.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="游戏风云高清" group-title="99-其他",游戏风云高清
+http://113.26.251.182:8009/hls/81/index.m3u8
+#EXTINF:-1 tvg-name="Pluto TV·罪案" group-title="99-其他",Pluto TV·罪案
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa777b907770007e5d05d/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="疏附一套" group-title="99-其他",疏附一套
 http://36.96.215.58:6000/0.m3u8
 #EXTINF:-1 tvg-name="疏附二套" group-title="99-其他",疏附二套
@@ -526,10 +628,12 @@ http://107.150.60.122/live/zxs.m3u8
 http://107.150.60.122/live/yxfyhd.m3u8
 #EXTINF:-1 tvg-name="邵氏奇案" group-title="99-其他",邵氏奇案
 http://173.208.234.146/live/ssqa.m3u8
-#EXTINF:-1 tvg-name="快乐垂钓" group-title="99-其他",快乐垂钓
-http://107.150.60.122/live/hnklcd.m3u8
 #EXTINF:-1 tvg-name="张家口二套" group-title="99-其他",张家口二套
 https://nlive.zjkgdcs.com:8572/live/zjktv2.m3u8
+#EXTINF:-1 tvg-name="快乐垂钓" group-title="99-其他",快乐垂钓
+http://107.150.60.122/live/hnklcd.m3u8
+#EXTINF:-1 tvg-name="主用直播3" group-title="99-其他",主用直播3
+https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
 #EXTINF:-1 tvg-name="NewTV睛彩青少" group-title="99-其他",NewTV睛彩青少
 http://38.75.136.137:98/gslb/dsdqbv/jcqs.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="睛彩竞技" group-title="99-其他",睛彩竞技
@@ -538,20 +642,20 @@ http://107.150.60.122/live/jcjj.m3u8
 http://107.150.60.122/live/lgs.m3u8
 #EXTINF:-1 tvg-name="浙江衛視" group-title="99-其他",浙江衛視
 http://173.208.234.146/live/zjws.m3u8
-#EXTINF:-1 tvg-name="辽宁北方" group-title="99-其他",辽宁北方
-http://198.204.228.26/live/lnbf.m3u8
-#EXTINF:-1 tvg-name="乐游" group-title="99-其他",乐游
-http://198.204.228.26/live/qjshd.m3u8
 #EXTINF:-1 tvg-name="乐游HD" group-title="99-其他",乐游HD
 http://107.150.60.122/live/qjshd.m3u8
+#EXTINF:-1 tvg-name="乐游" group-title="99-其他",乐游
+http://198.204.228.26/live/qjshd.m3u8
+#EXTINF:-1 tvg-name="辽宁北方" group-title="99-其他",辽宁北方
+http://198.204.228.26/live/lnbf.m3u8
 #EXTINF:-1 tvg-name="女性时尚" group-title="99-其他",女性时尚
 http://198.204.228.26/live/nxss.m3u8
-#EXTINF:-1 tvg-name="家庭理财" group-title="99-其他",家庭理财
-http://107.150.60.122/live/jtlc.m3u8
 #EXTINF:-1 tvg-name="雅安雨城" group-title="99-其他",雅安雨城
 https://m3u8channel-yc.yunxya.com/nmip-media/channellive/channel100103/playlist.m3u8
 #EXTINF:-1 tvg-name="湖南快乐垂钓" group-title="99-其他",湖南快乐垂钓
 http://198.204.228.26/live/hnklcd.m3u8
+#EXTINF:-1 tvg-name="家庭理财" group-title="99-其他",家庭理财
+http://107.150.60.122/live/jtlc.m3u8
 #EXTINF:-1 tvg-name="湖南爱晚" group-title="99-其他",湖南爱晚
 http://192.151.150.154/live/hngg.m3u8
 #EXTINF:-1 tvg-name="中国天气" group-title="99-其他",中国天气
@@ -560,16 +664,16 @@ http://107.150.60.122/live/zgqx.m3u8
 http://107.150.60.122/live/zhtc.m3u8
 #EXTINF:-1 tvg-name="顺义电视[1920*1080]" group-title="99-其他",顺义电视[1920*1080]
 https://livebjsy.chinamcache.com/live/zb01.m3u8
-#EXTINF:-1 tvg-name="陕西秦腔" group-title="99-其他",陕西秦腔
-http://192.151.150.154/live/sntv5.m3u8
 #EXTINF:-1 tvg-name="越南-C V" group-title="99-其他",越南-C V
 http://tv.ctvcamau.vn/live/tv/tv.m3u8
+#EXTINF:-1 tvg-name="陕西秦腔" group-title="99-其他",陕西秦腔
+http://192.151.150.154/live/sntv5.m3u8
 #EXTINF:-1 tvg-name="NewTV睛彩广场舞" group-title="99-其他",NewTV睛彩广场舞
 http://198.204.228.26/live/jcgcw.m3u8
-#EXTINF:-1 tvg-name="中华特产" group-title="99-其他",中华特产
-http://192.151.150.154/live/zhtc.m3u8
 #EXTINF:-1 tvg-name="游戏风云" group-title="99-其他",游戏风云
 http://8.138.7.223/so/tool/live/20261103215437_00006.m3u8
+#EXTINF:-1 tvg-name="中华特产" group-title="99-其他",中华特产
+http://192.151.150.154/live/zhtc.m3u8
 #EXTINF:-1 tvg-name="文物宝库" group-title="99-其他",文物宝库
 https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=e0a31d7f5728668ec7bda05a97b6e1f3&wsTime=1795111422
 #EXTINF:-1 tvg-name="文物宝库" group-title="99-其他",文物宝库
@@ -578,26 +682,48 @@ https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&tx
 http://stream1.mytaizhou.net/xwzhnew/playlist.m3u8
 #EXTINF:-1 tvg-name="四海钓鱼" group-title="99-其他",四海钓鱼
 http://198.204.228.26/live/shdy.m3u8
-#EXTINF:-1 tvg-name="呼伦贝尔" group-title="99-其他",呼伦贝尔
-http://play1-qk.nmtv.cn/live/1735546791130040.m3u8
 #EXTINF:-1 tvg-name="斯洛伐克TV 8" group-title="99-其他",斯洛伐克TV 8
 http://109.74.145.11:1935/tv8/mp4:tv8.stream_360p/chunklist_w974670813.m3u8
-#EXTINF:-1 tvg-name="四川每经AI电视[1920*1080]" group-title="99-其他",四川每经AI电视[1920*1080]
-https://swiftplay.hxkjmedia.com/tv/spbW.m3u8
+#EXTINF:-1 tvg-name="呼伦贝尔" group-title="99-其他",呼伦贝尔
+http://play1-qk.nmtv.cn/live/1735546791130040.m3u8
+#EXTINF:-1 tvg-name="Pluto TV·东就是东" group-title="99-其他",Pluto TV·东就是东
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/654c955683595c00081d9d87/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·南方公园" group-title="99-其他",Pluto TV·南方公园
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62bc1f502b70e3000706298e/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·女孩力量" group-title="99-其他",Pluto TV·女孩力量
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/636a4ce50728d200072eebe7/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·笑料百出" group-title="99-其他",Pluto TV·笑料百出
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61fbd721e5b49e00079bfedc/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="ANTENNA Martial 艺术 (ANTENNA Martial Arts)" group-title="99-其他",ANTENNA Martial 艺术 (ANTENNA Martial Arts)
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+#EXTINF:-1 tvg-name="Pluto TV·机器人大战" group-title="99-其他",Pluto TV·机器人大战
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/651581ba6a84140008593586/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="广西耀象导视[1920*1080]" group-title="99-其他",广西耀象导视[1920*1080]
 http://gxcbn.ks-cdn.gitv.tv/gitv_live/G_GUANGXISZDH-HQ/G_GUANGXISZDH-HQ.m3u8
+#EXTINF:-1 tvg-name="Pluto TV·游戏王" group-title="99-其他",Pluto TV·游戏王
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63eb82e24e83e70008ab735f/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="四川每经AI电视[1920*1080]" group-title="99-其他",四川每经AI电视[1920*1080]
+https://swiftplay.hxkjmedia.com/tv/spbW.m3u8
+#EXTINF:-1 tvg-name="Pluto TV·庇护所" group-title="99-其他",Pluto TV·庇护所
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63eb57d6c111bc0008fe2658/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·佐伊101" group-title="99-其他",Pluto TV·佐伊101
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6304ed62410a4c00083c0291/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="中华特产" group-title="99-其他",中华特产
 http://198.204.228.26/live/zhtc.m3u8
-#EXTINF:-1 tvg-name="NewTV睛彩广场舞" group-title="99-其他",NewTV睛彩广场舞
-http://173.208.212.130:8181/720p/jcgcw.m3u8
+#EXTINF:-1 tvg-name="移动" group-title="99-其他",移动
+http://49.234.31.101:7033/tsfile/live/1082_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="Pluto TV·前任海滩" group-title="99-其他",Pluto TV·前任海滩
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60940ebad67fd900072382db/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="睛彩广场舞" group-title="99-其他",睛彩广场舞
 http://107.150.60.122/live/jcgcw.m3u8
+#EXTINF:-1 tvg-name="NewTV睛彩广场舞" group-title="99-其他",NewTV睛彩广场舞
+http://173.208.212.130:8181/720p/jcgcw.m3u8
 #EXTINF:-1 tvg-name="中华特产" group-title="99-其他",中华特产
 http://173.208.212.130:8181/720p/zhtc.m3u8
-#EXTINF:-1 tvg-name="北极阁" group-title="99-其他",北极阁
-https://nklive2.nbs.cn/hls/157b42cc-93a7-42aa-89e7-0a07452ad4c3/index.m3u8
 #EXTINF:-1 tvg-name="湖南爱晚" group-title="99-其他",湖南爱晚
 http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NzkzNzIwNCZ1dWlkPTBiNjk3NzU0YmY3OTQwMTdiYjI3NWE5MGFkNzJmM2YzJnM9MDAyZDQ2N2IwYjMyMzA4NDg3YjVjNzkxM2JlOTRlMmYmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNGGMPP360.m3u8
+#EXTINF:-1 tvg-name="北极阁" group-title="99-其他",北极阁
+https://nklive2.nbs.cn/hls/157b42cc-93a7-42aa-89e7-0a07452ad4c3/index.m3u8
 #EXTINF:-1 tvg-name="临邑1" group-title="99-其他",临邑1
 http://1.94.31.214/php/qilu.php?id=dzly1
 #EXTINF:-1 tvg-name="湖南快乐垂钓" group-title="99-其他",湖南快乐垂钓
@@ -614,20 +740,24 @@ http://173.208.212.130:8181/720p/hnklcd.m3u8
 http://107.150.60.122/live/hngg.m3u8
 #EXTINF:-1 tvg-name="延边-1" group-title="99-其他",延边-1
 http://srs.iyb983.cn/video/ybtv1/index.m3u8
+#EXTINF:-1 tvg-name="Pluto TV·海绵宝宝" group-title="99-其他",Pluto TV·海绵宝宝
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6093f9281db477000759fce0/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="陕西秦腔" group-title="99-其他",陕西秦腔
 http://173.208.212.130:8181/1080p/sntv5.m3u8
 #EXTINF:-1 tvg-name="广东移动" group-title="99-其他",广东移动
 http://mg.hmysapp.cn:177/gdtv.php?id=74
 #EXTINF:-1 tvg-name="邵氏女侠" group-title="99-其他",邵氏女侠
 http://173.208.234.146/live/ssnx.m3u8
-#EXTINF:-1 tvg-name="桦甸" group-title="99-其他",桦甸
-http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild
 #EXTINF:-1 tvg-name="亳州农村" group-title="99-其他",亳州农村
 http://zbbf2.ahbztv.com/live/418.m3u8?zanhd
-#EXTINF:-1 tvg-name="浙江好易购" group-title="99-其他",浙江好易购
-https://ali-xwl.cztv.com/live/channel111080Pnew.m3u8
+#EXTINF:-1 tvg-name="桦甸" group-title="99-其他",桦甸
+http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild
+#EXTINF:-1 tvg-name="Pluto TV·神奇父母" group-title="99-其他",Pluto TV·神奇父母
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62b57a6752a0060008bc65cd/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="陶瓷" group-title="99-其他",陶瓷
 http://107.150.60.122/live/jxtv10.m3u8
+#EXTINF:-1 tvg-name="浙江好易购" group-title="99-其他",浙江好易购
+https://ali-xwl.cztv.com/live/channel111080Pnew.m3u8
 #EXTINF:-1 tvg-name="浙江钱江" group-title="99-其他",浙江钱江
 http://8.138.7.223/so/tool/live/20261205081545_00027.m3u8
 #EXTINF:-1 tvg-name="随心看3" group-title="99-其他",随心看3
@@ -656,26 +786,32 @@ http://hwapi.yntv.net/ew265l/5fkqnm.m3u8
 http://107.150.60.122/live/shdy.m3u8
 #EXTINF:-1 tvg-name="四川文化旅游" group-title="99-其他",四川文化旅游
 http://107.150.60.122/live/sctv3.m3u8
-#EXTINF:-1 tvg-name="龙华偶像" group-title="99-其他",龙华偶像
-http://8.fast.hidns.vip/163189/lhox
 #EXTINF:-1 tvg-name="IHO 爱院线" group-title="99-其他",IHO 爱院线
 http://173.208.212.130:8181/1080p/ihotayx.m3u8
-#EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
-https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8
+#EXTINF:-1 tvg-name="龙华偶像" group-title="99-其他",龙华偶像
+http://8.fast.hidns.vip/163189/lhox
 #EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
 https://tvsen6.aynaott.com/XMpHxfjAShSDg/index.m3u8
+#EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
+https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8
+#EXTINF:-1 tvg-name="兵团五师双河影" group-title="99-其他",兵团五师双河影
+https://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8?zxinjd
 #EXTINF:-1 tvg-name="三国演义" group-title="99-其他",三国演义
 http://173.208.234.146/live/vlsgyy.m3u8
+#EXTINF:-1 tvg-name="Pluto TV·托托" group-title="99-其他",Pluto TV·托托
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/65253f9881f942000833ccd5/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="Pluto TV·宠物合集" group-title="99-其他",Pluto TV·宠物合集
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60801317a0ccef00072aaf75/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
 https://tvsen6.aynaott.com/rELXJLYUFGULIKBHBkdu/index.m3u8
 #EXTINF:-1 tvg-name="女性时尚高清" group-title="99-其他",女性时尚高清
 http://113.26.251.182:8009/hls/69/index.m3u8
 #EXTINF:-1 tvg-name="成都高新电视" group-title="99-其他",成都高新电视
 https://livepgc.chinamcache.com/pgc/d849e3b837e34409b46124c267a8a1cf.m3u8?auth_key=1719565624-0-0-c80453df5f2edc88776ce766e497b52b
-#EXTINF:-1 tvg-name="湖南爱晚" group-title="99-其他",湖南爱晚
-http://38.75.136.137:98/gslb/dsdqpub/hngg.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="南京南站" group-title="99-其他",南京南站
 https://nklive2.nbs.cn/hls/ed208474-9d66-48d1-adfe-55f0d783915c/index.m3u8
+#EXTINF:-1 tvg-name="湖南爱晚" group-title="99-其他",湖南爱晚
+http://38.75.136.137:98/gslb/dsdqpub/hngg.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="上海|法治天地" group-title="99-其他",上海|法治天地
 http://120.76.248.139/live/bfgd/4200000162.m3u8
 #EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
@@ -690,10 +826,10 @@ http://192.151.150.154/live/jxtv8.m3u8
 https://tvsen6.aynaott.com/MSNetworkstjhhhrts/index.m3u8
 #EXTINF:-1 tvg-name="湖南快乐垂钓" group-title="99-其他",湖南快乐垂钓
 http://192.151.150.154/live/hnklcd.m3u8
-#EXTINF:-1 tvg-name="女性时尚" group-title="99-其他",女性时尚
-http://38.75.136.137:98/gslb/dsdqbv/nxss.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="湖南爱晚" group-title="99-其他",湖南爱晚
 http://173.208.212.130:8181/720p/hngga.m3u8
+#EXTINF:-1 tvg-name="女性时尚" group-title="99-其他",女性时尚
+http://38.75.136.137:98/gslb/dsdqbv/nxss.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="浙江钱江" group-title="99-其他",浙江钱江
 https://ali-xwl.cztv.com/live/channel02720Pnew.m3u8
 #EXTINF:-1 tvg-name="乐游" group-title="99-其他",乐游
@@ -726,26 +862,28 @@ http://173.208.234.146/live/lbstdrj4.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=yxfyhd
 #EXTINF:-1 tvg-name="中华特产" group-title="99-其他",中华特产
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zhtc
-#EXTINF:-1 tvg-name="陶瓷" group-title="99-其他",陶瓷
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxtv10
 #EXTINF:-1 tvg-name="扬州邗江" group-title="99-其他",扬州邗江
 http://cm-wshls.homecdn.com/live/8c3.m3u8
+#EXTINF:-1 tvg-name="陶瓷" group-title="99-其他",陶瓷
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxtv10
+#EXTINF:-1 tvg-name="Pluto TV·泽西海岸" group-title="99-其他",Pluto TV·泽西海岸
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63eb5767da71180008ace8fc/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
 https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
 #EXTINF:-1 tvg-name="IHOT爱院线" group-title="99-其他",IHOT爱院线
 http://198.204.228.26/live/ihotayx.m3u8
 #EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
-https://tvsen6.aynaott.com/ABCxzdsdNews/index.m3u8
-#EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
 https://tvsen6.aynaott.com/dsrhshRAfAvfsde/index.m3u8
+#EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
+https://tvsen6.aynaott.com/ABCxzdsdNews/index.m3u8
 #EXTINF:-1 tvg-name="深圳移动电视" group-title="99-其他",深圳移动电视
 http://107.150.60.122/live/gdszyd.m3u8
 #EXTINF:-1 tvg-name="陕西秦腔" group-title="99-其他",陕西秦腔
 http://107.150.60.122/live/sntv5.m3u8
-#EXTINF:-1 tvg-name="林正英" group-title="99-其他",林正英
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hylzy
 #EXTINF:-1 tvg-name="中国天气" group-title="99-其他",中国天气
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zgqx
+#EXTINF:-1 tvg-name="林正英" group-title="99-其他",林正英
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hylzy
 #EXTINF:-1 tvg-name="武林外传" group-title="99-其他",武林外传
 http://173.208.234.146/live/lbwlwz.m3u8
 #EXTINF:-1 tvg-name="IHOT爱院线" group-title="99-其他",IHOT爱院线
@@ -756,22 +894,22 @@ https://tvsen6.aynaott.com/xdhsjujhxdjujzsrtu/index.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zxs
 #EXTINF:-1 tvg-name="中阳-1" group-title="99-其他",中阳-1
 http://113.26.251.182:8009/hls/27/index.m3u8
-#EXTINF:-1 tvg-name="四海钓鱼" group-title="99-其他",四海钓鱼
-http://192.151.150.154/live/shdy.m3u8
 #EXTINF:-1 tvg-name="周润发" group-title="99-其他",周润发
 http://173.208.234.146/live/vlzrf.m3u8
+#EXTINF:-1 tvg-name="四海钓鱼" group-title="99-其他",四海钓鱼
+http://192.151.150.154/live/shdy.m3u8
 #EXTINF:-1 tvg-name="女性时尚" group-title="99-其他",女性时尚
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxss
-#EXTINF:-1 tvg-name="江西移动电视" group-title="99-其他",江西移动电视
-http://107.150.60.122/live/jxtv8.m3u8
 #EXTINF:-1 tvg-name="IHOT爱院线" group-title="99-其他",IHOT爱院线
 http://192.151.150.154/live/ihotayx.m3u8
+#EXTINF:-1 tvg-name="江西移动电视" group-title="99-其他",江西移动电视
+http://107.150.60.122/live/jxtv8.m3u8
 #EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
 https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8
-#EXTINF:-1 tvg-name="東方衛視" group-title="99-其他",東方衛視
-http://173.208.234.146/live/dfws.m3u8
 #EXTINF:-1 tvg-name="老故事" group-title="99-其他",老故事
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lgs
+#EXTINF:-1 tvg-name="東方衛視" group-title="99-其他",東方衛視
+http://173.208.234.146/live/dfws.m3u8
 #EXTINF:-1 tvg-name="IHOT爱院线" group-title="99-其他",IHOT爱院线
 http://107.150.60.122/live/ihotayx.m3u8
 #EXTINF:-1 tvg-name="晚风叙柔" group-title="99-其他",晚风叙柔
@@ -786,16 +924,16 @@ https://kugou.445569.xyz/live/1475863
 https://kugou.445569.xyz/live/50246407
 #EXTINF:-1 tvg-name="爱情公寓" group-title="99-其他",爱情公寓
 http://173.208.234.146/live/vlaqgy.m3u8
-#EXTINF:-1 tvg-name="東森美洲衛視" group-title="99-其他",東森美洲衛視
-http://38.64.72.148/hls/modn/list/2015/chunklist0.m3u8
 #EXTINF:-1 tvg-name="苏州4K" group-title="99-其他",苏州4K
 http://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
+#EXTINF:-1 tvg-name="東森美洲衛視" group-title="99-其他",東森美洲衛視
+http://38.64.72.148/hls/modn/list/2015/chunklist0.m3u8
 #EXTINF:-1 tvg-name="求索记录" group-title="99-其他",求索记录
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qsjl
-#EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
-https://tvsen6.aynaott.com/cp24zsdertdjuzsderjzj/index.m3u8
 #EXTINF:-1 tvg-name="NOW爆谷粤" group-title="99-其他",NOW爆谷粤
 https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
+#EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
+https://tvsen6.aynaott.com/cp24zsdertdjuzsderjzj/index.m3u8
 #EXTINF:-1 tvg-name="韩国|KCTV 1" group-title="99-其他",韩国|KCTV 1
 http://119.77.96.184:1935/chn21/chn21/chunklist_tvbox6.com.m3u8
 #EXTINF:-1 tvg-name="JJ斗地主冠军杯精选" group-title="99-其他",JJ斗地主冠军杯精选
@@ -812,10 +950,10 @@ http://173.208.234.146/live/gdty.m3u8
 https://kugou.445569.xyz/live/1053913
 #EXTINF:-1 tvg-name="深圳移动电视" group-title="99-其他",深圳移动电视
 http://173.208.212.130:8181/720p/gdszyd.m3u8
-#EXTINF:-1 tvg-name="雍正王朝" group-title="99-其他",雍正王朝
-http://173.208.234.146/live/lbyongzhengwc.m3u8
 #EXTINF:-1 tvg-name="浙江钱江" group-title="99-其他",浙江钱江
 http://8.138.7.223/so/tool/live/20261103204729_00002.m3u8
+#EXTINF:-1 tvg-name="雍正王朝" group-title="99-其他",雍正王朝
+http://173.208.234.146/live/lbyongzhengwc.m3u8
 #EXTINF:-1 tvg-name="龙华洋片" group-title="99-其他",龙华洋片
 http://cdn5.163189.xyz/163189/lhyp
 #EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
@@ -826,18 +964,20 @@ http://120.238.84.45:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 http://47.97.252.137:8088/daili/wsjk.m3u8?line=0
 #EXTINF:-1 tvg-name="深圳移动电视" group-title="99-其他",深圳移动电视
 http://38.75.136.137:98/gslb/dsdqbv/gdszyd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="天映" group-title="99-其他",天映
-http://50.7.38.210:8072/ctv18_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-name="花花公子" group-title="99-其他",花花公子
 http://d9af5a60.edmonst.net/iptv/N8RG6LD442U365/6242/index.m3u8
+#EXTINF:-1 tvg-name="天映" group-title="99-其他",天映
+http://50.7.38.210:8072/ctv18_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-name="疯善柔" group-title="99-其他",疯善柔
 https://kugou.445569.xyz/live/1056139
-#EXTINF:-1 tvg-name="仙儿Lucky" group-title="99-其他",仙儿Lucky
-https://kugou.445569.xyz/live/1051623
 #EXTINF:-1 tvg-name="新视觉" group-title="99-其他",新视觉
 http://120.238.84.45:9901/tsfile/live/1097_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="仙儿Lucky" group-title="99-其他",仙儿Lucky
+https://kugou.445569.xyz/live/1051623
 #EXTINF:-1 tvg-name="龙祥時代" group-title="99-其他",龙祥時代
 http://50.7.38.210:8072/lungxiangtime_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=1cfeb881ed32c38b1f8b01977b0103d2
+#EXTINF:-1 tvg-name="泰国3台 (576p)" group-title="99-其他",泰国3台 (576p)
+https://live-us1.thaimomo.com/live-as/ch3hd-2/playlist.m3u8
 #EXTINF:-1 tvg-name="IHOT爱院线" group-title="99-其他",IHOT爱院线
 http://38.75.136.137:98/gslb/dsdqpub/ihotayx.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="亚洲旅遊" group-title="99-其他",亚洲旅遊
@@ -872,6 +1012,8 @@ http://120.238.84.45:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0
 https://ali-xwl.cztv.com/live/channel021080Pnew.m3u8
 #EXTINF:-1 tvg-name="梅州导视" group-title="99-其他",梅州导视
 http://120.238.84.45:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="财富天下" group-title="99-其他",财富天下
+http://49.234.31.101:7033/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="年代MUCH" group-title="99-其他",年代MUCH
 http://50.7.38.210:8072/niandaitv_twn/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=bc1a723541cab0c6323b5137bd8c852f
 #EXTINF:-1 tvg-name="简梦" group-title="99-其他",简梦
@@ -884,12 +1026,12 @@ http://38.64.72.148/hls/modn/list/4025/chunklist1.m3u8
 https://tvsen6.aynaott.com/ebbynsyhdbxcfgxfgj/index.m3u8
 #EXTINF:-1 tvg-name="漢天衛視" group-title="99-其他",漢天衛視
 http://38.64.72.148:80/hls/modn/list/4025/chunklist0.m3u8
-#EXTINF:-1 tvg-name="龙华日韩" group-title="99-其他",龙华日韩
-https://8.fast.hidns.vip/163189/lhrh
 #EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
 https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8
 #EXTINF:-1 tvg-name="三汊河" group-title="99-其他",三汊河
 https://nklive2.nbs.cn/hls/e01482be-9a78-4c14-a76a-250f733fd993/index.m3u8
+#EXTINF:-1 tvg-name="龙华日韩" group-title="99-其他",龙华日韩
+https://8.fast.hidns.vip/163189/lhrh
 #EXTINF:-1 tvg-name="東森美洲衛視" group-title="99-其他",東森美洲衛視
 http://38.64.72.148/hls/modn/list/2015/chunklist1.m3u8
 #EXTINF:-1 tvg-name="文化精品" group-title="99-其他",文化精品
@@ -902,10 +1044,12 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qjshd
 https://kugou.445569.xyz/live/2580541
 #EXTINF:-1 tvg-name="漢天衛視" group-title="99-其他",漢天衛視
 http://38.64.72.148/hls/modn/list/4025/chunklist0.m3u8
-#EXTINF:-1 tvg-name="俄罗斯联邦 РБК" group-title="99-其他",俄罗斯联邦 РБК
-http://online-video.rbc.ru/online/rbctv_480p/index.m3u8
+#EXTINF:-1 tvg-name="Pluto TV·鲶鱼" group-title="99-其他",Pluto TV·鲶鱼
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6093f9ed2c75660007322bb7/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="请叫我宇浩老师-巅峰2200冲2300试试大国标后羿莱西" group-title="99-其他",请叫我宇浩老师-巅峰2200冲2300试试大国标后羿莱西
 https://astar.cc.cd/bilibili/22439094
+#EXTINF:-1 tvg-name="俄罗斯联邦 РБК" group-title="99-其他",俄罗斯联邦 РБК
+http://online-video.rbc.ru/online/rbctv_480p/index.m3u8
 #EXTINF:-1 tvg-name="四川文化旅游" group-title="99-其他",四川文化旅游
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sctv3
 #EXTINF:-1 tvg-name="四海钓鱼" group-title="99-其他",四海钓鱼
@@ -966,6 +1110,8 @@ https://kugou.445569.xyz/live/6740738
 http://streaming.astrakhan.ru/telplushd/playlist.m3u8
 #EXTINF:-1 tvg-name="家庭理财" group-title="99-其他",家庭理财
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jtlc
+#EXTINF:-1 tvg-name="泸沽湖星空慢直播" group-title="99-其他",泸沽湖星空慢直播
+https://live.ottiptv.cc/bilibili/24896254
 #EXTINF:-1 tvg-name="Astro欢喜" group-title="99-其他",Astro欢喜
 http://50.7.38.210:8072/Huahee/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-name="鱼嘴" group-title="99-其他",鱼嘴
@@ -1022,10 +1168,10 @@ http://50.7.38.210:8072/good2_twn/playlist.m3u8
 https://astar.cc.cd/bilibili/1893015574
 #EXTINF:-1 tvg-name="机器工具人" group-title="99-其他",机器工具人
 https://live.yang-1989.eu.org/bilibili/164725
-#EXTINF:-1 tvg-name="邵氏动作" group-title="99-其他",邵氏动作
-http://38.75.136.137:98/gslb/dsdqpub/lbssdz.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="AstroiQiyi爱奇艺" group-title="99-其他",AstroiQiyi爱奇艺
 http://50.7.38.210:8072/Qiyi/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="邵氏动作" group-title="99-其他",邵氏动作
+http://38.75.136.137:98/gslb/dsdqpub/lbssdz.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="纬来日本" group-title="99-其他",纬来日本
 http://50.7.38.210:8072/videolandjapan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=6ad55b92dd6a7921cac540ff08f82a82
 #EXTINF:-1 tvg-name="一改就中-钓鱼搬砖" group-title="99-其他",一改就中-钓鱼搬砖
@@ -1040,10 +1186,10 @@ http://50.7.38.210:8072/bosiunlimited_twn/playlist.m3u8
 https://astar.cc.cd/bilibili/1853540354
 #EXTINF:-1 tvg-name="黛御没烦恼-嘉欣御姐KD3.0不烧心" group-title="99-其他",黛御没烦恼-嘉欣御姐KD3.0不烧心
 https://astar.cc.cd/bilibili/1753106338
-#EXTINF:-1 tvg-name="北京文艺" group-title="99-其他",北京文艺
-http://107.150.60.122/live/btv2.m3u8
 #EXTINF:-1 tvg-name="CC V-17农业农村" group-title="99-其他",CC V-17农业农村
 http://47.97.252.137:8088/daili/cctv17hd.m3u8?line=2
+#EXTINF:-1 tvg-name="北京文艺" group-title="99-其他",北京文艺
+http://107.150.60.122/live/btv2.m3u8
 #EXTINF:-1 tvg-name="梦璃Molly-【影之刃零】去正道大营啦" group-title="99-其他",梦璃Molly-【影之刃零】去正道大营啦
 https://astar.cc.cd/bilibili/1912360299
 #EXTINF:-1 tvg-name="[荷兰]RTVNoordoostFriesland(720p)" group-title="99-其他",[荷兰]RTVNoordoostFriesland(720p)
@@ -1066,10 +1212,10 @@ https://astar.cc.cd/bilibili/1892451863
 https://astar.cc.cd/bilibili/1781256645
 #EXTINF:-1 tvg-name="湖南爱晚" group-title="99-其他",湖南爱晚
 http://107.150.60.122/live/hngga.m3u8
-#EXTINF:-1 tvg-name="魅魔之恋" group-title="99-其他",魅魔之恋
-https://live.yang-1989.eu.org/bilibili/1805598741
 #EXTINF:-1 tvg-name="漢天衛視" group-title="99-其他",漢天衛視
 http://38.64.72.148:80/hls/modn/list/4025/playlist.m3u8
+#EXTINF:-1 tvg-name="魅魔之恋" group-title="99-其他",魅魔之恋
+https://live.yang-1989.eu.org/bilibili/1805598741
 #EXTINF:-1 tvg-name="一滴泪oi-白天档第一野射" group-title="99-其他",一滴泪oi-白天档第一野射
 https://astar.cc.cd/bilibili/1779500902
 #EXTINF:-1 tvg-name="余余ayow-游戏体验卡" group-title="99-其他",余余ayow-游戏体验卡
@@ -1084,12 +1230,16 @@ http://play1-qk.nmtv.cn/live/1735546299241021.m3u8
 https://astar.cc.cd/bilibili/1972016648
 #EXTINF:-1 tvg-name="测试2" group-title="99-其他",测试2
 http://120.198.95.220:9901/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="Pluto TV·星际迷航：初代" group-title="99-其他",Pluto TV·星际迷航：初代
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6581a09edfed030008e12b39/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="万州三峡移民" group-title="99-其他",万州三峡移民
 http://123.146.162.24:8017/c2F0hmi/1000/live.m3u8
 #EXTINF:-1 tvg-name="紫金山" group-title="99-其他",紫金山
 https://nklive2.nbs.cn/hls/aff6d607-073a-4b4b-ab42-2f65f2b9ac4c/index.m3u8
 #EXTINF:-1 tvg-name="陕西1套" group-title="99-其他",陕西1套
 http://112.46.85.60:8009/hls/18/index.m3u8
+#EXTINF:-1 tvg-name="纬来精采" group-title="99-其他",纬来精采
+http://61.221.215.25:8800/hls/48/index.m3u8
 #EXTINF:-1 tvg-name="洛阳文旅" group-title="99-其他",洛阳文旅
 https://live.lytv.com.cn/live/LYTV3.m3u8
 #EXTINF:-1 tvg-name="龙华洋片" group-title="99-其他",龙华洋片
@@ -1104,6 +1254,8 @@ http://120.198.95.220:9901/tsfile/live/1071_1.m3u8?key=txiptv&playlive=1&authid=
 http://38.75.136.137:98/gslb/dsdqbv/hngga.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="VOA美国之音 (1080p)" group-title="99-其他",VOA美国之音 (1080p)
 https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
+#EXTINF:-1 tvg-name="緯來綜合HD" group-title="99-其他",緯來綜合HD
+https://cc.qquu.bid/nas2-hotel/stream/live1044.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="是鹿Lu吖-刀锋宝贝带粉高胜率可上车" group-title="99-其他",是鹿Lu吖-刀锋宝贝带粉高胜率可上车
 https://astar.cc.cd/bilibili/27245513
 #EXTINF:-1 tvg-name="俄罗斯Russia Today" group-title="99-其他",俄罗斯Russia Today
@@ -1124,10 +1276,14 @@ https://astar.cc.cd/bilibili/1977902649
 https://kugou.445569.xyz/live/50384974
 #EXTINF:-1 tvg-name="远洹-天赐-刀锋宝贝带粉+教学" group-title="99-其他",远洹-天赐-刀锋宝贝带粉+教学
 https://astar.cc.cd/bilibili/4610365
+#EXTINF:-1 tvg-name="年代MUCH HD" group-title="99-其他",年代MUCH HD
+https://cc.qquu.bid/nas2-hotel/stream/live1189.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="林正英" group-title="99-其他",林正英
 http://173.208.234.146/live/vllzy.m3u8
 #EXTINF:-1 tvg-name="予寄轩轩-高胜率带粉冲百星 有车位 可帮打" group-title="99-其他",予寄轩轩-高胜率带粉冲百星 有车位 可帮打
 https://astar.cc.cd/bilibili/1959068719
+#EXTINF:-1 tvg-name="緯來日本HD" group-title="99-其他",緯來日本HD
+https://cc.qquu.bid/nas2-hotel/stream/live1026.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
 https://tvsen5.aynaott.com/kP9vX2mZ7qL5/index.m3u8
 #EXTINF:-1 tvg-name="龙华日韩" group-title="99-其他",龙华日韩
@@ -1154,10 +1310,10 @@ http://198.204.228.26/live/jxtv8.m3u8
 http://144.123.165.186:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖南爱晚" group-title="99-其他",湖南爱晚
 http://173.208.212.130:8181/720p/hngg.m3u8
-#EXTINF:-1 tvg-name="万幸-国服最秀阿离-御男音国服阿离手法火热" group-title="99-其他",万幸-国服最秀阿离-御男音国服阿离手法火热
-https://astar.cc.cd/bilibili/1767664107
 #EXTINF:-1 tvg-name="NOW星影粤" group-title="99-其他",NOW星影粤
 https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
+#EXTINF:-1 tvg-name="万幸-国服最秀阿离-御男音国服阿离手法火热" group-title="99-其他",万幸-国服最秀阿离-御男音国服阿离手法火热
+https://astar.cc.cd/bilibili/1767664107
 #EXTINF:-1 tvg-name="牛躺躺-听说这次改的是算法，来尝一下咸淡" group-title="99-其他",牛躺躺-听说这次改的是算法，来尝一下咸淡
 https://astar.cc.cd/bilibili/22422642
 #EXTINF:-1 tvg-name="虚无1123-20000+场露娜主播|进来有问必答|思路讲解" group-title="99-其他",虚无1123-20000+场露娜主播|进来有问必答|思路讲解
@@ -1170,10 +1326,10 @@ https://kugou.445569.xyz/live/4691759
 http://222.134.245.16:9901/tsfile/live/1001_1.m3u8
 #EXTINF:-1 tvg-name="邵氏武侠" group-title="99-其他",邵氏武侠
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lbsswx
-#EXTINF:-1 tvg-name="恋心i佬哥" group-title="99-其他",恋心i佬哥
-https://kugou.445569.xyz/live/50472128
 #EXTINF:-1 tvg-name="東森美洲HD" group-title="99-其他",東森美洲HD
 http://38.64.72.148/hls/modn/list/2016/chunklist1.m3u8
+#EXTINF:-1 tvg-name="恋心i佬哥" group-title="99-其他",恋心i佬哥
+https://kugou.445569.xyz/live/50472128
 #EXTINF:-1 tvg-name="难喻en-【电一海斗4=1】就等你啦" group-title="99-其他",难喻en-【电一海斗4=1】就等你啦
 https://astar.cc.cd/bilibili/1755256339
 #EXTINF:-1 tvg-name="湖南爱晚" group-title="99-其他",湖南爱晚
@@ -1206,6 +1362,8 @@ https://tvsen6.aynaott.com/FNHpYdAfsdrhgAdfsw/index.m3u8
 https://astar.cc.cd/bilibili/1814863990
 #EXTINF:-1 tvg-name="暖心温暖" group-title="99-其他",暖心温暖
 https://kugou.445569.xyz/live/1094035
+#EXTINF:-1 tvg-name="Cartoon 电视网 (美国) 西 (1080p) [Geo-blocked] (Cartoon Network (United States) West)" group-title="99-其他",Cartoon 电视网 (美国) 西 (1080p) [Geo-blocked] (Cartoon Network (United States) West)
+http://212.5.144.156:8080/cartoon/index.m3u8
 #EXTINF:-1 tvg-name="人在囧途之泰囧" group-title="99-其他",人在囧途之泰囧
 https://vip.ffzy-play.com/20221018/1951_47e1adc8/index.m3u8
 #EXTINF:-1 tvg-name="胡桃Usa-养老直播间" group-title="99-其他",胡桃Usa-养老直播间
@@ -1234,16 +1392,16 @@ https://tvsen6.aynaott.com/y4mEVZNAAGbbZX/index.m3u8
 http://120.238.85.131:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="英国Trace Urban" group-title="99-其他",英国Trace Urban
 https://amg01131-tracetv-traceurbanuk-samsunguk-6r213.amagi.tv/ts-eu-w1-n2/playlist/amg01131-tracetv-traceurbanuk-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-name="包头" group-title="99-其他",包头
-http://play1-qk.nmtv.cn/live/1735546150395017.m3u8
 #EXTINF:-1 tvg-name="GOODTV道在人間HD" group-title="99-其他",GOODTV道在人間HD
 https://dqhxk7sbp7xog.cloudfront.net/osmflivech2.m3u8
+#EXTINF:-1 tvg-name="包头" group-title="99-其他",包头
+http://play1-qk.nmtv.cn/live/1735546150395017.m3u8
 #EXTINF:-1 tvg-name="GOODTV好消息HD" group-title="99-其他",GOODTV好消息HD
 https://dqhxk7sbp7xog.cloudfront.net/osmflivech1.m3u8
-#EXTINF:-1 tvg-name="巴音郭楞州维吾尔语" group-title="99-其他",巴音郭楞州维吾尔语
-https://tvout.loulannews.com/bztv/3.m3u8?auth_key=1776679198-0-0-20cb76ede5873f9cc8164f6dc7ae1817
 #EXTINF:-1 tvg-name="苏州4k" group-title="99-其他",苏州4k
 http://tylive.kan0512.com/norecord/csztv4k_fhd.m3u8
+#EXTINF:-1 tvg-name="巴音郭楞州维吾尔语" group-title="99-其他",巴音郭楞州维吾尔语
+https://tvout.loulannews.com/bztv/3.m3u8?auth_key=1776679198-0-0-20cb76ede5873f9cc8164f6dc7ae1817
 #EXTINF:-1 tvg-name="墨丶幽笙-韩服新号纯单排92胜率大师" group-title="99-其他",墨丶幽笙-韩服新号纯单排92胜率大师
 https://astar.cc.cd/bilibili/2000369
 #EXTINF:-1 tvg-name="想你留于景-今日打号环节来咯" group-title="99-其他",想你留于景-今日打号环节来咯
@@ -1304,16 +1462,18 @@ http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv
 https://tvsen6.aynaott.com/nflftrjxjkfykjk/index.m3u8
 #EXTINF:-1 tvg-name="深圳移动电视" group-title="99-其他",深圳移动电视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdszyd
+#EXTINF:-1 tvg-name="聚合直播IPTV4" group-title="99-其他",聚合直播IPTV4
+https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u
 #EXTINF:-1 tvg-name="星伊云同桌自习室" group-title="99-其他",星伊云同桌自习室
 https://live.yang-1989.eu.org/bilibili/12618111
 #EXTINF:-1 tvg-name="苏州4k" group-title="99-其他",苏州4k
 http://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
 #EXTINF:-1 tvg-name="北京文艺" group-title="99-其他",北京文艺
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv2
-#EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
-https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
 #EXTINF:-1 tvg-name="吹紫-免费帮做生命线，往里进!!" group-title="99-其他",吹紫-免费帮做生命线，往里进!!
 https://astar.cc.cd/bilibili/24701937
+#EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
+https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
 #EXTINF:-1 tvg-name="温文尔雅弱女子-你是不是卖电解质水的，有点像外星人" group-title="99-其他",温文尔雅弱女子-你是不是卖电解质水的，有点像外星人
 https://astar.cc.cd/bilibili/4318842
 #EXTINF:-1 tvg-name="拆弹专家2" group-title="99-其他",拆弹专家2
@@ -1330,6 +1490,8 @@ https://tvsen5.aynaott.com/ba47dHpDk3Sesdy/index.m3u8
 https://live.yang-1989.eu.org/bilibili/22973029
 #EXTINF:-1 tvg-name="黑砸 - 设备出问题" group-title="99-其他",黑砸 - 设备出问题
 https://laifeng.445569.xyz/live/8148077
+#EXTINF:-1 tvg-name="東森財經HD" group-title="99-其他",東森財經HD
+https://cc.qquu.bid/nas2-hotel/stream/live1017.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="荆门文旅" group-title="99-其他",荆门文旅
 http://stream.jmtv.com.cn/ggsh/sd/live.m3u8
 #EXTINF:-1 tvg-name="靖天映画" group-title="99-其他",靖天映画
@@ -1338,6 +1500,8 @@ https://hrtv.118138.xyz/hr/6Z2W5aSp5pig55S7.m3u8
 http://198.204.228.26/live/lgs.m3u8
 #EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
 https://tvsen6.aynaott.com/KGdZEdA7qzsdtjAd/index.m3u8
+#EXTINF:-1 tvg-name="湖北垄上" group-title="99-其他",湖北垄上
+http://103.38.82.178:5006/proxy/hbtv-438.m3u8
 #EXTINF:-1 tvg-name="苏州4k" group-title="99-其他",苏州4k
 http://tylive.kan0512.com/norecord/csztv4k_hd.m3u8
 #EXTINF:-1 tvg-name="江西移动电视" group-title="99-其他",江西移动电视
@@ -1346,14 +1510,16 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxtv8
 https://kugou.445569.xyz/live/5645491
 #EXTINF:-1 tvg-name="石象路" group-title="99-其他",石象路
 https://yunlive.nbs.cn/live/mzb_sxl_1/playlist.m3u8
-#EXTINF:-1 tvg-name="NewTV睛彩青少" group-title="99-其他",NewTV睛彩青少
-http://173.208.212.130:8181/720p/jcqs.m3u8
 #EXTINF:-1 tvg-name="私家车999" group-title="99-其他",私家车999
 https://stream.hndt.com/live/sijiache/playlist.m3u8
+#EXTINF:-1 tvg-name="NewTV睛彩青少" group-title="99-其他",NewTV睛彩青少
+http://173.208.212.130:8181/720p/jcqs.m3u8
 #EXTINF:-1 tvg-name="龙华日韩" group-title="99-其他",龙华日韩
 http://cdn5.163189.xyz/163189/lhrh
 #EXTINF:-1 tvg-name="橪橪l勿忘初心" group-title="99-其他",橪橪l勿忘初心
 https://kugou.445569.xyz/live/5718480
+#EXTINF:-1 tvg-name="民視新聞HD" group-title="99-其他",民視新聞HD
+http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=20942af899eaa58ebf0bff8a7e9ce46b
 #EXTINF:-1 tvg-name="蔬菜鸡腿表弟ad-（王者AD）单排AD/下路教学" group-title="99-其他",蔬菜鸡腿表弟ad-（王者AD）单排AD/下路教学
 https://astar.cc.cd/bilibili/9216557
 #EXTINF:-1 tvg-name="天籁之音-国风" group-title="99-其他",天籁之音-国风
@@ -1438,8 +1604,12 @@ https://kugou.445569.xyz/live/6716421
 https://astar.cc.cd/bilibili/1867551129
 #EXTINF:-1 tvg-name="邓兔的悖论~" group-title="99-其他",邓兔的悖论~
 https://lunbo.ottiptv.cc/bilibili/31726594
+#EXTINF:-1 tvg-name="天津文艺" group-title="99-其他",天津文艺
+http://38.75.136.137:98/gslb/dsdqpub/tjtv2.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CS十一" group-title="99-其他",CS十一
 https://kugou.445569.xyz/live/6598783
+#EXTINF:-1 tvg-name="PBS KMOS-电视 (1080p) [Geo-blocked] (PBS KMOS-TV)" group-title="99-其他",PBS KMOS-电视 (1080p) [Geo-blocked] (PBS KMOS-TV)
+https://hls-kmosdt.lls.cdn.pbs.org/hls/live/index.m3u8
 #EXTINF:-1 tvg-name="北京文艺" group-title="99-其他",北京文艺
 http://192.151.150.154/live/btv2.m3u8
 #EXTINF:-1 tvg-name="哥斯达黎加 TV Sur Canal 9" group-title="99-其他",哥斯达黎加 TV Sur Canal 9
@@ -1472,6 +1642,8 @@ http://192.187.124.34:81/live/jcgcw.m3u8
 https://astar.cc.cd/bilibili/1784932313
 #EXTINF:-1 tvg-name="豫见潮汕一纯儿" group-title="99-其他",豫见潮汕一纯儿
 https://kugou.445569.xyz/live/5194215
+#EXTINF:-1 tvg-name="女性时尚" group-title="99-其他",女性时尚
+http://204.12.221.218:8181/3m1080p/nxss.m3u8
 #EXTINF:-1 tvg-name="义乌商贸" group-title="99-其他",义乌商贸
 http://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_2133.m3u8?auth_key=4830674369-0-0-792c50b6dbb1f212177ee413838c9d34&extra_key=MhCFdbXNI70ZdkebtW5Way43jpzFEOtNAkun-0XCgWwdfGQyDYjGaLOvaQkG4p4ahsRmKWH3euwpK_-6AzTj-NsrVKt9WX6WKnoTmOLcKhXuM68iO_FXB63j8Avfm_P7SLv_nrzGAup7gYxtTu4IpKilWBeWfflJTVwXfos8VFTWL_xtZEURqWRFF3AtLaqe&ali_ffmpeg_version=mpengine
 #EXTINF:-1 tvg-name="邵氏武侠" group-title="99-其他",邵氏武侠
@@ -1490,6 +1662,8 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fztd
 http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
 #EXTINF:-1 tvg-name="德国 OK Dessau" group-title="99-其他",德国 OK Dessau
 https://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-dessau_high/playlist.m3u8
+#EXTINF:-1 tvg-name="兵器科技" group-title="99-其他",兵器科技
+http://204.12.221.218:8181/3m1080p/gfjs.m3u8
 #EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
 https://tvsen6.aynaott.com/pF66TkzxfnunSF/index.m3u8
 #EXTINF:-1 tvg-name="T小汐儿" group-title="99-其他",T小汐儿
@@ -1506,10 +1680,10 @@ https://kugou.445569.xyz/live/1659310
 https://ms2.mx-cd.net/tv/184-782326/Omroep_Tilburg_TV.smil/chunklist_w1521128841_b1894400_slNLD.m3u8
 #EXTINF:-1 tvg-name="河北大美河北[1080*1920]" group-title="99-其他",河北大美河北[1080*1920]
 https://event.pull.hebtv.com/live/live104.m3u8
-#EXTINF:-1 tvg-name="江蘇衛視" group-title="99-其他",江蘇衛視
-http://173.208.234.146/live/jsws.m3u8
 #EXTINF:-1 tvg-name="鬼鬼派克-韩服新版本更新地图特效" group-title="99-其他",鬼鬼派克-韩服新版本更新地图特效
 https://astar.cc.cd/bilibili/21521393
+#EXTINF:-1 tvg-name="江蘇衛視" group-title="99-其他",江蘇衛視
+http://173.208.234.146/live/jsws.m3u8
 #EXTINF:-1 tvg-name="朱雀传讯，解惑答疑" group-title="99-其他",朱雀传讯，解惑答疑
 https://lunbo.ottiptv.cc/bilibili/22108762
 #EXTINF:-1 tvg-name="钟歆乐" group-title="99-其他",钟歆乐
@@ -1526,8 +1700,12 @@ http://192.187.124.34:81/live/jcjj.m3u8
 https://live.yang-1989.eu.org/bilibili/1026846
 #EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
 https://iptv-org.github.io/iptv/categories/sports.m3u
+#EXTINF:-1 tvg-name="今日俄罗斯 (720p) (RT)" group-title="99-其他",今日俄罗斯 (720p) (RT)
+http://212.5.144.156:8080/rt/index.m3u8
 #EXTINF:-1 tvg-name="怪兽长犄角" group-title="99-其他",怪兽长犄角
 https://kugou.445569.xyz/live/4845978
+#EXTINF:-1 tvg-name="Real 马德里 电视 (1080p) (Real Madrid TV)" group-title="99-其他",Real 马德里 电视 (1080p) (Real Madrid TV)
+http://90.163.85.113:8093/stream/26/index.m3u8
 #EXTINF:-1 tvg-name="[荷兰]Om oep ilbu g(480p)[856*480][856*480]" group-title="99-其他",[荷兰]Om oep ilbu g(480p)[856*480][856*480]
 https://ms2.mx-cd.net/tv/184-782326/Omroep_Tilburg_TV.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="河北农民" group-title="99-其他",河北农民
@@ -1536,6 +1714,8 @@ http://1.94.31.214/php/hebei.php?id=nmpd
 https://astar.cc.cd/bilibili/1912481726
 #EXTINF:-1 tvg-name="Ty雪莉丝儿" group-title="99-其他",Ty雪莉丝儿
 https://kugou.445569.xyz/live/3029785
+#EXTINF:-1 tvg-name="Pluto TV·圣诞" group-title="99-其他",Pluto TV·圣诞
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/612e05b885183d0007958101/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="肃宁一套[1280*720]" group-title="99-其他",肃宁一套[1280*720]
 https://jwplay.hebyun.com.cn/live/sndst01/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="林静儿用心唱" group-title="99-其他",林静儿用心唱
@@ -1560,6 +1740,8 @@ http://ls.qingting.fm/live/3412131.m3u8
 http://123.207.224.130:123/guizhou/guizhou.php?id=gzyd
 #EXTINF:-1 tvg-name="有线18" group-title="99-其他",有线18
 https://hrtv.118138.xyz/hr/5pyJ57q_MTg.m3u8
+#EXTINF:-1 tvg-name="Pluto TV·改装车王" group-title="99-其他",Pluto TV·改装车王
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/636a4eaf77279a0007f14861/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="美国之音" group-title="99-其他",美国之音
 https://voa-ingest.akamaized.net/hls/live/2035206/151_124L/playlist.m3u8
 #EXTINF:-1 tvg-name="九时漫路ice-喵帕斯~" group-title="99-其他",九时漫路ice-喵帕斯~
@@ -1576,6 +1758,8 @@ https://live.yang-1989.eu.org/bilibili/25306496
 http://cdn.universmotri.ru/live/mq.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
 https://tvsen5.aynaott.com/asdfadsfAWERve46/index.m3u8
+#EXTINF:-1 tvg-name="Pluto TV·自然风光" group-title="99-其他",Pluto TV·自然风光
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/610a9ebe8c2ac2000734776e/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 #EXTINF:-1 tvg-name="RTI国语" group-title="99-其他",RTI国语
 http://streamak0138.akamaized.net/live0138lh-mbm9/_definst_/rti3/playlist.m3u
 #EXTINF:-1 tvg-name="弹幕星际大乱斗-弹幕星际 大乱斗百人世纪大战" group-title="99-其他",弹幕星际大乱斗-弹幕星际 大乱斗百人世纪大战
@@ -1588,6 +1772,10 @@ https://astar.cc.cd/bilibili/32762425
 https://astar.cc.cd/bilibili/1778462782
 #EXTINF:-1 tvg-name="韩国|tvN5" group-title="99-其他",韩国|tvN5
 https://d2zyqoz1zsj2mq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-i9yul1lyegl6e-ssai-prd/6d07fe2a_003a_4879_acfc_44e3c3c10f03/hls/playlist.m3u8?韩国|tvN Movies,https://tvlatina.live:1936/8006/8006/playlist.m3u8
+#EXTINF:-1 tvg-name="Pluto TV·忍者神龟" group-title="99-其他",Pluto TV·忍者神龟
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62619405c733e8000732d1fe/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+#EXTINF:-1 tvg-name="ANTENNA 冒险 (ANTENNA Adventure)" group-title="99-其他",ANTENNA 冒险 (ANTENNA Adventure)
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
 #EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
 https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
 #EXTINF:-1 tvg-name="徳忒-【转播】夢野あかり" group-title="99-其他",徳忒-【转播】夢野あかり
@@ -1596,6 +1784,8 @@ https://astar.cc.cd/bilibili/370627
 https://astar.cc.cd/bilibili/13160979
 #EXTINF:-1 tvg-name="俄罗斯|  - EWS" group-title="99-其他",俄罗斯|  - EWS
 https://rt-rtd.rttv.com/live/rtnews/playlist.m3u8
+#EXTINF:-1 tvg-name="5Dias 电视 (5Dias TV)" group-title="99-其他",5Dias 电视 (5Dias TV)
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8
 #EXTINF:-1 tvg-name="美国之音" group-title="99-其他",美国之音
 http://voa-ingest.akamaized.net/hls/live/2035206/151_124L/playlist.m3u8
 #EXTINF:-1 tvg-name="初夏小刮白-2500李白-新赛季只玩李白暴力带粉" group-title="99-其他",初夏小刮白-2500李白-新赛季只玩李白暴力带粉
@@ -1606,16 +1796,24 @@ https://live.yang-1989.eu.org/bilibili/22908869
 https://satellitepull.cnr.cn/live/wxxzdwjtgb/playlist.m3u8
 #EXTINF:-1 tvg-name="睛彩青少" group-title="99-其他",睛彩青少
 http://192.187.124.34:81/live/jcqs.m3u8
+#EXTINF:-1 tvg-name="兵器科技" group-title="99-其他",兵器科技
+http://sagrad.org:8181/3m1080p/gfjs.m3u8
 #EXTINF:-1 tvg-name="初暖又飘了-国服影带粉乱杀" group-title="99-其他",初暖又飘了-国服影带粉乱杀
 https://astar.cc.cd/bilibili/23248955
 #EXTINF:-1 tvg-name="河北大美河北[1920*1080]" group-title="99-其他",河北大美河北[1920*1080]
 https://event.pull.hebtv.com/live/live103.m3u8
+#EXTINF:-1 tvg-name="台視HD" group-title="99-其他",台視HD
+http://50.7.38.210:8072/ttv_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=5da2149d2e402b68b184766dd4402a21
 #EXTINF:-1 tvg-name="韦杰-索拉卡糕手！" group-title="99-其他",韦杰-索拉卡糕手！
 https://astar.cc.cd/bilibili/10902
 #EXTINF:-1 tvg-name="貝克 - 晚上好 GTA來了 (899 viewers)" group-title="99-其他",貝克 - 晚上好 GTA來了 (899 viewers)
 https://twitch.445569.xyz/slrabbit99.m3u8
+#EXTINF:-1 tvg-name="民視台灣" group-title="99-其他",民視台灣
+http://50.7.38.210:8072/ftvtaiwan_twn/playlist.m3u8
 #EXTINF:-1 tvg-name="美国 KidsFlix" group-title="99-其他",美国 KidsFlix
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50&amp;live=1&amp;app_bundle=com.plexapp.desktop
+#EXTINF:-1 tvg-name="FreeTV P2P 644台（酷9/需协议引擎）" group-title="99-其他",FreeTV P2P 644台（酷9/需协议引擎）
+https://freetv.us.ci/tvbus.m3u
 #EXTINF:-1 tvg-name="紫烟 - 紫烟" group-title="99-其他",紫烟 - 紫烟
 https://baheyi.pages.dev/laifeng/9414492
 #EXTINF:-1 tvg-name="一个小小的蛮王666-蛮王免费帮打" group-title="99-其他",一个小小的蛮王666-蛮王免费帮打
@@ -1632,6 +1830,10 @@ https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/dee3e3a
 https://astar.cc.cd/bilibili/30393446
 #EXTINF:-1 tvg-name="凌舟l" group-title="99-其他",凌舟l
 https://kugou.445569.xyz/live/5218385
+#EXTINF:-1 tvg-name="ANTENNA 恐怖 (ANTENNA Horror)" group-title="99-其他",ANTENNA 恐怖 (ANTENNA Horror)
+https://live.antenna-tv.com/uzhasy/index.m3u8
+#EXTINF:-1 tvg-name="民視台灣" group-title="99-其他",民視台灣
+https://cc.qquu.bid/nas2-wireless/alt-stream/live1105.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="ウェザーニュースLiVE (ニュース／報道)" group-title="99-其他",ウェザーニュースLiVE (ニュース／報道)
 https://jp.ssai.gumgum.com/gs/stream/master/rchannel/hls?stream_url=https%3A%2F%2Frch01e-alive-hls.akamaized.net%2F38fb45b25cdb05a1%2Fout%2Fv1%2F4e907bfabc684a1dae10df8431a84d21%2Findex.m3u8
 #EXTINF:-1 tvg-name="墨西哥 TELERITMO" group-title="99-其他",墨西哥 TELERITMO
@@ -1660,6 +1862,8 @@ http://206.187.210.30/sf/yt.php?l=1&type=play&id=nxss
 https://astar.cc.cd/bilibili/23573920
 #EXTINF:-1 tvg-name="淨宗學院網絡電臺" group-title="99-其他",淨宗學院網絡電臺
 https://i.cibei.org/live/hd/playlist.m3u8
+#EXTINF:-1 tvg-name="天津文艺" group-title="99-其他",天津文艺
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv2
 #EXTINF:-1 tvg-name="四川民族频率" group-title="99-其他",四川民族频率
 https://satellitepull.cnr.cn/live/wxscmzgb/playlist.m3u8
 #EXTINF:-1 tvg-name="海南文旅" group-title="99-其他",海南文旅
@@ -1684,6 +1888,8 @@ http://222.179.155.21:1935/ch1.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%A
 https://live.yang-1989.eu.org/bilibili/5555
 #EXTINF:-1 tvg-name="丶Miooooooooooooo-一天天都没睡醒" group-title="99-其他",丶Miooooooooooooo-一天天都没睡醒
 https://astar.cc.cd/bilibili/4168541
+#EXTINF:-1 tvg-name="中視HD" group-title="99-其他",中視HD
+http://50.7.38.210:8072/zhongshihd_twn/playlist.m3u8?tid=MB8B7313326473133264&ct=19226&tsum=ae7506028e559f3a6e2a3519b2f6a91e
 #EXTINF:-1 tvg-name="甘肃青春调频" group-title="99-其他",甘肃青春调频
 https://satellitepull.cnr.cn/live/wxgsqcgb/playlist.m3u8
 #EXTINF:-1 tvg-name="伊拉克 Dijlah" group-title="99-其他",伊拉克 Dijlah
@@ -1696,6 +1902,8 @@ http://120.70.60.179:85/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 https://astar.cc.cd/bilibili/1787659932
 #EXTINF:-1 tvg-name="一坨鼠鼠吖-绝航摸红" group-title="99-其他",一坨鼠鼠吖-绝航摸红
 https://astar.cc.cd/bilibili/2107208
+#EXTINF:-1 tvg-name="東森新聞HD" group-title="99-其他",東森新聞HD
+https://cc.qquu.bid/nas2-hotel/stream/live1014.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="德惠" group-title="99-其他",德惠
 https://stream11.jlntv.cn/dehuitv/sd/live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 tvg-name="青春的少年鼓鼓-新人驾到" group-title="99-其他",青春的少年鼓鼓-新人驾到
@@ -1706,22 +1914,30 @@ https://lunbo.ottiptv.cc/bilibili/1832489517
 http://m3u8-channel.lytv.tv/nmip-media/channellive/channel113571/playlist.m3u8
 #EXTINF:-1 tvg-name="秋水chillsea-60W野排 最有意思的节目！" group-title="99-其他",秋水chillsea-60W野排 最有意思的节目！
 https://astar.cc.cd/bilibili/30544352
+#EXTINF:-1 tvg-name="7台·利纳雷斯 (7TV Linares)" group-title="99-其他",7台·利纳雷斯 (7TV Linares)
+https://streaming004.gestec-video.com/hls/7TVLINARES.m3u8
 #EXTINF:-1 tvg-name="三角洲代肝保险箱-三角洲行动代肝3×3保险箱部门任务哈夫币" group-title="99-其他",三角洲代肝保险箱-三角洲行动代肝3×3保险箱部门任务哈夫币
 https://astar.cc.cd/bilibili/1931024523
 #EXTINF:-1 tvg-name="OW华剧" group-title="99-其他",OW华剧
 https://hrtv.118138.xyz/hr/Tk9X5Y2O5Ymn.m3u8
 #EXTINF:-1 tvg-name="恒婉若-仓库攒满大红砖" group-title="99-其他",恒婉若-仓库攒满大红砖
 https://astar.cc.cd/bilibili/1870446827
+#EXTINF:-1 tvg-name="虎牙一起看" group-title="99-其他",虎牙一起看
+https://sub.ottiptv.cc/huyayqk.m3u
 #EXTINF:-1 tvg-name="世界华声" group-title="99-其他",世界华声
 https://sk.cri.cn/hxfh.m3u8
 #EXTINF:-1 tvg-name="上虞3新商都 (720p) [Not 24/7]" group-title="99-其他",上虞3新商都 (720p) [Not 24/7]
 https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
+#EXTINF:-1 tvg-name="民視HD" group-title="99-其他",民視HD
+http://50.7.38.210:8072/ftvhd_taiwan/playlist.m3u8
 #EXTINF:-1 tvg-name="深圳飞扬971" group-title="99-其他",深圳飞扬971
 http://satellitepull.cnr.cn/live/wxszfy971/playlist.m3u8
 #EXTINF:-1 tvg-name="轩神UvU-洲回，跑会刀看看环境咋样" group-title="99-其他",轩神UvU-洲回，跑会刀看看环境咋样
 https://astar.cc.cd/bilibili/3542841
 #EXTINF:-1 tvg-name="上虞經濟文化 (720p) [Not 24/7]" group-title="99-其他",上虞經濟文化 (720p) [Not 24/7]
 https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
+#EXTINF:-1 tvg-name="卫生健康" group-title="99-其他",卫生健康
+http://204.12.221.218:8181/3m1080p/wsjk.m3u8
 #EXTINF:-1 tvg-name="苏楠三角洲行动-免费油锅，100%撤离率，抢码上号有车位" group-title="99-其他",苏楠三角洲行动-免费油锅，100%撤离率，抢码上号有车位
 https://astar.cc.cd/bilibili/1732283516
 #EXTINF:-1 tvg-name="怶怶贺09双升 - 怶怶贺09双升 - 新年好" group-title="99-其他",怶怶贺09双升 - 怶怶贺09双升 - 新年好
@@ -1750,6 +1966,10 @@ http://38.75.136.137:98/gslb/dsdqbv/sctv8.m3u8?auth=test20251009
 https://lunbo.ottiptv.cc/bilibili/1987270209
 #EXTINF:-1 tvg-name="公视台語" group-title="99-其他",公视台語
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1111.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-name="DMAX (西班牙) (DMAX (Spain))" group-title="99-其他",DMAX (西班牙) (DMAX (Spain))
+http://90.163.85.113:8093/stream/51/index.m3u8
+#EXTINF:-1 tvg-name="Pluto TV动作片" group-title="99-其他",Pluto TV动作片
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/561d7d484dc7c8770484914a/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=54&deviceId=561d7d484dc7c8770484914a&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
 #EXTINF:-1 tvg-name="三角洲跑刀神人-航天猛攻 油锅流水线 抢码上号" group-title="99-其他",三角洲跑刀神人-航天猛攻 油锅流水线 抢码上号
 https://astar.cc.cd/bilibili/1743129589
 #EXTINF:-1 tvg-name="弦月三角洲行动-帮做33，帮拿全地图特产，命运契约" group-title="99-其他",弦月三角洲行动-帮做33，帮拿全地图特产，命运契约
@@ -1758,6 +1978,10 @@ https://astar.cc.cd/bilibili/1993290168
 https://astar.cc.cd/bilibili/1931021724
 #EXTINF:-1 tvg-name="邵氏动作" group-title="99-其他",邵氏动作
 http://192.151.150.154/live/lbssdz.m3u8
+#EXTINF:-1 tvg-name="Pluto TV西部片" group-title="99-其他",Pluto TV西部片
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5b4e94282d4ec87bdcbb87cd/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=103&deviceId=5b4e94282d4ec87bdcbb87cd&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-name="中視新聞" group-title="99-其他",中視新聞
+https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
 #EXTINF:-1 tvg-name="小白兔sn-好好" group-title="99-其他",小白兔sn-好好
 https://astar.cc.cd/bilibili/30963583
 #EXTINF:-1 tvg-name="土库曼斯坦 Turkmenistan Sport" group-title="99-其他",土库曼斯坦 Turkmenistan Sport
@@ -1778,6 +2002,32 @@ https://astar.cc.cd/bilibili/1145903
 https://satellitepull.cnr.cn/live/wxszsjcgb/playlist.m3u8
 #EXTINF:-1 tvg-name="海南文旅" group-title="99-其他",海南文旅
 http://hainan.lbds.us.ci/?id=6
+#EXTINF:-1 tvg-name="Pluto TV剧情片" group-title="99-其他",Pluto TV剧情片
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5b4e92e4694c027be6ecece1/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=60&deviceId=5b4e92e4694c027be6ecece1&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-name="丽江玉龙雪山古城全景" group-title="99-其他",丽江玉龙雪山古城全景
+https://goodiptv.club/bilibili/30487299
+#EXTINF:-1 tvg-name="丽江玉龙雪山古城全景" group-title="99-其他",丽江玉龙雪山古城全景
+https://live.ottiptv.cc/bilibili/30487299
+#EXTINF:-1 tvg-name="中視HD" group-title="99-其他",中視HD
+https://cc.qquu.bid/nas2-hotel/stream/live1048.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-name="東森幼幼HD" group-title="99-其他",東森幼幼HD
+https://cc.qquu.bid/nas2-hotel/stream/live1008.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-name="台視新聞HD" group-title="99-其他",台視新聞HD
+https://cc.qquu.bid/nas2-wireless/alt-stream/live1107.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-name="東風衛視HD" group-title="99-其他",東風衛視HD
+https://cc.qquu.bid/nas2-hotel/stream/live1195.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-name="東森綜合HD" group-title="99-其他",東森綜合HD
+https://cc.qquu.bid/nas2-hotel/stream/live1041.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-name="Intercomarcal 电视 (Intercomarcal TV)" group-title="99-其他",Intercomarcal 电视 (Intercomarcal TV)
+https://streamingtvi.gestec-video.com/hls/tvixa3.m3u8
+#EXTINF:-1 tvg-name="主用直播4" group-title="99-其他",主用直播4
+https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/cn.m3u
+#EXTINF:-1 tvg-name="Bollywood HD 俄罗斯 (576p) (Bollywood HD Russia)" group-title="99-其他",Bollywood HD 俄罗斯 (576p) (Bollywood HD Russia)
+https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
+#EXTINF:-1 tvg-name="APTV直播" group-title="99-其他",APTV直播
+https://cdn.jsdelivr.net/gh/Kimentanm/aptv@master/m3u/iptv.m3u
+#EXTINF:-1 tvg-name="捷克明星台 (Star Chequia)" group-title="99-其他",捷克明星台 (Star Chequia)
+https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist/cze/live_hq.m3u8
 #EXTINF:-1 tvg-name="爱吃糖的K星-鸣潮高手" group-title="99-其他",爱吃糖的K星-鸣潮高手
 https://astar.cc.cd/bilibili/24475456
 #EXTINF:-1 tvg-name="泰国ASTVNews1" group-title="99-其他",泰国ASTVNews1
@@ -1808,8 +2058,12 @@ https://lunbo.ottiptv.cc/bilibili/1937574553
 https://astar.cc.cd/bilibili/1920268212
 #EXTINF:-1 tvg-name="邵氏" group-title="99-其他",邵氏
 http://192.151.150.154/live/lbssdy.m3u8
+#EXTINF:-1 tvg-name="泸沽湖星空慢直播" group-title="99-其他",泸沽湖星空慢直播
+https://live.metshop.top/bilibili/24896254
 #EXTINF:-1 tvg-name="妖琴歧-格尔黛好美！抽我！" group-title="99-其他",妖琴歧-格尔黛好美！抽我！
 https://astar.cc.cd/bilibili/1749932343
+#EXTINF:-1 tvg-name="緯來戲劇HD" group-title="99-其他",緯來戲劇HD
+https://cc.qquu.bid/nas2-hotel/stream/live1186.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="吁吁吁野马-连根拔起已完成50个！！！" group-title="99-其他",吁吁吁野马-连根拔起已完成50个！！！
 https://astar.cc.cd/bilibili/31277685
 #EXTINF:-1 tvg-name="画作业" group-title="99-其他",画作业
@@ -1842,6 +2096,10 @@ http://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txT
 https://livetv.fastv.jp/channel_assembly/6960905473F5101B6A17/master.m3u8
 #EXTINF:-1 tvg-name="小鱼piupiupiu-听说你也打监狱？" group-title="99-其他",小鱼piupiupiu-听说你也打监狱？
 https://astar.cc.cd/bilibili/1975606535
+#EXTINF:-1 tvg-name="原住民族電視" group-title="99-其他",原住民族電視
+https://cc.qquu.bid/nas2-wireless/alt-stream/live1122.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1 tvg-name="三立都會HD" group-title="99-其他",三立都會HD
+https://cc.qquu.bid/nas2-hotel/stream/live1020.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="和亲友一起受刑中" group-title="99-其他",和亲友一起受刑中
 https://lunbo.ottiptv.cc/bilibili/27251136
 #EXTINF:-1 tvg-name="九州朝日放送" group-title="99-其他",九州朝日放送
@@ -1850,14 +2108,20 @@ https://livetv.fastv.jp/channel_assembly/696090F573F51039B31F/master.m3u8
 https://lunbo.ottiptv.cc/bilibili/26560361
 #EXTINF:-1 tvg-name="闯关东" group-title="99-其他",闯关东
 http://173.208.234.146/live/lbchuangguandong.m3u8
+#EXTINF:-1 tvg-name="Pluto TV奇幻片" group-title="99-其他",Pluto TV奇幻片
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5b64a245a202b3337f09e51d/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=66&deviceId=5b64a245a202b3337f09e51d&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
 #EXTINF:-1 tvg-name="周星驰2专场" group-title="99-其他",周星驰2专场
 https://cfss.cc/Qs/hy.php
 #EXTINF:-1 tvg-name="邵氏武侠" group-title="99-其他",邵氏武侠
 http://192.151.150.154/live/lbsswx.m3u8
 #EXTINF:-1 tvg-name="観るたび (FAST)" group-title="99-其他",観るたび (FAST)
 https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
+#EXTINF:-1 tvg-name="Pluto TV精选" group-title="99-其他",Pluto TV精选
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f4d863b98b41000076cd061/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=90&deviceId=5f4d863b98b41000076cd061&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
 #EXTINF:-1 tvg-name="白鸭绒立领羽绒服 日常出门不撞款男士穿搭指南" group-title="99-其他",白鸭绒立领羽绒服 日常出门不撞款男士穿搭指南
 https://lunbo.ottiptv.cc/bilibili/30620240
+#EXTINF:-1 tvg-name="Pluto TV恐怖惊悚片" group-title="99-其他",Pluto TV恐怖惊悚片
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5c6dc88fcd232425a6e0f06e/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=76&deviceId=5c6dc88fcd232425a6e0f06e&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
 #EXTINF:-1 tvg-name="养鱼观赏挂机助眠" group-title="99-其他",养鱼观赏挂机助眠
 https://lunbo.ottiptv.cc/bilibili/224707
 #EXTINF:-1 tvg-name="睛彩竞技" group-title="99-其他",睛彩竞技
@@ -1876,6 +2140,8 @@ https://hainaniptv.pages.dev/play?id=4
 https://hainaniptv.pages.dev/play?id=6
 #EXTINF:-1 tvg-name="海南自贸" group-title="99-其他",海南自贸
 https://hainaniptv.pages.dev/play?id=1
+#EXTINF:-1 tvg-name="Cartoonito 西部 欧洲 挪威 (720p) (Cartoonito Western Europe Norway)" group-title="99-其他",Cartoonito 西部 欧洲 挪威 (720p) (Cartoonito Western Europe Norway)
+http://edge02.cdn.omxx.net/live/no/no/unit/cartoonito_hd/index.m3u8
 #EXTINF:-1 tvg-name="正在向CSP输入关键词" group-title="99-其他",正在向CSP输入关键词
 https://lunbo.ottiptv.cc/bilibili/1904310990
 #EXTINF:-1 tvg-name="癌症晚期挣药费" group-title="99-其他",癌症晚期挣药费
@@ -1896,12 +2162,22 @@ https://kugou.445569.xyz/live/3106285
 https://lunbo.ottiptv.cc/bilibili/22781595
 #EXTINF:-1 tvg-name="唐NTD" group-title="99-其他",唐NTD
 https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8
+#EXTINF:-1 tvg-name="Pluto TV爱情片" group-title="99-其他",Pluto TV爱情片
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5a66795ef91fef2c7031c599/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=70&deviceId=5a66795ef91fef2c7031c599&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-name="Pluto TV罪案片" group-title="99-其他",Pluto TV罪案片
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f4d8594eb979c0007706de7/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=73&deviceId=5f4d8594eb979c0007706de7&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false
+#EXTINF:-1 tvg-name="Ayush 电视 (576p) (Ayush TV)" group-title="99-其他",Ayush 电视 (576p) (Ayush TV)
+http://d1msejlow1t3l4.cloudfront.net/fta/ayushtv/playlist.m3u8
+#EXTINF:-1 tvg-name="民視HD" group-title="99-其他",民視HD
+https://cc.qquu.bid/nas2-hotel/stream/live1050.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1 tvg-name="30年模型店 工作室开张模型售卖代工维修" group-title="99-其他",30年模型店 工作室开张模型售卖代工维修
 https://lunbo.ottiptv.cc/bilibili/15129276
 #EXTINF:-1 tvg-name="双旦礼遇季限时抢好价！" group-title="99-其他",双旦礼遇季限时抢好价！
 https://lunbo.ottiptv.cc/bilibili/21954837
 #EXTINF:-1 tvg-name="Astro 欢喜" group-title="99-其他",Astro 欢喜
 http://cdn5.163189.xyz/163189/hxt
+#EXTINF:-1 tvg-name="美亚C+" group-title="99-其他",美亚C+
+http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
 #EXTINF:-1 tvg-name="0o沧海一笑o0" group-title="99-其他",0o沧海一笑o0
 https://kugou.445569.xyz/live/3639806
 #EXTINF:-1 tvg-name="深圳移动电视" group-title="99-其他",深圳移动电视
@@ -1912,10 +2188,18 @@ https://lunbo.ottiptv.cc/bilibili/26571549
 https://lunbo.ottiptv.cc/bilibili/209462
 #EXTINF:-1 tvg-name="耍起耶，耍起" group-title="99-其他",耍起耶，耍起
 https://lunbo.ottiptv.cc/bilibili/1941164612
+#EXTINF:-1 tvg-name="Cartoon 电视网 中东欧 波兰 (720p) (Cartoon Network CEE Poland)" group-title="99-其他",Cartoon 电视网 中东欧 波兰 (720p) (Cartoon Network CEE Poland)
+http://edge02.cdn.omxx.net/live/pl/pl/cartoon_network/cartoon_network_hd/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon 电视网 中东欧 法国 (720p) (Cartoon Network CEE France)" group-title="99-其他",Cartoon 电视网 中东欧 法国 (720p) (Cartoon Network CEE France)
+http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8
 #EXTINF:-1 tvg-name="魔都眼" group-title="99-其他",魔都眼
 http://123.207.224.130:123/shanghai/kankan.php
+#EXTINF:-1 tvg-name="电视 Zagora (576p) (TV Zagora)" group-title="99-其他",电视 Zagora (576p) (TV Zagora)
+http://zagoratv.ddns.net:8080/tvzagora.m3u8
 #EXTINF:-1 tvg-name="今天画到啥程度算啥程度" group-title="99-其他",今天画到啥程度算啥程度
 https://lunbo.ottiptv.cc/bilibili/26563260
+#EXTINF:-1 tvg-name="Gia Lai 电视 (720p) (Gia Lai TV)" group-title="99-其他",Gia Lai 电视 (720p) (Gia Lai TV)
+http://tldigital-17th06day-tl9648290.duckdns.org/tv.m3u8
 #EXTINF:-1 tvg-name="我不信陛下你两眼空空" group-title="99-其他",我不信陛下你两眼空空
 https://lunbo.ottiptv.cc/bilibili/1819683691
 #EXTINF:-1 tvg-name="小趴菜UIU-（有车位）小趴菜夫妻档" group-title="99-其他",小趴菜UIU-（有车位）小趴菜夫妻档
@@ -1930,16 +2214,24 @@ https://lunbo.ottiptv.cc/bilibili/1353621
 https://lunbo.ottiptv.cc/bilibili/27765237
 #EXTINF:-1 tvg-name="小乔呀咦-一起嘛" group-title="99-其他",小乔呀咦-一起嘛
 https://astar.cc.cd/bilibili/1984341484
+#EXTINF:-1 tvg-name="济南泉城大明湖慢直播" group-title="99-其他",济南泉城大明湖慢直播
+https://live.ottiptv.cc/bilibili/11235702
 #EXTINF:-1 tvg-name="蛇蛇直播" group-title="99-其他",蛇蛇直播
 https://lunbo.ottiptv.cc/bilibili/21952544
 #EXTINF:-1 tvg-name="活到老玩到老" group-title="99-其他",活到老玩到老
 https://lunbo.ottiptv.cc/bilibili/3660429
 #EXTINF:-1 tvg-name="单主的任务" group-title="99-其他",单主的任务
 https://lunbo.ottiptv.cc/bilibili/1900542413
+#EXTINF:-1 tvg-name="Cetelmon 电视·西班牙·标清 (Cetelmon TV España SD)" group-title="99-其他",Cetelmon 电视·西班牙·标清 (Cetelmon TV España SD)
+http://player.cetelmon.tv/protecteddfd43c2f3a8b41f3f28582bf8993aca6/992_low.m3u8
 #EXTINF:-1 tvg-name="这个月还剩3张！！" group-title="99-其他",这个月还剩3张！！
 https://lunbo.ottiptv.cc/bilibili/100363
 #EXTINF:-1 tvg-name="你这里有点问题" group-title="99-其他",你这里有点问题
 https://lunbo.ottiptv.cc/bilibili/6566495
+#EXTINF:-1 tvg-name="Charoen Cable 37 电视 (1080p) (Charoen Cable 37 TV)" group-title="99-其他",Charoen Cable 37 电视 (1080p) (Charoen Cable 37 TV)
+http://www5.cabletv.co.th/StreamToCTV/cablechannel/playlist.m3u8
+#EXTINF:-1 tvg-name="越南越南" group-title="99-其他",越南越南
+http://antvlive.ab5c6921.cdnviet.com/antv/chunklist.m3u8
 #EXTINF:-1 tvg-name="卧室救助猫猫养家" group-title="99-其他",卧室救助猫猫养家
 https://lunbo.ottiptv.cc/bilibili/1944495153
 #EXTINF:-1 tvg-name="Известия (720p) （俄罗斯）" group-title="99-其他",Известия (720p) （俄罗斯）
@@ -1970,6 +2262,8 @@ https://lunbo.ottiptv.cc/bilibili/22595201
 http://221.7.49.226:50085/tsfile/live/0018_8.m3u8?key=txiptv&playlive=1&authid=0$酒店线路#http://124.165.34.10:8082/rtp/226.0.2.103:8736$山西联通
 #EXTINF:-1 tvg-name="BTV科教" group-title="99-其他",BTV科教
 http://114.241.110.52:85/tsfile/live/18/1018_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="Cartoon 电视网 中东欧 (Cartoon Network CEE)" group-title="99-其他",Cartoon 电视网 中东欧 (Cartoon Network CEE)
+http://edge02.cdn.omxx.net/live/hu/hu/cartoon_network/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-name="【大黄和小灰】专业兔兔在线躺平" group-title="99-其他",【大黄和小灰】专业兔兔在线躺平
 https://lunbo.ottiptv.cc/bilibili/7431645
 #EXTINF:-1 tvg-name="苏州4k" group-title="99-其他",苏州4k
@@ -2025,145 +2319,147 @@ https://gh-proxy.org/https://raw.githubusercontent.com/mhmdxahmd/mafly/refs/head
 #EXTINF:-1 tvg-name="南宁文旅" group-title="99-其他",南宁文旅
 http://hls.nntv.cn/nnlive/WLSH_24.m3u8
 #EXTINF:-1 tvg-name="津南一套" group-title="99-其他",津南一套
-http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
-#EXTINF:-1 tvg-name="津南一套" group-title="99-其他",津南一套
 http://play.jinnantv.top/live/JNTV1.m3u8
+#EXTINF:-1 tvg-name="津南一套" group-title="99-其他",津南一套
+http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
 #EXTINF:-1 tvg-name="塔罗 情感疗愈 首免" group-title="99-其他",塔罗 情感疗愈 首免
 https://lunbo.ottiptv.cc/bilibili/1753881935
 #EXTINF:-1 tvg-name="[俄罗斯联邦]ТВК24[640*360][640*360]" group-title="99-其他",[俄罗斯联邦]ТВК24[640*360][640*360]
 http://air.tvk6.ru/tvk24/playlist.m3u8
 #EXTINF:-1 tvg-name="廣東新聞" group-title="99-其他",廣東新聞
 http://173.208.234.146/live/gdxw.m3u8
-#EXTINF:-1 tvg-name="四川科教" group-title="99-其他",四川科教
-http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
 #EXTINF:-1 tvg-name="山东齐鲁" group-title="99-其他",山东齐鲁
 http://222.134.245.16:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="四川科教" group-title="99-其他",四川科教
+http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
 #EXTINF:-1 tvg-name="武搏世界" group-title="99-其他",武搏世界
 http://8.138.7.223/so/tool/live/20261205082241_00027.m3u8
-#EXTINF:-1 tvg-name="老六求生-老年版，养生局" group-title="99-其他",老六求生-老年版，养生局
-https://astar.cc.cd/bilibili/31278073
+#EXTINF:-1 tvg-name="四大名著" group-title="99-其他",四大名著
+https://lvbdcdncmn.inter.71edge.com/tslive/l1/c52_lb_568_300_t10/JuZaYFfgAtgzeXENAS1zAE098-EGizvi9nPyECctaYL6rieOqt7Q1KcZ4FGU4o3UUwpf5CbV_nUsDbQg6NsUgbaKgmctqIUwA_QC1rbrgBQxdxXRLPaFs_72-dTZ9RfNKlNk-q4ijiT_NDcjcHKt9xDb1Eqjc_SZlsuONXiTyrN7Pf0NpHYoo8TtkhTnxhUA1rZTDlGr_OhabLQs7kUhuQmWsru0TSRbLz5HGJh_c3Dyx5K_G39iq69d-esVm-DuOSYw2HZW5BZdIPhr87zSBI2nAkwdKUaqY00Hzz-AXgJ6-Cx--ZL-3uMHEMgiE9SUmFSErHMOhGX8s8ogQkI3lg/11e4badc79479921d33b383ae671d68fc/c52_lb_568_300_t10.m3u8?key=0baa5db205ac0d296684015f97ee400bf&dis_t=1752408227&uuid=6f1d53dc-6873a0a3-45b&qdpv=3&qd_bid=1&qd_sft=0&pv=0.1&cpt=0
 #EXTINF:-1 tvg-name="华丹大佐-吃鸡大王回归峡谷" group-title="99-其他",华丹大佐-吃鸡大王回归峡谷
 https://astar.cc.cd/bilibili/1748633631
 #EXTINF:-1 tvg-name="武林外传" group-title="99-其他",武林外传
 https://lvbdcdncmn.inter.71edge.com/tslive/l1/c52_lb_553_300_t10/I67sb6wvoWaxfjPEdSuB8xyBShFln4Poub7LGIzPt5oGLcKaLXD21aR_t20nEIxJFmaf_i6EYQ77gA-gLJ3xOTtq6K7hpgCREwLfbuNMXruJdFta9-ai9bYk4cTMbhQgRh9SCkE3yt46X4E0qOVADDdga3TMRSLnFscFYr-_s4Sd2sgykmnFa4-hdgX9599FiW_RX5VYGH9B1jyj748_CAu4VgqqTDwxUx8w556tCWY7mlb1r84RWuip72e4H8-HkUuBUoFeD4aw9m1HOUfgwx7ixDqJUFOmq9F-LeKLTZ2Ap6fobRuaUiaSqHsCWvuy9XWe5KWBiZv6bUJ8oAuqkA/1a6758d872929c8d41a7629db52a831f7/c52_lb_553_300_t10.m3u8?key=0baa5db205ac0d29618a2e8d7964b7e4e&dis_t=1752408084&uuid=6f1d53dc-6873a014-459&qdpv=3&qd_bid=1&qd_sft=0&pv=0.1&cpt=0
-#EXTINF:-1 tvg-name="四大名著" group-title="99-其他",四大名著
-https://lvbdcdncmn.inter.71edge.com/tslive/l1/c52_lb_568_300_t10/JuZaYFfgAtgzeXENAS1zAE098-EGizvi9nPyECctaYL6rieOqt7Q1KcZ4FGU4o3UUwpf5CbV_nUsDbQg6NsUgbaKgmctqIUwA_QC1rbrgBQxdxXRLPaFs_72-dTZ9RfNKlNk-q4ijiT_NDcjcHKt9xDb1Eqjc_SZlsuONXiTyrN7Pf0NpHYoo8TtkhTnxhUA1rZTDlGr_OhabLQs7kUhuQmWsru0TSRbLz5HGJh_c3Dyx5K_G39iq69d-esVm-DuOSYw2HZW5BZdIPhr87zSBI2nAkwdKUaqY00Hzz-AXgJ6-Cx--ZL-3uMHEMgiE9SUmFSErHMOhGX8s8ogQkI3lg/11e4badc79479921d33b383ae671d68fc/c52_lb_568_300_t10.m3u8?key=0baa5db205ac0d296684015f97ee400bf&dis_t=1752408227&uuid=6f1d53dc-6873a0a3-45b&qdpv=3&qd_bid=1&qd_sft=0&pv=0.1&cpt=0
 #EXTINF:-1 tvg-name="甜甜pubg-滴滴上车" group-title="99-其他",甜甜pubg-滴滴上车
 https://astar.cc.cd/bilibili/1980897103
+#EXTINF:-1 tvg-name="老六求生-老年版，养生局" group-title="99-其他",老六求生-老年版，养生局
+https://astar.cc.cd/bilibili/31278073
 #EXTINF:-1 tvg-name="CEC文化" group-title="99-其他",CEC文化
 http://play.cec-tv.com.cn/channel/cec-tv1.m3u8
 #EXTINF:-1 tvg-name="武搏世界" group-title="99-其他",武搏世界
 http://45.192.97.170:8880/play/6296.m3u8
-#EXTINF:-1 tvg-name="聪明才子带憨妻-PUBG 夫妻双排 卧龙凤雏" group-title="99-其他",聪明才子带憨妻-PUBG 夫妻双排 卧龙凤雏
-https://astar.cc.cd/bilibili/1713824364
-#EXTINF:-1 tvg-name="麻生希" group-title="99-其他",麻生希
-https://vip2.bfbfhao.com/20220222/B8yvtu3O/index.m3u8
 #EXTINF:-1 tvg-name="四川科教" group-title="99-其他",四川科教
 http://198.204.228.26/live/sctv8.m3u8
 #EXTINF:-1 tvg-name="害人精ymwx-0.1kd零杀吃鸡不烧心" group-title="99-其他",害人精ymwx-0.1kd零杀吃鸡不烧心
 https://astar.cc.cd/bilibili/27253857
-#EXTINF:-1 tvg-name="上海G1503东大道" group-title="99-其他",上海G1503东大道
-https://rvsh.jtw.sh.gov.cn/live/200120a4-3d7c-4a7d-82dc-71fdfef3e045_sub/index.m3u8?t=1902119605&k=2c3e3086e3191872
+#EXTINF:-1 tvg-name="聪明才子带憨妻-PUBG 夫妻双排 卧龙凤雏" group-title="99-其他",聪明才子带憨妻-PUBG 夫妻双排 卧龙凤雏
+https://astar.cc.cd/bilibili/1713824364
+#EXTINF:-1 tvg-name="麻生希" group-title="99-其他",麻生希
+https://vip2.bfbfhao.com/20220222/B8yvtu3O/index.m3u8
 #EXTINF:-1 tvg-name="CEC健康" group-title="99-其他",CEC健康
 http://play.cec-tv.com.cn/channel/cec-tv4.m3u8
 #EXTINF:-1 tvg-name="2024年春节档" group-title="99-其他",2024年春节档
 https://lvbdcdncmn.inter.71edge.com/tslive/l1/c51_lb_1018_300_t10/FVCO_jz_IvuxsWIbLCEvdstzbdQ5JLXxRlDL_J0vn0ZfgVYlA8ZxkNsXDoN4tEEtdVVarW6sgCF_YG8SB_oH0KY1zskp9-1iKJVEaWYyfIcsLVb4uKAdavgO_OSZkELLKJjUkk8t-S2ZKMnCiMEnykukS-GLvkY3RPIYLqhh_sgtY8UdWfdJc3EC9bm2mWz6FtFwc60bdNNWJi8gc-IP6buv-YaAeEN1nX9gHHHlH-fHifCyKKz5ppVfKts6RkTExgx82j5eLn6Mhz1s-bWGltEsWZfVmO_fakc0UlGwpKI9Sib9yjNKUMrfspPL8C80AuU4zeRqbSgkzjAcoovjnw/19eafbac982c8ac667d9bbc7c395db940/c51_lb_1018_300_t10.m3u8?key=0baa5db205ac0d296d2a304d3de433222&dis_t=1752408161&uuid=6f1d53dc-6873a061-45a&qdpv=3&qd_bid=1&qd_sft=0&pv=0.1&cpt=0
-#EXTINF:-1 tvg-name="兵器科技" group-title="99-其他",兵器科技
-http://47.97.252.137:8088/daili/gfjs.m3u8?line=0
-#EXTINF:-1 tvg-name="伊拉克 Al Sharqiya" group-title="99-其他",伊拉克 Al Sharqiya
-http://ns8.indexforce.com:1935/home/mystream/playlist.m3u8
+#EXTINF:-1 tvg-name="上海G1503东大道" group-title="99-其他",上海G1503东大道
+https://rvsh.jtw.sh.gov.cn/live/200120a4-3d7c-4a7d-82dc-71fdfef3e045_sub/index.m3u8?t=1902119605&k=2c3e3086e3191872
 #EXTINF:-1 tvg-name="山东文旅" group-title="99-其他",山东文旅
 http://223.78.65.165:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="唯心電視 (480p)" group-title="99-其他",唯心電視 (480p)
-https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
-#EXTINF:-1 tvg-name="[美国]OAN Plus (1080p)" group-title="99-其他",[美国]OAN Plus (1080p)
-http://oneamericanews-roku-us.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="伊拉克 Al Sharqiya" group-title="99-其他",伊拉克 Al Sharqiya
+http://ns8.indexforce.com:1935/home/mystream/playlist.m3u8
+#EXTINF:-1 tvg-name="兵器科技" group-title="99-其他",兵器科技
+http://47.97.252.137:8088/daili/gfjs.m3u8?line=0
 #EXTINF:-1 tvg-name="伊拉克 Sharqiya News" group-title="99-其他",伊拉克 Sharqiya News
 http://ns8.indexforce.com:1935/alsharqiyalive/mystream/playlist.m3u8
 #EXTINF:-1 tvg-name="意大利Canale 7" group-title="99-其他",意大利Canale 7
 http://wms.shared.streamshow.it:1935/canale7/canale7/live.m3u8
 #EXTINF:-1 tvg-name="新加坡" group-title="99-其他",新加坡
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
-#EXTINF:-1 tvg-name="韩国NBS" group-title="99-其他",韩国NBS
-https://media.joycorp.co.kr:4443/live/live_360p/playlist.m3u8
+#EXTINF:-1 tvg-name="唯心電視 (480p)" group-title="99-其他",唯心電視 (480p)
+https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 #EXTINF:-1 tvg-name="西班牙TeleSafor" group-title="99-其他",西班牙TeleSafor
 http://video.telesafor.com/hls/video_low.m3u8
+#EXTINF:-1 tvg-name="[美国]OAN Plus (1080p)" group-title="99-其他",[美国]OAN Plus (1080p)
+http://oneamericanews-roku-us.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="韩国NBS" group-title="99-其他",韩国NBS
+https://media.joycorp.co.kr:4443/live/live_360p/playlist.m3u8
 #EXTINF:-1 tvg-name="GCN教会" group-title="99-其他",GCN教会
 http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_high/chunklist.m3u8
+#EXTINF:-1 tvg-name="山东农科" group-title="99-其他",山东农科
+http://223.78.65.165:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="卫生健康" group-title="99-其他",卫生健康
 http://206.187.210.30/sf/yt.php?l=1&type=play&id=wsjk
 #EXTINF:-1 tvg-name="波兰TV Torun" group-title="99-其他",波兰TV Torun
 http://217.173.176.107:1935/live/ngrp:tvk.stream_all/master.m3u8
-#EXTINF:-1 tvg-name="山东农科" group-title="99-其他",山东农科
-http://223.78.65.165:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖南爱晚" group-title="99-其他",湖南爱晚
 http://218.77.84.102:85/tsfile/live/150/2006_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="德国Noa 4 Norderstedt" group-title="99-其他",德国Noa 4 Norderstedt
-http://hls1.wtnet.de/noa4/apple/wifi6500.m3u8
-#EXTINF:-1 tvg-name="華視新聞" group-title="99-其他",華視新聞
-http://220.135.64.124:5050/of-4gtv-4gtv052/index.m3u8?proxy=true
 #EXTINF:-1 tvg-name="生命电视" group-title="99-其他",生命电视
 http://61.216.67.119:1935/lifetv/lifetv.stream/manifest.m3u8
 #EXTINF:-1 tvg-name="Darcizzle电视" group-title="99-其他",Darcizzle电视
 http://30a-tv.com/darcizzle.m3u8
-#EXTINF:-1 tvg-name="公视" group-title="99-其他",公视
-https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
-#EXTINF:-1 tvg-name="美国达人秀" group-title="99-其他",美国达人秀
-https://d1i40wgstaij6f.cloudfront.net/webvtt/v1/18584c3f3a2a4df8/88886062/master.m3u8
-#EXTINF:-1 tvg-name="先锋898" group-title="99-其他",先锋898
-https://livepull-tcyzb.sztv.com.cn/live/898video.m3u8
+#EXTINF:-1 tvg-name="德国Noa 4 Norderstedt" group-title="99-其他",德国Noa 4 Norderstedt
+http://hls1.wtnet.de/noa4/apple/wifi6500.m3u8
+#EXTINF:-1 tvg-name="華視新聞" group-title="99-其他",華視新聞
+http://220.135.64.124:5050/of-4gtv-4gtv052/index.m3u8?proxy=true
 #EXTINF:-1 tvg-name="CEC旅游" group-title="99-其他",CEC旅游
 http://play.cec-tv.com.cn/channel/cec-tv2.m3u8
+#EXTINF:-1 tvg-name="先锋898" group-title="99-其他",先锋898
+https://livepull-tcyzb.sztv.com.cn/live/898video.m3u8
+#EXTINF:-1 tvg-name="美国达人秀" group-title="99-其他",美国达人秀
+https://d1i40wgstaij6f.cloudfront.net/webvtt/v1/18584c3f3a2a4df8/88886062/master.m3u8
 #EXTINF:-1 tvg-name="大主宰ovo-少爷开播随便玩玩" group-title="99-其他",大主宰ovo-少爷开播随便玩玩
 https://astar.cc.cd/bilibili/30299672
+#EXTINF:-1 tvg-name="公视" group-title="99-其他",公视
+https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
+#EXTINF:-1 tvg-name="夏季银河流星直播" group-title="99-其他",夏季银河流星直播
+https://live.ottiptv.cc/bilibili/21723579
 #EXTINF:-1 tvg-name="俄罗斯RBC (Opt-2)" group-title="99-其他",俄罗斯RBC (Opt-2)
 http://online.video.rbc.ru/online/rbctv_480p/index.m3u8
+#EXTINF:-1 tvg-name="💚深圳直播" group-title="99-其他",💚深圳直播
+https://livepull-tcyzb.sztv.com.cn/live/YSZ_regularlive.m3u8
 #EXTINF:-1 tvg-name="吃鸡憨晓壹-终极臭老六" group-title="99-其他",吃鸡憨晓壹-终极臭老六
 https://astar.cc.cd/bilibili/22509541
 #EXTINF:-1 tvg-name="韩国EBS+1" group-title="99-其他",韩国EBS+1
 http://ebsonairios.ebs.co.kr/plus1tablet500k/tablet500k/PLAYLIST.m3u8
-#EXTINF:-1 tvg-name="💚深圳直播" group-title="99-其他",💚深圳直播
-https://livepull-tcyzb.sztv.com.cn/live/YSZ_regularlive.m3u8
-#EXTINF:-1 tvg-name="俄罗斯RBC (Opt-3)" group-title="99-其他",俄罗斯RBC (Opt-3)
-http://online.video.rbc.ru/online/rbctv_576p/index.m3u8
-#EXTINF:-1 tvg-name="🇺🇦乌克兰KPBIM" group-title="99-其他",🇺🇦乌克兰KPBIM
-https://cdn.1tvcrimea.ru/1tvcrimea.m3u8
-#EXTINF:-1 tvg-name="津南一套" group-title="99-其他",津南一套
-https://play.jinnantv.top/live/JNTV1/playlist.m3u8
 #EXTINF:-1 tvg-name="松松paRS" group-title="99-其他",松松paRS
 http://live.adultiptv.net/asian.m3u8
+#EXTINF:-1 tvg-name="🇺🇦乌克兰KPBIM" group-title="99-其他",🇺🇦乌克兰KPBIM
+https://cdn.1tvcrimea.ru/1tvcrimea.m3u8
 #EXTINF:-1 tvg-name="[白俄罗斯]FirstMusicChannelBielorrusia" group-title="99-其他",[白俄罗斯]FirstMusicChannelBielorrusia
 http://hz1.teleport.cc/HLS/SD.m3u8
+#EXTINF:-1 tvg-name="津南一套" group-title="99-其他",津南一套
+https://play.jinnantv.top/live/JNTV1/playlist.m3u8
+#EXTINF:-1 tvg-name="俄罗斯RBC (Opt-3)" group-title="99-其他",俄罗斯RBC (Opt-3)
+http://online.video.rbc.ru/online/rbctv_576p/index.m3u8
+#EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
+http://adultiptv.net/videos.m3u8
 #EXTINF:-1 tvg-name="泰国|PBS3" group-title="99-其他",泰国|PBS3
 http://thaipbs-live.cdn.byteark.com/live-en/playlist_720p/index.m3u8
 #EXTINF:-1 tvg-name="新视觉HD" group-title="99-其他",新视觉HD
 http://221.7.49.226:50085/tsfile/live/0016_2.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
-http://adultiptv.net/videos.m3u8
-#EXTINF:-1 tvg-name="四川科教" group-title="99-其他",四川科教
-http://45.192.97.170:8880/play/6387.m3u8
-#EXTINF:-1 tvg-name="文物宝库" group-title="99-其他",文物宝库
-https://tv1288.xyz/hntv.php?id=wwbk
-#EXTINF:-1 tvg-name="武术世界" group-title="99-其他",武术世界
-https://tv1288.xyz/hntv.php?id=wspd
 #EXTINF:-1 tvg-name="安徽导视" group-title="99-其他",安徽导视
 http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8
+#EXTINF:-1 tvg-name="四川科教" group-title="99-其他",四川科教
+http://45.192.97.170:8880/play/6387.m3u8
+#EXTINF:-1 tvg-name="武术世界" group-title="99-其他",武术世界
+https://tv1288.xyz/hntv.php?id=wspd
+#EXTINF:-1 tvg-name="文物宝库" group-title="99-其他",文物宝库
+https://tv1288.xyz/hntv.php?id=wwbk
 #EXTINF:-1 tvg-name="俄罗斯Astrakhan 24 (Opt-2)" group-title="99-其他",俄罗斯Astrakhan 24 (Opt-2)
 http://streaming.astrakhan.ru/astrakhan24/index.m3u8
 #EXTINF:-1 tvg-name="靖天映画" group-title="99-其他",靖天映画
 http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv055
 #EXTINF:-1 tvg-name="靖天映画" group-title="99-其他",靖天映画
 http://220.135.64.124:5050/li-4gtv-4gtv055/index.m3u8?proxy=true
-#EXTINF:-1 tvg-name="句容党建" group-title="99-其他",句容党建
-http://jrlive.jrntv.com:80/live/dangjian/playlist.m3u8
-#EXTINF:-1 tvg-name="韩国K-POP by CJ ENM" group-title="99-其他",韩国K-POP by CJ ENM
-https://dah0tmei2n9kh.cloudfront.net/f4acc9ba_daae_4ed0_b836_32126cead919/hls/chunklist.m3u8
 #EXTINF:-1 tvg-name="[美国]PAC 12 Insider (1080p)" group-title="99-其他",[美国]PAC 12 Insider (1080p)
 https://pac12-samsungus.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="靖天映画" group-title="99-其他",靖天映画
-http://nmk.ioapk.com:5050/li-4gtv-4gtv055/index.m3u8?proxy=true
+#EXTINF:-1 tvg-name="韩国K-POP by CJ ENM" group-title="99-其他",韩国K-POP by CJ ENM
+https://dah0tmei2n9kh.cloudfront.net/f4acc9ba_daae_4ed0_b836_32126cead919/hls/chunklist.m3u8
+#EXTINF:-1 tvg-name="句容党建" group-title="99-其他",句容党建
+http://jrlive.jrntv.com:80/live/dangjian/playlist.m3u8
 #EXTINF:-1 tvg-name="未命名" group-title="99-其他",未命名
 https://iptv-org.github.io/iptv/languages/eng.m3u
+#EXTINF:-1 tvg-name="靖天映画" group-title="99-其他",靖天映画
+http://nmk.ioapk.com:5050/li-4gtv-4gtv055/index.m3u8?proxy=true
 #EXTINF:-1 tvg-name="新加坡中文" group-title="99-其他",新加坡中文
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd$IPV4•线路2
 #EXTINF:-1 tvg-name="日本NHKWORLD" group-title="99-其他",日本NHKWORLD
