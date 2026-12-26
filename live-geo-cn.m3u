@@ -18200,15 +18200,15 @@ http://123.207.224.130:123/xizang/xizang.php?id=xzzy
 #EXTINF:-1 tvg-name="海江卫视" group-title="53.中国·其他",海江卫视
 http://120.238.94.82:9901/tsfile/live/1095_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="漢天衛視" group-title="53.中国·其他",漢天衛視
-http://38.64.72.148/hls/modn/list/4025/chunklist0.m3u8
-#EXTINF:-1 tvg-name="漢天衛視" group-title="53.中国·其他",漢天衛視
 http://38.64.72.148:80/hls/modn/list/4025/playlist.m3u8
 #EXTINF:-1 tvg-name="漢天衛視" group-title="53.中国·其他",漢天衛視
-http://38.64.72.148:80/hls/modn/list/4025/chunklist1.m3u8
+http://38.64.72.148/hls/modn/list/4025/chunklist1.m3u8
 #EXTINF:-1 tvg-name="漢天衛視" group-title="53.中国·其他",漢天衛視
 http://38.64.72.148:80/hls/modn/list/4025/chunklist0.m3u8
 #EXTINF:-1 tvg-name="漢天衛視" group-title="53.中国·其他",漢天衛視
-http://38.64.72.148/hls/modn/list/4025/chunklist1.m3u8
+http://38.64.72.148/hls/modn/list/4025/chunklist0.m3u8
+#EXTINF:-1 tvg-name="漢天衛視" group-title="53.中国·其他",漢天衛視
+http://38.64.72.148:80/hls/modn/list/4025/chunklist1.m3u8
 #EXTINF:-1 tvg-name="汉天卫视" group-title="53.中国·其他",汉天卫视
 http://38.64.72.148/hls/modn/list/4025/playlist.m3u8
 #EXTINF:-1 tvg-name="鳯凰卫视中文" group-title="53.中国·其他",鳯凰卫视中文
@@ -18226,13 +18226,13 @@ http://38.75.136.137:98/gslb/dsdqbv/qjshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="频道" group-title="53.中国·其他",频道
 http://120.198.86.186:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山歌" group-title="53.中国·其他",山歌
-http://120.198.95.220:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 tvg-name="山歌" group-title="53.中国·其他",山歌
 http://120.196.235.42:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山歌" group-title="53.中国·其他",山歌
 http://120.198.95.220:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山歌" group-title="53.中国·其他",山歌
 http://120.196.235.42:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="山歌" group-title="53.中国·其他",山歌
+http://120.198.95.220:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-id="20000218" tvg-name="书画" group-title="53.中国·其他",书画
 http://183.11.239.36:808/hls/33/index.m3u8
 #EXTINF:-1 tvg-name="肃宁" group-title="53.中国·其他",肃宁
@@ -18272,11 +18272,11 @@ http://120.198.84.146:9901/tsfile/live/1096_1.m3u8?key=txiptv&playlive=1&authid=
 #EXTINF:-1 tvg-name="動物星球" group-title="53.中国·其他",動物星球
 http://50.7.38.210:8072/animalplanet_twn/playlist.m3u8
 #EXTINF:-1 tvg-name="都市青春" group-title="53.中国·其他",都市青春
+http://gxlive.snrtv.com/sx2-SD.m3u8
+#EXTINF:-1 tvg-name="都市青春" group-title="53.中国·其他",都市青春
 http://222.90.21.30:9901/hls/70/index.m3u8#http://gxlive.snrtv.com/sx2-SD.m3u8
 #EXTINF:-1 tvg-name="都市青春" group-title="53.中国·其他",都市青春
 http://222.90.21.30:9901/hls/70/index.m3u8
-#EXTINF:-1 tvg-name="都市青春" group-title="53.中国·其他",都市青春
-http://gxlive.snrtv.com/sx2-SD.m3u8
 #EXTINF:-1 tvg-name="鼓楼广场" group-title="53.中国·其他",鼓楼广场
 https://nklive2.nbs.cn/hls/82df63bc-e231-4b84-a277-30f603dd44ca/index.m3u8
 #EXTINF:-1 tvg-name="华语环球" group-title="53.中国·其他",华语环球
@@ -18296,15 +18296,15 @@ http://1.94.31.214/php/qilu.php?id=qdls
 #EXTINF:-1 tvg-id="乐游" tvg-name="乐游高清" group-title="53.中国·其他",乐游高清
 http://113.26.251.182:8009/hls/85/index.m3u8
 #EXTINF:-1 tvg-id="乐游" tvg-name="乐游HD" group-title="53.中国·其他",乐游HD
-http://107.150.60.122/live/qjshd.m3u8
-#EXTINF:-1 tvg-id="乐游" tvg-name="乐游HD" group-title="53.中国·其他",乐游HD
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qjshd
+#EXTINF:-1 tvg-id="乐游" tvg-name="乐游HD" group-title="53.中国·其他",乐游HD
+http://107.150.60.122/live/qjshd.m3u8
 #EXTINF:-1 tvg-name="龙祥時代" group-title="53.中国·其他",龙祥時代
 http://50.7.38.210:8072/lungxiangtime_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=1cfeb881ed32c38b1f8b01977b0103d2
 #EXTINF:-1 tvg-name="千禧经典" group-title="53.中国·其他",千禧经典
-http://cdn5.163189.xyz/163189/tvbc
-#EXTINF:-1 tvg-name="千禧经典" group-title="53.中国·其他",千禧经典
 https://cdn3.indevs.in/stream/live/tvbc/
+#EXTINF:-1 tvg-name="千禧经典" group-title="53.中国·其他",千禧经典
+http://cdn5.163189.xyz/163189/tvbc
 #EXTINF:-1 tvg-name="秦腔频道" group-title="53.中国·其他",秦腔频道
 http://222.90.21.30:9901/hls/51/index.m3u8
 #EXTINF:-1 tvg-name="秦腔频道" group-title="53.中国·其他",秦腔频道
@@ -18318,17 +18318,17 @@ http://120.76.248.139/live/bfgd/4200000180.m3u8
 #EXTINF:-1 tvg-name="四大名著" group-title="53.中国·其他",四大名著
 https://lvbdcdncmn.inter.71edge.com/tslive/l1/c52_lb_568_300_t10/JuZaYFfgAtgzeXENAS1zAE098-EGizvi9nPyECctaYL6rieOqt7Q1KcZ4FGU4o3UUwpf5CbV_nUsDbQg6NsUgbaKgmctqIUwA_QC1rbrgBQxdxXRLPaFs_72-dTZ9RfNKlNk-q4ijiT_NDcjcHKt9xDb1Eqjc_SZlsuONXiTyrN7Pf0NpHYoo8TtkhTnxhUA1rZTDlGr_OhabLQs7kUhuQmWsru0TSRbLz5HGJh_c3Dyx5K_G39iq69d-esVm-DuOSYw2HZW5BZdIPhr87zSBI2nAkwdKUaqY00Hzz-AXgJ6-Cx--ZL-3uMHEMgiE9SUmFSErHMOhGX8s8ogQkI3lg/11e4badc79479921d33b383ae671d68fc/c52_lb_568_300_t10.m3u8?key=0baa5db205ac0d296684015f97ee400bf&dis_t=1752408227&uuid=6f1d53dc-6873a0a3-45b&qdpv=3&qd_bid=1&qd_sft=0&pv=0.1&cpt=0
 #EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" group-title="53.中国·其他",四海钓鱼
-http://120.76.248.139/live/bfgd/4200000229.m3u8
+http://192.151.150.154/live/shdy.m3u8
 #EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" group-title="53.中国·其他",四海钓鱼
 http://173.208.212.130:8181/720p/shdy.m3u8
 #EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" group-title="53.中国·其他",四海钓鱼
-http://192.151.150.154/live/shdy.m3u8
+http://120.76.248.139/live/bfgd/4200000229.m3u8$LR•IPV4
 #EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" group-title="53.中国·其他",四海钓鱼
 http://198.204.228.26/live/shdy.m3u8
 #EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" group-title="53.中国·其他",四海钓鱼
-http://120.76.248.139/live/bfgd/4200000229.m3u8$LR•IPV4
-#EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" group-title="53.中国·其他",四海钓鱼
 http://38.75.136.137:98/gslb/dsdqpub/shdy.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" group-title="53.中国·其他",四海钓鱼
+http://120.76.248.139/live/bfgd/4200000229.m3u8
 #EXTINF:-1 tvg-name="随心看3" group-title="53.中国·其他",随心看3
 http://live.enai1.cn/playlist/844.m3u8
 #EXTINF:-1 tvg-name="天籁古典" group-title="53.中国·其他",天籁古典
@@ -18336,49 +18336,49 @@ http://stream3.hndt.com/now/MdOpB4zP/playlist.m3u8
 #EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
 https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=9af69d1cbd421de928e242ca668b7ffa&wsTime=1795025072
 #EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
-https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=15a15da640d4930fdc957f4aa3a131a5&wsTime=1798002242
-#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
-http://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=c93379d0c53d05aae4eac310c16a47e8&wsTime=1797487465
-#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
-https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=0ace7b7dccf3aae468e37a0df33de2bd&wsTime=1798052597
-#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
 https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=e0a31d7f5728668ec7bda05a97b6e1f3&wsTime=1795111422
 #EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
-https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=a68a41c7d4c586af405f51975cbe38aa&wsTime=1798131874
-#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
-https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=ca2a89d9b6d9b0343e248cd1f38f7a26&wsTime=1798081409
-#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
-https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=e9a94e2026946c38746db32b5f6771d4&wsTime=1797491075
-#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
-https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=8b027386c2bf099a4519df45151af3b9&wsTime=1796029423
-#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
-https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=0e762ff2791f56c69c1d7c07d79da5db&wsTime=1798214655
-#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
-https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=4c32144cf3262e09091f25593e275ba8&wsTime=1796162644
-#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
-https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=cf0ccae24014d4ca0036baeba251fe0b&wsTime=1797354280
-#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
-https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=87c5daf4f4c3a09fb4e4cce0843d4a1c&wsTime=1770400669
-#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
-https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=321497df3fdc17dd6d6ce1a20d8f1298&wsTime=1798009468
-#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
-https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=aac9f6cfe4090d30e10ac64a85410bf6&wsTime=1797552267
-#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
-https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=6922e4aa61479359bf7dcda431f5cf5a&wsTime=1791193106
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=15a15da640d4930fdc957f4aa3a131a5&wsTime=1798002242
 #EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
 https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=0dc28277c5260bf08de2004bb44b6aa2&wsTime=1796900633
 #EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=0ace7b7dccf3aae468e37a0df33de2bd&wsTime=1798052597
+#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
 http://39.165.39.49:85/tsfile/live/1119_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=6922e4aa61479359bf7dcda431f5cf5a&wsTime=1791193106
 #EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
 https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=c3d828c24900e556e7d56450e202348f&wsTime=1795118601
 #EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=4c32144cf3262e09091f25593e275ba8&wsTime=1796162644
+#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=eca55f5b9ace5aa4610261d5aac7eae9&wsTime=1797854621
+#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
+http://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=c93379d0c53d05aae4eac310c16a47e8&wsTime=1797487465
+#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
 https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=6632d2bd5426d64ef1fa64f0a585b8fd&wsTime=1795032201
+#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=87c5daf4f4c3a09fb4e4cce0843d4a1c&wsTime=1770400669
+#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=a68a41c7d4c586af405f51975cbe38aa&wsTime=1798131874
+#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=0e762ff2791f56c69c1d7c07d79da5db&wsTime=1798214655
+#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=aac9f6cfe4090d30e10ac64a85410bf6&wsTime=1797552267
+#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=321497df3fdc17dd6d6ce1a20d8f1298&wsTime=1798009468
+#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=e9a94e2026946c38746db32b5f6771d4&wsTime=1797491075
+#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=cf0ccae24014d4ca0036baeba251fe0b&wsTime=1797354280
 #EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
 https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=717c5b1f695705a842b842d3aa385e6e&wsTime=1798124657
 #EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
 https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=52763a9f2466591a303ea8d5ea3fa883&wsTime=1798138993
 #EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
-https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=eca55f5b9ace5aa4610261d5aac7eae9&wsTime=1797854621
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=8b027386c2bf099a4519df45151af3b9&wsTime=1796029423
+#EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=ca2a89d9b6d9b0343e248cd1f38f7a26&wsTime=1798081409
 #EXTINF:-1 tvg-name="武搏世界" group-title="53.中国·其他",武搏世界
 http://8.138.7.223/so/tool/live/20261205082241_00027.m3u8
 #EXTINF:-1 tvg-name="舞迷心窍" group-title="53.中国·其他",舞迷心窍
@@ -18396,31 +18396,31 @@ http://50.7.38.210:8072/asiatravel_twn/playlist.m3u8
 #EXTINF:-1 tvg-name="亚洲热歌" group-title="53.中国·其他",亚洲热歌
 https://live.ximalaya.com/radio-first-page-app/live/1908/64.m3u8?transcode=ts
 #EXTINF:-1 tvg-id="482" tvg-name="亚洲新闻" group-title="53.中国·其他",亚洲新闻
-http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
-#EXTINF:-1 tvg-id="482" tvg-name="亚洲新闻" group-title="53.中国·其他",亚洲新闻
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_3.m3u8
+#EXTINF:-1 tvg-id="482" tvg-name="亚洲新闻" group-title="53.中国·其他",亚洲新闻
+http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
+#EXTINF:-1 tvg-name="有线新闻" group-title="53.中国·其他",有线新闻
+http://cm61-10-2-140.hkcable.com.hk/live_freedirect/freehd209_h.live/chunklist_w135209556.m3u8
+#EXTINF:-1 tvg-name="有线新闻" group-title="53.中国·其他",有线新闻
+http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u
+#EXTINF:-1 tvg-name="有线新闻" group-title="53.中国·其他",有线新闻
+http://cm61-10-2-143.hkcable.com.hk/live_freedirect/hd110_h.live/playlist.m3u8
 #EXTINF:-1 tvg-name="有线新闻" group-title="53.中国·其他",有线新闻
 http://61.10.2.141:80/live_freedirect/freehd209_h.live/chunklist.m3u8
 #EXTINF:-1 tvg-name="有线新闻" group-title="53.中国·其他",有线新闻
-http://61.10.2.140/live_freedirect/freehd209_h.live/playlist.m3u8
-#EXTINF:-1 tvg-name="有线新闻" group-title="53.中国·其他",有线新闻
 http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u8
-#EXTINF:-1 tvg-name="有线新闻" group-title="53.中国·其他",有线新闻
-http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u
 #EXTINF:-1 tvg-name="有线新闻" group-title="53.中国·其他",有线新闻
 http://cm61-10-2-143.hkcable.com.hk/live_freedirect/freehd209_h.live/chunklist_w1949275579.m3u8
 #EXTINF:-1 tvg-name="有线新闻" group-title="53.中国·其他",有线新闻
 http://61.10.2.140:80/live_freedirect/freehd209_h.live/chunklist_w135209556.m3u8
 #EXTINF:-1 tvg-name="有线新闻" group-title="53.中国·其他",有线新闻
-http://cm61-10-2-143.hkcable.com.hk/live_freedirect/hd110_h.live/playlist.m3u8
-#EXTINF:-1 tvg-name="有线新闻" group-title="53.中国·其他",有线新闻
-http://cm61-10-2-140.hkcable.com.hk/live_freedirect/freehd209_h.live/chunklist_w135209556.m3u8
+http://61.10.2.140/live_freedirect/freehd209_h.live/playlist.m3u8
 #EXTINF:-1 tvg-name="长江大桥" group-title="53.中国·其他",长江大桥
 https://nklive2.nbs.cn/hls/292e69b9-9ca1-4908-bba0-32438dd7c464/index.m3u8
 #EXTINF:-1 tvg-name="长影频道" group-title="53.中国·其他",长影频道
-http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8
-#EXTINF:-1 tvg-name="长影频道" group-title="53.中国·其他",长影频道
 http://61.138.128.226:29901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="长影频道" group-title="53.中国·其他",长影频道
+http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8
 #EXTINF:-1 tvg-id="349" tvg-name="中国交通" group-title="53.中国·其他",中国交通
 http://183.11.239.36:808/hls/172/index.m3u8
 #EXTINF:-1 tvg-name="拆弹专家2" group-title="53.中国·其他",拆弹专家2
@@ -18436,9 +18436,9 @@ http://1.94.31.214/php/qilu.php?id=jnjrtv
 #EXTINF:-1 tvg-name="日本购物3" group-title="53.中国·其他",日本购物3
 http://stream1.shopch.jp/HLS/out3/prog_index.m3u8
 #EXTINF:-1 tvg-name="上街电视台" group-title="53.中国·其他",上街电视台
-http://live.dxhmt.cn:9081/tv/10106-1.m3u8
-#EXTINF:-1 tvg-name="上街电视台" group-title="53.中国·其他",上街电视台
 http://tvpull.dxhmt.cn:9081/tv/10106-1.m3u8
+#EXTINF:-1 tvg-name="上街电视台" group-title="53.中国·其他",上街电视台
+http://live.dxhmt.cn:9081/tv/10106-1.m3u8
 #EXTINF:-1 tvg-name="先锋898" group-title="53.中国·其他",先锋898
 https://livepull-tcyzb.sztv.com.cn/live/898video.m3u8
 #EXTINF:-1 tvg-name="摇滚天空台" group-title="53.中国·其他",摇滚天空台
@@ -18479,14 +18479,16 @@ https://cdn.jsdelivr.net/gh/Kimentanm/aptv@master/m3u/iptv.m3u
 http://mg.hmysapp.cn:177/gdtv.php?id=99
 #EXTINF:-1 tvg-name="YBTV-1" group-title="53.中国·其他",YBTV-1
 https://srs.iybtv.cn/video/YBTV11/index.m3u8
+#EXTINF:-1 tvg-name="YBTV-2" group-title="53.中国·其他",YBTV-2
+https://srs.iybtv.cn/video/YBTV21/index.m3u8
 #EXTINF:-1 tvg-name="俄·IGITV" group-title="53.中国·其他",俄·IGITV
 http://hls-igi.cdnvideo.ru/igi/igi_hq/tracks-v1a1/mono.ts.m3u8?hls_proxy_host=06356f05f0a86f5bff53697210849f42
 #EXTINF:-1 tvg-name="和美乡途轮播台" group-title="53.中国·其他",和美乡途轮播台
 http://8.137.212.122:12345/713591450
 #EXTINF:-1 tvg-name="日本|购物频道" group-title="53.中国·其他",日本|购物频道
-http://stream1.shopch.jp/HLS/out3/prog_index.m3u8#http://stream1.shopch.jp/HLS/out4/prog_index.m3u8
-#EXTINF:-1 tvg-name="日本|购物频道" group-title="53.中国·其他",日本|购物频道
 http://stream1.shopch.jp/HLS/out1/prog_index.m3u8#http://stream1.shopch.jp/HLS/out2/prog_index.m3u8
+#EXTINF:-1 tvg-name="日本|购物频道" group-title="53.中国·其他",日本|购物频道
+http://stream1.shopch.jp/HLS/out3/prog_index.m3u8#http://stream1.shopch.jp/HLS/out4/prog_index.m3u8
 #EXTINF:-1 tvg-name="天籁之音-国风" group-title="53.中国·其他",天籁之音-国风
 http://play-radio-stream3.hndt.com/now/UzPxbRaT/playlist.m3u8
 #EXTINF:-1 tvg-name="战争大片不间断" group-title="53.中国·其他",战争大片不间断
@@ -18500,13 +18502,13 @@ http://50.7.38.210:8072/eyetvxiju_twn/playlist.m3u8
 #EXTINF:-1 tvg-name="GTU游戏竟技" group-title="53.中国·其他",GTU游戏竟技
 http://120.198.84.146:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="433" tvg-name="IHOT爱院线" group-title="53.中国·其他",IHOT爱院线
-http://198.204.228.26/live/ihotayx.m3u8
-#EXTINF:-1 tvg-id="433" tvg-name="IHOT爱院线" group-title="53.中国·其他",IHOT爱院线
 http://192.151.150.154/live/ihotayx.m3u8
 #EXTINF:-1 tvg-id="433" tvg-name="IHOT爱院线" group-title="53.中国·其他",IHOT爱院线
 http://107.150.60.122/live/ihotayx.m3u8
 #EXTINF:-1 tvg-id="433" tvg-name="IHOT爱院线" group-title="53.中国·其他",IHOT爱院线
 http://38.75.136.137:98/gslb/dsdqpub/ihotayx.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="433" tvg-name="IHOT爱院线" group-title="53.中国·其他",IHOT爱院线
+http://198.204.228.26/live/ihotayx.m3u8
 #EXTINF:-1 tvg-name="2024年春节档" group-title="53.中国·其他",2024年春节档
 https://lvbdcdncmn.inter.71edge.com/tslive/l1/c51_lb_1018_300_t10/FVCO_jz_IvuxsWIbLCEvdstzbdQ5JLXxRlDL_J0vn0ZfgVYlA8ZxkNsXDoN4tEEtdVVarW6sgCF_YG8SB_oH0KY1zskp9-1iKJVEaWYyfIcsLVb4uKAdavgO_OSZkELLKJjUkk8t-S2ZKMnCiMEnykukS-GLvkY3RPIYLqhh_sgtY8UdWfdJc3EC9bm2mWz6FtFwc60bdNNWJi8gc-IP6buv-YaAeEN1nX9gHHHlH-fHifCyKKz5ppVfKts6RkTExgx82j5eLn6Mhz1s-bWGltEsWZfVmO_fakc0UlGwpKI9Sib9yjNKUMrfspPL8C80AuU4zeRqbSgkzjAcoovjnw/19eafbac982c8ac667d9bbc7c395db940/c51_lb_1018_300_t10.m3u8?key=0baa5db205ac0d296d2a304d3de433222&dis_t=1752408161&uuid=6f1d53dc-6873a061-45a&qdpv=3&qd_bid=1&qd_sft=0&pv=0.1&cpt=0
 #EXTINF:-1 tvg-name="黄花城水长城02" group-title="53.中国·其他",黄花城水长城02
@@ -18523,10 +18525,26 @@ http://110.185.237.164:8888/hls/30/index.m3u8
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
 #EXTINF:-1 tvg-name="CC V-7国防军事" group-title="53.中国·其他",CC V-7国防军事
 http://47.97.252.137:8088/tvlive/cctv7hd.m3u8?node=4
+#EXTINF:-1 tvg-name="CHANNEL[V]" group-title="53.中国·其他",CHANNEL[V]
+https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036$LR•IPV4•388『线路182』
 #EXTINF:-1 tvg-name="観るたび (FAST)" group-title="53.中国·其他",観るたび (FAST)
 https://livetv.fastv.jp/channel_assembly/6960965C64B80F2C027D/master.m3u8
 #EXTINF:-1 tvg-name="CC V-17农业农村" group-title="53.中国·其他",CC V-17农业农村
 http://47.97.252.137:8088/daili/cctv17hd.m3u8?line=2
+#EXTINF:-1 tvg-name="Unknown_1650" group-title="53.中国·其他",Unknown_1650
+http://lzlive.vojs.cn/EWpb5Ov/92/live.m3u8
+#EXTINF:-1 tvg-name="Unknown_1651" group-title="53.中国·其他",Unknown_1651
+http://lzlive.vojs.cn/rWjyus9/92/live.m3u8
+#EXTINF:-1 tvg-name="Unknown_1652" group-title="53.中国·其他",Unknown_1652
+http://lzlive.vojs.cn/pL6NkZo/92/live.m3u8
+#EXTINF:-1 tvg-name="Unknown_1656" group-title="53.中国·其他",Unknown_1656
+http://lzlive.vojs.cn/caijing/92/live.m3u8
+#EXTINF:-1 tvg-name="Unknown_1658" group-title="53.中国·其他",Unknown_1658
+http://lzlive.vojs.cn/jAmO6Ng/92/live.m3u8
+#EXTINF:-1 tvg-name="Unknown_1740" group-title="53.中国·其他",Unknown_1740
+http://stream3.xiancity.cn/1/sd/live.m3u8
+#EXTINF:-1 tvg-name="Unknown_1743" group-title="53.中国·其他",Unknown_1743
+http://stream3.xiancity.cn/4/sd/live.m3u8
 #EXTINF:-1 tvg-name="阿玛林电视台 (576p)" group-title="53.中国·其他",阿玛林电视台 (576p)
 https://live-us1.thaimomo.com/live-as/chamarin-2/playlist.m3u8
 #EXTINF:-1 tvg-name="妖琴歧-格尔黛好美！抽我！" group-title="53.中国·其他",妖琴歧-格尔黛好美！抽我！
@@ -18535,6 +18553,8 @@ https://astar.cc.cd/bilibili/1749932343
 http://50.7.38.210:8072/Qiyi/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-name="RT News（英语国际）" group-title="53.中国·其他",RT News（英语国际）
 https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
+#EXTINF:-1 tvg-name="China Plus Radio" group-title="53.中国·其他",China Plus Radio
+https://sk.cri.cn/am846.m3u8
 #EXTINF:-1 tvg-name="Xizang TV Chinese" group-title="53.中国·其他",Xizang TV Chinese
 https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 #EXTINF:-1 tvg-name="Xizang TV Tibetan" group-title="53.中国·其他",Xizang TV Tibetan
@@ -18542,9 +18562,9 @@ https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 #EXTINF:-1 tvg-name="轩神UvU-洲回，跑会刀看看环境咋样" group-title="53.中国·其他",轩神UvU-洲回，跑会刀看看环境咋样
 https://astar.cc.cd/bilibili/3542841
 #EXTINF:-1 tvg-name="Tonghua TV (1080p)" group-title="53.中国·其他",Tonghua TV (1080p)
-http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
-#EXTINF:-1 tvg-name="Tonghua TV (1080p)" group-title="53.中国·其他",Tonghua TV (1080p)
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
+#EXTINF:-1 tvg-name="Tonghua TV (1080p)" group-title="53.中国·其他",Tonghua TV (1080p)
+http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
 #EXTINF:-1 tvg-name="ChangshaNewsChannel" group-title="53.中国·其他",ChangshaNewsChannel
 https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
 #EXTINF:-1 tvg-name="7台·利纳雷斯 (7TV Linares)" group-title="53.中国·其他",7台·利纳雷斯 (7TV Linares)
@@ -18596,9 +18616,9 @@ https://vip.ffzy-play.com/20221018/1953_2d6ba500/index.m3u8
 #EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" group-title="53.中国·其他",四海钓鱼
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=shdy
 #EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" group-title="53.中国·其他",四海钓鱼
-http://107.150.60.122/live/shdy.m3u8
-#EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" group-title="53.中国·其他",四海钓鱼
 http://38.75.136.137:98/gslb/dsdqbv/shdy.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="四海钓鱼" tvg-name="四海钓鱼" group-title="53.中国·其他",四海钓鱼
+http://107.150.60.122/live/shdy.m3u8
 #EXTINF:-1 tvg-id="258433139" tvg-name="文物宝库" group-title="53.中国·其他",文物宝库
 https://tv1288.xyz/hntv.php?id=wwbk
 #EXTINF:-1 tvg-name="我叫杨坤" group-title="53.中国·其他",我叫杨坤
@@ -18606,9 +18626,9 @@ https://live.yang-1989.eu.org/bilibili/25306496
 #EXTINF:-1 tvg-name="无聊看鱼" group-title="53.中国·其他",无聊看鱼
 https://lunbo.ottiptv.cc/bilibili/27765237
 #EXTINF:-1 tvg-name="有线新闻" group-title="53.中国·其他",有线新闻
-http://61.10.2.140/live_freedirect/opentvhd002_h.live/playlist.m3u8
-#EXTINF:-1 tvg-name="有线新闻" group-title="53.中国·其他",有线新闻
 http://61.10.2.141/live_freedirect/hd110_h.live/playlist.m3u8
+#EXTINF:-1 tvg-name="有线新闻" group-title="53.中国·其他",有线新闻
+http://61.10.2.140/live_freedirect/opentvhd002_h.live/playlist.m3u8
 #EXTINF:-1 tvg-name="宇宙大福" group-title="53.中国·其他",宇宙大福
 https://live.yang-1989.eu.org/bilibili/27791712
 #EXTINF:-1 tvg-name="白噪音助眠" group-title="53.中国·其他",白噪音助眠
@@ -18652,9 +18672,9 @@ https://hami.gxdx.org/hami/1981.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
 #EXTINF:-1 tvg-name="IHO 爱院线" group-title="53.中国·其他",IHO 爱院线
 http://173.208.212.130:8181/1080p/ihotayx.m3u8
 #EXTINF:-1 tvg-id="433" tvg-name="IHOT爱院线" group-title="53.中国·其他",IHOT爱院线
-http://38.75.136.137:98/gslb/dsdqbv/ihotayx.m3u8?auth=test20251009
-#EXTINF:-1 tvg-id="433" tvg-name="IHOT爱院线" group-title="53.中国·其他",IHOT爱院线
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ihotayx
+#EXTINF:-1 tvg-id="433" tvg-name="IHOT爱院线" group-title="53.中国·其他",IHOT爱院线
+http://38.75.136.137:98/gslb/dsdqbv/ihotayx.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="「SG」亚洲新闻" group-title="53.中国·其他",「SG」亚洲新闻
 http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd
 #EXTINF:-1 tvg-name="小白兔sn-好好" group-title="53.中国·其他",小白兔sn-好好
@@ -18765,6 +18785,8 @@ https://astar.cc.cd/bilibili/1918792510
 https://streaming004.gestec-video.com/hls/7TVSANFERNANDO.m3u8
 #EXTINF:-1 tvg-name="Charoen Cable 37 电视 (1080p) (Charoen Cable 37 TV)" group-title="53.中国·其他",Charoen Cable 37 电视 (1080p) (Charoen Cable 37 TV)
 http://www5.cabletv.co.th/StreamToCTV/cablechannel/playlist.m3u8
+#EXTINF:-1 tvg-name="" group-title="53.中国·其他",
+http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=
 #EXTINF:-1 tvg-name="星河" group-title="53.中国·其他",星河
 http://49.234.31.101:7033/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="五马渡" group-title="53.中国·其他",五马渡
@@ -20109,3 +20131,111 @@ https://nklive1.nbs.cn/hls/3c38d3ba-ee74-4b93-933c-da8e1e5418fa/index.m3u8
 http://live.xmcdn.com:80/live/1005/64.m3u8
 #EXTINF:-1 tvg-name="FM.93.6 天籁之音" group-title="58.中国·广播电台",FM.93.6 天籁之音
 http://stream.hndt.com/live/gudian/playlist.m3u8
+#EXTINF:-1 tvg-name="Gay" group-title="59.成人内容",Gay
+http://play.iptvxxx.net/gay.m3u8
+#EXTINF:-1 tvg-name="Gay" group-title="59.成人内容",Gay
+http://cdn.adultiptv.net/gay.m3u8
+#EXTINF:-1 tvg-name="POV" group-title="59.成人内容",POV
+http://cdn.adultiptv.net/pov.m3u8
+#EXTINF:-1 tvg-name="POV" group-title="59.成人内容",POV
+http://live.adultiptv.net/pov.m3u8
+#EXTINF:-1 tvg-name="POV" group-title="59.成人内容",POV
+http://play.iptvxxx.net/pov.m3u8
+#EXTINF:-1 tvg-name="Anal" group-title="59.成人内容",Anal
+http://cdn.adultiptv.net/anal.m3u8
+#EXTINF:-1 tvg-name="Anal" group-title="59.成人内容",Anal
+http://play.iptvxxx.net/anal.m3u8
+#EXTINF:-1 tvg-name="MILF" group-title="59.成人内容",MILF
+http://cdn.adultiptv.net/milf.m3u8
+#EXTINF:-1 tvg-name="Milf" group-title="59.成人内容",Milf
+http://play.iptvxxx.net/milf.m3u8
+#EXTINF:-1 tvg-name="Teen" group-title="59.成人内容",Teen
+http://cdn.adultiptv.net/teen.m3u8
+#EXTINF:-1 tvg-name="Rough" group-title="59.成人内容",Rough
+http://live.adultiptv.net/rough.m3u8
+#EXTINF:-1 tvg-name="Rough" group-title="59.成人内容",Rough
+http://play.iptvxxx.net/rough.m3u8
+#EXTINF:-1 tvg-name="Blonde" group-title="59.成人内容",Blonde
+http://cdn.adultiptv.net/blonde.m3u8?streamType=livеhls
+#EXTINF:-1 tvg-name="Fetish" group-title="59.成人内容",Fetish
+http://play.iptvxxx.net/fetish.m3u8
+#EXTINF:-1 tvg-name="Fetish" group-title="59.成人内容",Fetish
+http://cdn.adultiptv.net/fetish.m3u8
+#EXTINF:-1 tvg-name="BigDick" group-title="59.成人内容",BigDick
+http://cdn.adultiptv.net/bigdick.m3u8
+#EXTINF:-1 tvg-name="BigTits" group-title="59.成人内容",BigTits
+http://cdn.adultiptv.net/bigtits.m3u8
+#EXTINF:-1 tvg-name="Blowjob" group-title="59.成人内容",Blowjob
+http://play.iptvxxx.net/blowjob.m3u8
+#EXTINF:-1 tvg-name="Blowjob" group-title="59.成人内容",Blowjob
+http://cdn.adultiptv.net/blowjob.m3u8
+#EXTINF:-1 tvg-name="Blowjob" group-title="59.成人内容",Blowjob
+http://live.adultiptv.net/blowjob.m3u8
+#EXTINF:-1 tvg-name="Cuckold" group-title="59.成人内容",Cuckold
+http://cdn.adultiptv.net/cuckold.m3u8
+#EXTINF:-1 tvg-name="Cuckold" group-title="59.成人内容",Cuckold
+http://play.iptvxxx.net/cuckold.m3u8
+#EXTINF:-1 tvg-name="Cuckold" group-title="59.成人内容",Cuckold
+http://live.adultiptv.net/cuckold.m3u8
+#EXTINF:-1 tvg-name="Lesbian" group-title="59.成人内容",Lesbian
+http://live.adultiptv.net/lesbian.m3u8
+#EXTINF:-1 tvg-name="Lesbian" group-title="59.成人内容",Lesbian
+http://cdn.adultiptv.net/lesbian.m3u8
+#EXTINF:-1 tvg-name="Lesbian" group-title="59.成人内容",Lesbian
+http://play.iptvxxx.net/lesbian.m3u8
+#EXTINF:-1 tvg-name="Big Dick" group-title="59.成人内容",Big Dick
+http://play.iptvxxx.net/bigdick.m3u8
+#EXTINF:-1 tvg-name="Big Tits" group-title="59.成人内容",Big Tits
+http://play.iptvxxx.net/bigtits.m3u8
+#EXTINF:-1 tvg-name="Brunette" group-title="59.成人内容",Brunette
+http://cdn.adultiptv.net/brunette.m3u8
+#EXTINF:-1 tvg-name="Brunette" group-title="59.成人内容",Brunette
+http://play.iptvxxx.net/brunette.m3u8
+#EXTINF:-1 tvg-name="Gangbang" group-title="59.成人内容",Gangbang
+http://cdn.adultiptv.net/gangbang.m3u8
+#EXTINF:-1 tvg-name="Hardcore" group-title="59.成人内容",Hardcore
+http://play.iptvxxx.net/hardcore.m3u8
+#EXTINF:-1 tvg-name="HardCore" group-title="59.成人内容",HardCore
+http://cdn.adultiptv.net/hardcore.m3u8
+#EXTINF:-1 tvg-name="LiveCams" group-title="59.成人内容",LiveCams
+http://cdn.adultiptv.net/livecams.m3u8
+#EXTINF:-1 tvg-name="Pornstar" group-title="59.成人内容",Pornstar
+http://cdn.adultiptv.net/pornstar.m3u8
+#EXTINF:-1 tvg-name="Pornstar" group-title="59.成人内容",Pornstar
+http://play.iptvxxx.net/pornstar.m3u8
+#EXTINF:-1 tvg-name="Live Cams" group-title="59.成人内容",Live Cams
+http://play.iptvxxx.net/livecams.m3u8
+#EXTINF:-1 tvg-name="Threesome" group-title="59.成人内容",Threesome
+http://cdn.adultiptv.net/threesome.m3u8
+#EXTINF:-1 tvg-name="Threesome" group-title="59.成人内容",Threesome
+http://live.adultiptv.net/threesome.m3u8
+#EXTINF:-1 tvg-name="Threesome" group-title="59.成人内容",Threesome
+http://play.iptvxxx.net/threesome.m3u8
+#EXTINF:-1 tvg-name="Compilation" group-title="59.成人内容",Compilation
+http://cdn.adultiptv.net/compilation.m3u8
+#EXTINF:-1 tvg-name="Compilation" group-title="59.成人内容",Compilation
+http://play.iptvxxx.net/compilation.m3u8
+#EXTINF:-1 tvg-name="Gay" group-title="59.成人内容",Gay
+http://live.adultiptv.net/gay.m3u8
+#EXTINF:-1 tvg-name="Rough" group-title="59.成人内容",Rough
+http://cdn.adultiptv.net/rough.m3u8
+#EXTINF:-1 tvg-name="BigAss" group-title="59.成人内容",BigAss
+http://cdn.adultiptv.net/bigass.m3u8
+#EXTINF:-1 tvg-name="Blonde" group-title="59.成人内容",Blonde
+http://cdn.adultiptv.net/blonde.m3u8
+#EXTINF:-1 tvg-name="Big Ass" group-title="59.成人内容",Big Ass
+http://play.iptvxxx.net/bigass.m3u8
+#EXTINF:-1 tvg-name="Gangbang" group-title="59.成人内容",Gangbang
+http://play.iptvxxx.net/gangbang.m3u8
+#EXTINF:-1 tvg-name="Hardcore" group-title="59.成人内容",Hardcore
+http://live.adultiptv.net/hardcore.m3u8
+#EXTINF:-1 tvg-name="Interracial" group-title="59.成人内容",Interracial
+http://cdn.adultiptv.net/interracial.m3u8
+#EXTINF:-1 tvg-name="Interracial" group-title="59.成人内容",Interracial
+http://play.iptvxxx.net/interracial.m3u8
+#EXTINF:-1 tvg-name="Blonde" group-title="59.成人内容",Blonde
+http://play.iptvxxx.net/blonde.m3u8
+#EXTINF:-1 tvg-name="unnamed" group-title="59.成人内容",unnamed
+http://adultiptv.net/chs.m3u
+#EXTINF:-1 tvg-name="Gangbang" group-title="59.成人内容",Gangbang
+http://live.adultiptv.net/gangbang.m3u8
