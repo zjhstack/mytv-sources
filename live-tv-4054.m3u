@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
-# 央视卫视精选 4610
+# 全库 4610（第十七轮复检剔除 0）
 #EXTINF:-1 tvg-name="浙江卫视[1920*1080]" group-title="极速",浙江卫视[1920*1080]
 https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="极速",浙江卫视
@@ -6456,7 +6456,7 @@ http://27.129.145.110:4433/hls/28/index.m3u8
 http://198.204.228.26/live/snwshd.m3u8
 #EXTINF:-1 tvg-name="CCTV8" group-title="普通",CCTV8
 https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
-#EXTINF:-1 tvg-name="内蒙古卫视" group-title="普通",内蒙古卫视
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="极速",内蒙古卫视
 http://8.138.7.223/so/tool/live/20261205082241_00013.m3u8
 #EXTINF:-1 tvg-name="浙江卫视4K" group-title="普通",浙江卫视4K
 http://38.75.136.137:98/gslb/dsdqbv/zjws4k.m3u8?auth=test20251009
@@ -8228,9 +8228,9 @@ http://43.174.168.227/outlivecloud-cdn.ysp.cctv.cn/ysp/2024078403.m3u8
 http://8.138.7.223/so/tool/live/20261201111447_00003.m3u8
 #EXTINF:-1 tvg-name="CCTV-05咪咕" group-title="极速",CCTV-05咪咕
 http://hczn.x3322.net:9901/tsfile/live/0005_1.m3u8
-#EXTINF:-1 tvg-name="CCTV-05咪咕" group-title="普通",CCTV-05咪咕
-http://121.29.157.84:7788/641886683
 #EXTINF:-1 tvg-name="CCTV-05咪咕" group-title="极速",CCTV-05咪咕
+http://121.29.157.84:7788/641886683
+#EXTINF:-1 tvg-name="CCTV-05咪咕" group-title="普通",CCTV-05咪咕
 http://47.103.64.145:8014/641886683
 #EXTINF:-1 tvg-name="CCTV-5+咪咕" group-title="极速",CCTV-5+咪咕
 http://120.224.84.170:8085/hls/5/index.m3u8
@@ -8456,7 +8456,7 @@ http://45.186.106.147:8880/play/a06f/index.m3u8
 http://8.137.212.122:12345/609006487
 #EXTINF:-1 tvg-name="CGTN-西班牙语" group-title="极速",CGTN-西班牙语
 http://8.138.7.223/so/tool/live/20261104221027_00003.m3u8
-#EXTINF:-1 tvg-name="CGTN西语" group-title="慢速",CGTN西语
+#EXTINF:-1 tvg-name="CGTN西语" group-title="极速",CGTN西语
 https://0472.org/hls/cgtnx.m3u8
 #EXTINF:-1 tvg-name="CGTN西语" group-title="慢速",CGTN西语
 https://iptv.catvod.com/catvods/cgtnxby.m3u8?h=d9052f24b3a76470cdfb4e6936fa3db7&e=1829467027
@@ -8564,7 +8564,7 @@ http://113.90.154.189:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=
 http://120.198.86.251:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="安多卫视" group-title="极速",安多卫视
 http://39.108.121.82:7004/relay/qinghai-amdo.m3u8
-#EXTINF:-1 tvg-name="安多卫视" group-title="普通",安多卫视
+#EXTINF:-1 tvg-name="安多卫视" group-title="极速",安多卫视
 http://play.kankanlive.com/live/1711956137852982.m3u8
 #EXTINF:-1 tvg-name="澳门莲花卫视" group-title="极速",澳门莲花卫视
 https://37rgxrlbwv370sk6f1s.traesite.cn/lotus/live.m3u8
@@ -9168,7 +9168,7 @@ http://gd.109926.xyz:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8
 #EXTINF:-1 tvg-name="CGTN俄语" group-title="极速",CGTN俄语
 https://0472.org/hls/cgtne.m3u8
-#EXTINF:-1 tvg-name="CGTN法语" group-title="普通",CGTN法语
+#EXTINF:-1 tvg-name="CGTN法语" group-title="极速",CGTN法语
 https://0472.org/hls/cgtnf.m3u8
 #EXTINF:-1 tvg-name="东南卫视" group-title="极速",东南卫视
 http://112.92.129.95:9898/hls/101/index.m3u8
