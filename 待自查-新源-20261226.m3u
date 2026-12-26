@@ -1,0 +1,1214 @@
+#EXTM3U
+# 第十八轮新源待自查 2026-12-26 20:38，共 404 条（序列未推进/两次采样不稳），未入主库，由用户自行判定去留
+#EXTINF:-1 tvg-name="CCTV4 中文国际" group-title="待自查",CCTV4 中文国际
+# 死-不稳 | seq -1 to -1
+https://outlivecloud-cdn.ysp.cctv.cn/199E3849AA369A53C6F651121986F50B95E81D0A963FDE6ABA7105AC128BCCBF6BE9794195C863606E89DD86EA125A0D5CEB6EF6796997E37898D89DAB4D71387054071A98390663BA6644A5DB30DC7CA1F1E96386B81C0FD8A01B8BDF61F456303DF31FFB76F1667E3F5B2AF2932033A43CC4EA38DF22E60C1EA9FF0AAF17865330AE0197A26FD16CF83EC87333D188F0814BC7D177704CFAB698C12437D14A/2029797103.m3u8?from=player&svrtime=1798281890&pid=600001814&cdn=5401&revoi=D2382489C02D4F47DDB470B65C4A649B1E2BFAA52BF1841C2FA16B307176A1A0
+#EXTINF:-1 tvg-name="CCTV7 国防军事" group-title="待自查",CCTV7 国防军事
+# 死-不稳 | seq -1 to 1787636940
+https://outlivecloud-cdn.ysp.cctv.cn/4D2127D5095764F160C094F7B2A823AAED902DB1EC68B0E799F038A1DD505DBA3A181E28D2339C96EA5CF03E6CCF98D6B8CA6C8FC725587DCB7764DFA5E0EF83ECA1B93014EDDB024852385B4D07C2FDF8E45CD0516173B5D18F9423487290C0F123760EE6841DD6AEE79108F429D9FE88434CEFB67157CA4E01FFDDFC5F956EEAFDE6E3F2012622CA7A911FCDC57046CEC0B42D536C55D2548AB41EF368F26A/2024072003.m3u8?from=player&svrtime=1798281891&pid=600004092&cdn=5401&revoi=647DAD5E4F2F91B7BBB2A63D7922BDAD39F308A3F09C0E3A2B213C77956DBE85
+#EXTINF:-1 tvg-name="广西卫视" group-title="待自查",广西卫视
+# 死-不稳 | seq -1 to -1
+https://outlivecloud-cdn.ysp.cctv.cn/C2FB25256D2E11850479ABA5086E879F5856833696C601B65B25683E30B7E059039330F243D52C34BEFB90D09E4CB8F54B2DA3E3D5E0630E811DDDE8268DA0266FD10C4ADBFD4738E67F7DDBB9B461BBA9B24DB88B73E39C1D7069D1872BA015775BAC1E882C1CEFCE71CE38A640C4CAB8852A4597BB9A3F2B608DEF6781D6EA0AD3F172A6B7E012909BD5263BF85529FB78438556582263B22A833697BB50E1/2024060703.m3u8?from=player&svrtime=1798281898&pid=600002509&cdn=5401&revoi=1794EFFFCEF5E3C6FA86F8CF09CE9C2766A6C5307AE05090B85614837EB6F48F
+#EXTINF:-1 tvg-name="中国教育电视台1频道" group-title="待自查",中国教育电视台1频道
+# 死-不稳 | seq -1 to -1
+https://mobilelive-cnc-cdn.ysp.cctv.cn/ysp/A5F651EC2B1337927E8A77A0A6B4C7B2F65CBD2B23ED6F6EE113DD34DADF9E7003EBE9F3730046037C48A95120A081458C5499CF16F4AB878B309017C5925DAE4373F40051BD73277EC8B55A8858DCE8273C6B5527B989C3A91DFB7562C6808B191BAD08668F5C7B03609120E9D778D2851890BEDA5F8FA3E5AB757EE1376C2ADCD1F8710FEB6867BE3A77FA939250A3A60C195A9461A7F750A658DDBE4A1320/2022823801_fhd.m3u8?svrtime=1798281899&pid=600171827&m3u8_with_time_tag=2&cdn=5203&revoi=42465D7FA1C7E5EF0215D8DB3E7FF1A8B083EAAB0EADD1C7AD38A75A87B93FB2
+#EXTINF:-1 tvg-name="兵团卫视" group-title="待自查",兵团卫视
+# 死-不稳 | seq 1797969065 to -1
+https://mobilelive-cnc-cdn.ysp.cctv.cn/ysp/ACDCDEE02C664412B3F5F2947E7E692027E38CA5E9A5C2740B1FB0A06AAF2027B1FA403B8D4646CA291B9DFE4DCA57CD3503C1854CB593CBF312A88E82C4EB0CF92E58D46EE6404A8E2EE5BFEB6C183CBB6BAF9082BE953B92D1AC4FFFD88A13383AC36BF1EBA4B2DF1964083A2E40C8C708292F67FD914F65A09A6B9760E28EF60B6939AC543DB0C09715B0E61914E1A334BD9632AF22372B4E76AF7AD2BC01/2025990501_fhd.m3u8?svrtime=1798281902&pid=600193252&m3u8_with_time_tag=2&cdn=5203&revoi=FB7F96880EDBE36071392B00944E8C05C6D45EE09A201BB1CF4A4B47AF2FFEDE
+#EXTINF:-1 tvg-name="浙江遂昌" group-title="待自查",浙江遂昌
+# 可疑-序列未推进 | seq 321921449 to 321921449
+http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
+#EXTINF:-1 tvg-name="CNA 新加坡亚洲新闻台" group-title="待自查",CNA 新加坡亚洲新闻台
+# 死-不稳 | seq -1 to -1
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+#EXTINF:-1 tvg-name="CNA Originals 亚洲纪实" group-title="待自查",CNA Originals 亚洲纪实
+# 死-不稳 | seq -1 to -1
+https://amg01082-cna-amg01082c1-vidaa-gb-7580.playouts.now.amagi.tv/playlist480p.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS XTRA" group-title="待自查",beIN SPORTS XTRA
+# 死-不稳 | seq -1 to 1060687
+https://d9ssxzmclhfo4.cloudfront.net/bein_sports480p.m3u8
+#EXTINF:-1 tvg-name="余姚新闻" group-title="待自查",余姚新闻
+# 可疑-序列未推进 | seq 298054998 to 298054998
+http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
+#EXTINF:-1 tvg-name="少儿频道" group-title="待自查",少儿频道
+# 可疑-序列未推进 | seq 360257101 to 360257101
+http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
+#EXTINF:-1 tvg-name="庆元综合" group-title="待自查",庆元综合
+# 可疑-序列未推进 | seq 319838975 to 319838975
+http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8
+#EXTINF:-1 tvg-name="兰溪新闻" group-title="待自查",兰溪新闻
+# 可疑-序列未推进 | seq 377802086 to 377802086
+http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8
+#EXTINF:-1 tvg-name="新昌生活" group-title="待自查",新昌生活
+# 可疑-序列未推进 | seq 164057971 to 164057971
+http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
+#EXTINF:-1 tvg-name="文成综合" group-title="待自查",文成综合
+# 可疑-序列未推进 | seq 350756407 to 350756407
+http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8
+#EXTINF:-1 tvg-name="中国蓝新闻" group-title="待自查",中国蓝新闻
+# 可疑-序列未推进 | seq 188098763 to 188098763
+http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
+#EXTINF:-1 tvg-name="民生休闲" group-title="待自查",民生休闲
+# 可疑-序列未推进 | seq 287140053 to 287140053
+http://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8
+#EXTINF:-1 tvg-name="开化综合" group-title="待自查",开化综合
+# 可疑-序列未推进 | seq 314497780 to 314497780
+http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8
+#EXTINF:-1 tvg-name="新昌新闻" group-title="待自查",新昌新闻
+# 可疑-序列未推进 | seq 279124990 to 279124990
+http://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8
+#EXTINF:-1 tvg-name="教育科技" group-title="待自查",教育科技
+# 可疑-序列未推进 | seq 287140105 to 287140105
+http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8
+#EXTINF:-1 tvg-name="普陀电视" group-title="待自查",普陀电视
+# 可疑-序列未推进 | seq 299722022 to 299722022
+http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
+#EXTINF:-1 tvg-name="永嘉新闻" group-title="待自查",永嘉新闻
+# 可疑-序列未推进 | seq 277435057 to 277435057
+http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8
+#EXTINF:-1 tvg-name="武义新闻" group-title="待自查",武义新闻
+# 可疑-序列未推进 | seq 278881567 to 278881567
+http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8
+#EXTINF:-1 tvg-name="东阳生活" group-title="待自查",东阳生活
+# 可疑-序列未推进 | seq 297870759 to 297870759
+http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
+#EXTINF:-1 tvg-name="钱江都市" group-title="待自查",钱江都市
+# 可疑-序列未推进 | seq 287140063 to 287140063
+http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8
+#EXTINF:-1 tvg-name="经济生活" group-title="待自查",经济生活
+# 可疑-序列未推进 | seq 287140083 to 287140083
+http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8
+#EXTINF:-1 tvg-name="影视娱乐" group-title="待自查",影视娱乐
+# 死-不稳 | seq -1 to -1
+http://ali-m-l.cztv.com/channels/lantian/channel05/1080p.m3u8
+#EXTINF:-1 tvg-name="山西卫视" group-title="待自查",山西卫视
+# 死-不稳 | seq 15126446 to -1
+http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" group-title="待自查",浙江卫视
+# 可疑-序列未推进 | seq 287140012 to 287140012
+http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
+#EXTINF:-1 tvg-name="东方卫视" group-title="待自查",东方卫视
+# 可疑-序列未推进 | seq 3400129 to 3400129
+http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
+#EXTINF:-1 tvg-name="余杭未来E" group-title="待自查",余杭未来E
+# 可疑-序列未推进 | seq 320654569 to 320654569
+http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
+#EXTINF:-1 tvg-name="余姚姚江文化" group-title="待自查",余姚姚江文化
+# 可疑-序列未推进 | seq 249679148 to 249679148
+https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
+#EXTINF:-1 tvg-name="余杭综合" group-title="待自查",余杭综合
+# 可疑-序列未推进 | seq 315944682 to 315944682
+http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8
+#EXTINF:-1 tvg-name="余姚综合" group-title="待自查",余姚综合
+# 可疑-序列未推进 | seq 298054998 to 298054998
+https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
+#EXTINF:-1 tvg-name="平湖民生休闲" group-title="待自查",平湖民生休闲
+# 可疑-序列未推进 | seq 295465397 to 295465397
+http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8
+#EXTINF:-1 tvg-name="庆元新闻综合" group-title="待自查",庆元新闻综合
+# 可疑-序列未推进 | seq 319838975 to 319838975
+http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl=
+#EXTINF:-1 tvg-name="开化新闻综合" group-title="待自查",开化新闻综合
+# 可疑-序列未推进 | seq 314497780 to 314497780
+http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="开化国家公园" group-title="待自查",开化国家公园
+# 可疑-序列未推进 | seq 314498229 to 314498229
+http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="文成综合" group-title="待自查",文成综合
+# 可疑-序列未推进 | seq 350756407 to 350756407
+http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="新昌新闻综合" group-title="待自查",新昌新闻综合
+# 可疑-序列未推进 | seq 279124990 to 279124990
+https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8
+#EXTINF:-1 tvg-name="普陀电视台" group-title="待自查",普陀电视台
+# 可疑-序列未推进 | seq 299722022 to 299722022
+https://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
+#EXTINF:-1 tvg-name="新闻综合" group-title="待自查",新闻综合
+# 死-不稳 | seq -1 to 10917260
+https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8
+#EXTINF:-1 tvg-name="洞头综合" group-title="待自查",洞头综合
+# 可疑-序列未推进 | seq 296250990 to 296250990
+http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8
+#EXTINF:-1 tvg-name="浙江公共新闻" group-title="待自查",浙江公共新闻
+# 可疑-序列未推进 | seq 360252370 to 360252370
+http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江休闲台" group-title="待自查",浙江休闲台
+# 可疑-序列未推进 | seq 359977920 to 359977920
+http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8
+#EXTINF:-1 tvg-name="泸县新闻综合" group-title="待自查",泸县新闻综合
+# 死-不稳 | seq -1 to -1
+http://lxfile.lxxcb.cn:80/nmip-media/channellive/channel103799/playlist.m3u8
+#EXTINF:-1 tvg-name="浙江教科" group-title="待自查",浙江教科
+# 死-不稳 | seq -1 to -1
+http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江国际" group-title="待自查",浙江国际
+# 死-不稳 | seq -1 to 360257096
+https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江新闻" group-title="待自查",浙江新闻
+# 可疑-序列未推进 | seq 360252369 to 360252369
+http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8
+#EXTINF:-1 tvg-name="沐川综合" group-title="待自查",沐川综合
+# 可疑-序列未推进 | seq 8978534 to 8978534
+http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd
+#EXTINF:-1 tvg-name="浙江教育" group-title="待自查",浙江教育
+# 可疑-序列未推进 | seq 287140060 to 287140060
+http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8
+#EXTINF:-1 tvg-name="浙江数码时代" group-title="待自查",浙江数码时代
+# 可疑-序列未推进 | seq 287140032 to 287140032
+http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
+#EXTINF:-1 tvg-name="汶川新闻综合" group-title="待自查",汶川新闻综合
+# 可疑-序列未推进 | seq 8978534 to 8978534
+http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#rtmp://tv.mcrm.org.cn:1935/channellive/tv01
+#EXTINF:-1 tvg-name="浙江民生休闲" group-title="待自查",浙江民生休闲
+# 可疑-序列未推进 | seq 359977923 to 359977923
+https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江民生" group-title="待自查",浙江民生
+# 可疑-序列未推进 | seq 359977923 to 359977923
+https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?
+#EXTINF:-1 tvg-name="浙江经视" group-title="待自查",浙江经视
+# 可疑-序列未推进 | seq 359977908 to 359977908
+https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江经济" group-title="待自查",浙江经济
+# 可疑-序列未推进 | seq 359977908 to 359977908
+https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?
+#EXTINF:-1 tvg-name="浙江留学" group-title="待自查",浙江留学
+# 可疑-序列未推进 | seq 188098760 to 188098760
+http://ali-vl.cztv.com/channels/lantian/channel009/360p.m3u8
+#EXTINF:-1 tvg-name="浙江钱江" group-title="待自查",浙江钱江
+# 可疑-序列未推进 | seq 359977933 to 359977933
+https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?
+#EXTINF:-1 tvg-name="浙江钱江都市" group-title="待自查",浙江钱江都市
+# 可疑-序列未推进 | seq 359977933 to 359977933
+https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
+#EXTINF:-1 tvg-name="苍南新闻综合" group-title="待自查",苍南新闻综合
+# 可疑-序列未推进 | seq 295613361 to 295613361
+https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8
+#EXTINF:-1 tvg-name="营山电视台" group-title="待自查",营山电视台
+# 可疑-序列未推进 | seq 8978534 to 8978534
+http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8
+#EXTINF:-1 tvg-name="遂昌综合" group-title="待自查",遂昌综合
+# 可疑-序列未推进 | seq 321921449 to 321921449
+http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="浙江教科影视" group-title="待自查",浙江教科影视
+# 可疑-序列未推进 | seq 359977931 to 359977931
+https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
+#EXTINF:-1 tvg-name="西峰综合" group-title="待自查",西峰综合
+# 死-不稳 | seq -1 to -1
+https://play.kankanlive.com/live/1683944827526991.m3u8
+#EXTINF:-1 tvg-name="嘉峪关综合" group-title="待自查",嘉峪关综合
+# 死-不稳 | seq -1 to -1
+http://play.kankanlive.com/live/1720583434627241.m3u8
+#EXTINF:-1 tvg-name="浙江少儿" group-title="待自查",浙江少儿
+# 可疑-序列未推进 | seq 360257101 to 360257101
+https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?
+#EXTINF:-1 tvg-name="浙江经济生活" group-title="待自查",浙江经济生活
+# 可疑-序列未推进 | seq 287140083 to 287140083
+http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+#EXTINF:-1 tvg-name="之江纪录" group-title="待自查",之江纪录
+# 可疑-序列未推进 | seq 360252198 to 360252198
+https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+#EXTINF:-1 tvg-name="武义新闻综合" group-title="待自查",武义新闻综合
+# 可疑-序列未推进 | seq 278881567 to 278881567
+http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="平湖民生休闲" group-title="待自查",平湖民生休闲
+# 可疑-序列未推进 | seq 295465397 to 295465397
+http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="余杭综合频道" group-title="待自查",余杭综合频道
+# 可疑-序列未推进 | seq 315944682 to 315944682
+http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="余杭未来E频道" group-title="待自查",余杭未来E频道
+# 可疑-序列未推进 | seq 320654569 to 320654569
+http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="余姚新闻综合" group-title="待自查",余姚新闻综合
+# 可疑-序列未推进 | seq 298054998 to 298054998
+http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="余姚姚江文化" group-title="待自查",余姚姚江文化
+# 可疑-序列未推进 | seq 249679148 to 249679148
+http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="兰溪新闻综合" group-title="待自查",兰溪新闻综合
+# 可疑-序列未推进 | seq 377802086 to 377802086
+http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="运城新闻综合" group-title="待自查",运城新闻综合
+# 死-不稳 | seq -1 to -1
+http://live.0359tv.com/lsdream/ss4Lj11/1000/live.m3u8?zshanxd
+#EXTINF:-1 tvg-name="怀仁综合" group-title="待自查",怀仁综合
+# 死-不稳 | seq -1 to -1
+http://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc.m3u8?zshanxd
+#EXTINF:-1 tvg-name="3905.86ms,武胜综合" group-title="待自查",3905.86ms,武胜综合
+# 可疑-序列未推进 | seq 8229 to 8229
+http://live2.gatv.com.cn:86/live/WS.m3u8?zsicd
+#EXTINF:-1 tvg-name="3921.72ms,武胜综合" group-title="待自查",3921.72ms,武胜综合
+# 可疑-序列未推进 | seq 8229 to 8229
+http://live2.gatv.com.cn:86/live/WS.m3u8
+#EXTINF:-1 tvg-name="CCTV1综合" group-title="待自查",CCTV1综合
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/608807420
+#EXTINF:-1 tvg-name="CCTV2财经" group-title="待自查",CCTV2财经
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/631780532
+#EXTINF:-1 tvg-name="CCTV4中文国际" group-title="待自查",CCTV4中文国际
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/631780421
+#EXTINF:-1 tvg-name="CCTV6电影" group-title="待自查",CCTV6电影
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/624878396
+#EXTINF:-1 tvg-name="CCTV11戏曲" group-title="待自查",CCTV11戏曲
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/667987558
+#EXTINF:-1 tvg-name="CCTV14少儿" group-title="待自查",CCTV14少儿
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/624878440
+#EXTINF:-1 tvg-name="CCTV4欧洲" group-title="待自查",CCTV4欧洲
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/608807419
+#EXTINF:-1 tvg-name="CCTV4美洲" group-title="待自查",CCTV4美洲
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/608807416
+#EXTINF:-1 tvg-name="CGTN阿拉伯语" group-title="待自查",CGTN阿拉伯语
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/609154345
+#EXTINF:-1 tvg-name="CGTN西班牙语" group-title="待自查",CGTN西班牙语
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/609006450
+#EXTINF:-1 tvg-name="CGTN法语" group-title="待自查",CGTN法语
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/609006476
+#EXTINF:-1 tvg-name="CGTN俄语" group-title="待自查",CGTN俄语
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/609006446
+#EXTINF:-1 tvg-name="CGTN" group-title="待自查",CGTN
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/609017205
+#EXTINF:-1 tvg-name="赛事最经典" group-title="待自查",赛事最经典
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/646596895
+#EXTINF:-1 tvg-name="四海钓鱼" group-title="待自查",四海钓鱼
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/637444975
+#EXTINF:-1 tvg-name="陕西体育休闲频道" group-title="待自查",陕西体育休闲频道
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/956909356
+#EXTINF:-1 tvg-name="武术世界" group-title="待自查",武术世界
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/958475359
+#EXTINF:-1 tvg-name="快乐垂钓" group-title="待自查",快乐垂钓
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/961930263
+#EXTINF:-1 tvg-name="东方卫视" group-title="待自查",东方卫视
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/651632648
+#EXTINF:-1 tvg-name="江苏卫视" group-title="待自查",江苏卫视
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/623899368
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="待自查",辽宁卫视
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/630291707
+#EXTINF:-1 tvg-name="河南卫视" group-title="待自查",河南卫视
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/790187291
+#EXTINF:-1 tvg-name="湖北卫视" group-title="待自查",湖北卫视
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/947472496
+#EXTINF:-1 tvg-name="吉林卫视" group-title="待自查",吉林卫视
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/947472500
+#EXTINF:-1 tvg-name="青海卫视" group-title="待自查",青海卫视
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/947472506
+#EXTINF:-1 tvg-name="海南卫视" group-title="待自查",海南卫视
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/947472502
+#EXTINF:-1 tvg-name="中国农林卫视" group-title="待自查",中国农林卫视
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/956904896
+#EXTINF:-1 tvg-name="兵团卫视" group-title="待自查",兵团卫视
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/956923145
+#EXTINF:-1 tvg-name="宁夏卫视" group-title="待自查",宁夏卫视
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/738910535
+#EXTINF:-1 tvg-name="重庆卫视" group-title="待自查",重庆卫视
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/738910914
+#EXTINF:-1 tvg-name="三沙卫视" group-title="待自查",三沙卫视
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/961023778
+#EXTINF:-1 tvg-name="南京新闻综合频道" group-title="待自查",南京新闻综合频道
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/838109047
+#EXTINF:-1 tvg-name="体育休闲频道" group-title="待自查",体育休闲频道
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/626064707
+#EXTINF:-1 tvg-name="江苏教育" group-title="待自查",江苏教育
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/628008321
+#EXTINF:-1 tvg-name="淮安新闻综合" group-title="待自查",淮安新闻综合
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/639731826
+#EXTINF:-1 tvg-name="优漫卡通频道" group-title="待自查",优漫卡通频道
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/626064703
+#EXTINF:-1 tvg-name="宜兴新闻综合" group-title="待自查",宜兴新闻综合
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/955227996
+#EXTINF:-1 tvg-name="溧水新闻综合" group-title="待自查",溧水新闻综合
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/639737327
+#EXTINF:-1 tvg-name="陕西秦腔频道" group-title="待自查",陕西秦腔频道
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/956909303
+#EXTINF:-1 tvg-name="财富天下" group-title="待自查",财富天下
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/956923159
+#EXTINF:-1 tvg-name="镇江新闻综合" group-title="待自查",镇江新闻综合
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/639731783
+#EXTINF:-1 tvg-name="辽宁广播电视台公共频道" group-title="待自查",辽宁广播电视台公共频道
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/962045223
+#EXTINF:-1 tvg-name="辽宁广播电视台生活频道" group-title="待自查",辽宁广播电视台生活频道
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/962045226
+#EXTINF:-1 tvg-name="辽宁广播电视台影视剧频道" group-title="待自查",辽宁广播电视台影视剧频道
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/962067517
+#EXTINF:-1 tvg-name="南方影视" group-title="待自查",南方影视
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/614961829
+#EXTINF:-1 tvg-name="CETV4" group-title="待自查",CETV4
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/923287339
+#EXTINF:-1 tvg-name="熊猫频道1" group-title="待自查",熊猫频道1
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/608933610
+#EXTINF:-1 tvg-name="熊猫频道2" group-title="待自查",熊猫频道2
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/608933640
+#EXTINF:-1 tvg-name="熊猫频道5" group-title="待自查",熊猫频道5
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/608935104
+#EXTINF:-1 tvg-name="熊猫频道7" group-title="待自查",熊猫频道7
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/609169286
+#EXTINF:-1 tvg-name="熊猫频道8" group-title="待自查",熊猫频道8
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/609169287
+#EXTINF:-1 tvg-name="熊猫频道10" group-title="待自查",熊猫频道10
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/609169285
+#EXTINF:-1 tvg-name="经典动画大集合" group-title="待自查",经典动画大集合
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/629942219
+#EXTINF:-1 tvg-name="新动力量创一流" group-title="待自查",新动力量创一流
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/713589837
+#EXTINF:-1 tvg-name="环球旅游" group-title="待自查",环球旅游
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/958475356
+#EXTINF:-1 tvg-name="茶" group-title="待自查",茶
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/961930369
+#EXTINF:-1 tvg-name="亚冠精英 吉达联合VS加拉法体育 全场回放（张昊泽） 02:00" group-title="待自查",亚冠精英 吉达联合VS加拉法体育 全场回放（张昊泽） 02:00
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963012937
+#EXTINF:-1 tvg-name="英超 埃弗顿VS伯恩茅斯 全场回放（郭灿亮） 03:15" group-title="待自查",英超 埃弗顿VS伯恩茅斯 全场回放（郭灿亮） 03:15
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963013958
+#EXTINF:-1 tvg-name="英超 切尔西VS利兹联 全场回放（刘畅、贺宇） 03:00" group-title="待自查",英超 切尔西VS利兹联 全场回放（刘畅、贺宇） 03:00
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963014390
+#EXTINF:-1 tvg-name="NBA 尼克斯VS步行者 全场回放（董倡硕） 08:25" group-title="待自查",NBA 尼克斯VS步行者 全场回放（董倡硕） 08:25
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963018592
+#EXTINF:-1 tvg-name="NBA 尼克斯VS步行者 全场回放（英文原声） 08:25" group-title="待自查",NBA 尼克斯VS步行者 全场回放（英文原声） 08:25
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963019781
+#EXTINF:-1 tvg-name="NBA 火箭VS快船 全场回放（邵化谦、马健、秋童） 08:55" group-title="待自查",NBA 火箭VS快船 全场回放（邵化谦、马健、秋童） 08:55
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963018443
+#EXTINF:-1 tvg-name="NBA 湖人VS马刺 全场回放（连睿、苏群、佳依） 11:25" group-title="待自查",NBA 湖人VS马刺 全场回放（连睿、苏群、佳依） 11:25
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963020943
+#EXTINF:-1 tvg-name="NBA 湖人VS马刺 全场回放（郑泽鹏） 11:25" group-title="待自查",NBA 湖人VS马刺 全场回放（郑泽鹏） 11:25
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963020945
+#EXTINF:-1 tvg-name="NBA 湖人VS马刺 全场回放（王晓晨） 11:25" group-title="待自查",NBA 湖人VS马刺 全场回放（王晓晨） 11:25
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963020941
+#EXTINF:-1 tvg-name="NBA 湖人VS马刺 全场回放（英文原声） 11:25" group-title="待自查",NBA 湖人VS马刺 全场回放（英文原声） 11:25
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963026867
+#EXTINF:-1 tvg-name="亚冠精英 江原FCVS上海海港 全场回放（石庆圣、李彦、魏欣怡） 17:45" group-title="待自查",亚冠精英 江原FCVS上海海港 全场回放（石庆圣、李彦、魏欣怡） 17:45
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963028821
+#EXTINF:-1 tvg-name="亚冠精英 蔚山HDVS墨尔本城 全场回放（涂远） 17:45" group-title="待自查",亚冠精英 蔚山HDVS墨尔本城 全场回放（涂远） 17:45
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963028614
+#EXTINF:-1 tvg-name="WTA 姆博科、斯瓦泰克晋级八强 2026WTA多哈站女单第3轮回放：卡林斯卡娅2-0斯维托丽娜 18:00" group-title="待自查",WTA 姆博科、斯瓦泰克晋级八强 2026WTA多哈站女单第3轮回放：卡林斯卡娅2-0斯维托丽娜 18:00
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963036799
+#EXTINF:-1 tvg-name="WTA 姆博科、斯瓦泰克晋级八强 【回放】郑钦文1-2莱巴金娜 18:00" group-title="待自查",WTA 姆博科、斯瓦泰克晋级八强 【回放】郑钦文1-2莱巴金娜 18:00
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963036506
+#EXTINF:-1 tvg-name="WTA 姆博科、斯瓦泰克晋级八强 【回放】格拉切娃0-2萨卡里 18:00" group-title="待自查",WTA 姆博科、斯瓦泰克晋级八强 【回放】格拉切娃0-2萨卡里 18:00
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963029071
+#EXTINF:-1 tvg-name="WTA 姆博科、斯瓦泰克晋级八强 【回放】斯瓦泰克2-1卡萨金娜（英文原声） 18:00" group-title="待自查",WTA 姆博科、斯瓦泰克晋级八强 【回放】斯瓦泰克2-1卡萨金娜（英文原声） 18:00
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963033293
+#EXTINF:-1 tvg-name="斯诺克 囧哥轻松晋级 阿里·卡特5-2吉米·怀特 【回放】卢卡·布雷切尔5-4马特乌斯·巴拉诺夫斯基 18:00" group-title="待自查",斯诺克 囧哥轻松晋级 阿里·卡特5-2吉米·怀特 【回放】卢卡·布雷切尔5-4马特乌斯·巴拉诺夫斯基 18:00
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963031053
+#EXTINF:-1 tvg-name="斯诺克 囧哥轻松晋级 阿里·卡特5-2吉米·怀特 【回放】马克·威廉姆斯5-0克雷什·古尔巴克萨尼 18:00" group-title="待自查",斯诺克 囧哥轻松晋级 阿里·卡特5-2吉米·怀特 【回放】马克·威廉姆斯5-0克雷什·古尔巴克萨尼 18:00
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963032756
+#EXTINF:-1 tvg-name="斯诺克 囧哥轻松晋级 阿里·卡特5-2吉米·怀特 【回放】袁思俊2-5大卫·格雷斯 18:00" group-title="待自查",斯诺克 囧哥轻松晋级 阿里·卡特5-2吉米·怀特 【回放】袁思俊2-5大卫·格雷斯 18:00
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963033338
+#EXTINF:-1 tvg-name="斯诺克 囧哥轻松晋级 阿里·卡特5-2吉米·怀特 【回放】侯赛因·瓦菲5-2蓝裕豪 18:00" group-title="待自查",斯诺克 囧哥轻松晋级 阿里·卡特5-2吉米·怀特 【回放】侯赛因·瓦菲5-2蓝裕豪 18:00
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963032950
+#EXTINF:-1 tvg-name="斯诺克 囧哥轻松晋级 阿里·卡特5-2吉米·怀特 【回放】丹尼尔·威尔斯5-4罗比·麦圭根 18:00" group-title="待自查",斯诺克 囧哥轻松晋级 阿里·卡特5-2吉米·怀特 【回放】丹尼尔·威尔斯5-4罗比·麦圭根 18:00
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963034300
+#EXTINF:-1 tvg-name="斯诺克 囧哥轻松晋级 阿里·卡特5-2吉米·怀特 【回放】马修·史蒂文斯5-1弗盖尔·奎因 18:00" group-title="待自查",斯诺克 囧哥轻松晋级 阿里·卡特5-2吉米·怀特 【回放】马修·史蒂文斯5-1弗盖尔·奎因 18:00
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963033276
+#EXTINF:-1 tvg-name="斯诺克 囧哥轻松晋级 阿里·卡特5-2吉米·怀特 【回放】凯伦·威尔逊5-0亚历山大·乌尔森巴赫 18:00" group-title="待自查",斯诺克 囧哥轻松晋级 阿里·卡特5-2吉米·怀特 【回放】凯伦·威尔逊5-0亚历山大·乌尔森巴赫 18:00
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963036146
+#EXTINF:-1 tvg-name="斯诺克 囧哥轻松晋级 阿里·卡特5-2吉米·怀特 【回放】亚伦·希尔5-0哈里斯·塔希尔 18:00" group-title="待自查",斯诺克 囧哥轻松晋级 阿里·卡特5-2吉米·怀特 【回放】亚伦·希尔5-0哈里斯·塔希尔 18:00
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963036233
+#EXTINF:-1 tvg-name="中国女篮系列热身赛 中国女篮VS国际女篮 全场回放（殷雪怡、张琳） 19:15" group-title="待自查",中国女篮系列热身赛 中国女篮VS国际女篮 全场回放（殷雪怡、张琳） 19:15
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963030515
+#EXTINF:-1 tvg-name="WTT 青木咲智3-2险胜 谢蒂、安库尔横扫晋级 全场回放下午场（一号桌） 13:30" group-title="待自查",WTT 青木咲智3-2险胜 谢蒂、安库尔横扫晋级 全场回放下午场（一号桌） 13:30
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963028486
+#EXTINF:-1 tvg-name="WTT 青木咲智3-2险胜 谢蒂、安库尔横扫晋级 全场回放晚间场（一号桌） 13:30" group-title="待自查",WTT 青木咲智3-2险胜 谢蒂、安库尔横扫晋级 全场回放晚间场（一号桌） 13:30
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963031876
+#EXTINF:-1 tvg-name="WTT 青木咲智3-2险胜 谢蒂、安库尔横扫晋级 全场回放下午场（二号桌） 13:30" group-title="待自查",WTT 青木咲智3-2险胜 谢蒂、安库尔横扫晋级 全场回放下午场（二号桌） 13:30
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963028545
+#EXTINF:-1 tvg-name="WTT 青木咲智3-2险胜 谢蒂、安库尔横扫晋级 全场回放下午场（三号桌） 13:30" group-title="待自查",WTT 青木咲智3-2险胜 谢蒂、安库尔横扫晋级 全场回放下午场（三号桌） 13:30
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963028806
+#EXTINF:-1 tvg-name="WTT 青木咲智3-2险胜 谢蒂、安库尔横扫晋级 全场回放晚间场（三号桌） 13:30" group-title="待自查",WTT 青木咲智3-2险胜 谢蒂、安库尔横扫晋级 全场回放晚间场（三号桌） 13:30
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963031841
+#EXTINF:-1 tvg-name="WTA 郑钦文VS莱巴金娜 全场回放 23:00" group-title="待自查",WTA 郑钦文VS莱巴金娜 全场回放 23:00
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963036116
+#EXTINF:-1 tvg-name="英超 诺丁汉森林VS狼队 全场回放 03:15" group-title="待自查",英超 诺丁汉森林VS狼队 全场回放 03:15
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963037033
+#EXTINF:-1 tvg-name="英超 诺丁汉森林VS狼队 全场回放（刘焕） 03:15" group-title="待自查",英超 诺丁汉森林VS狼队 全场回放（刘焕） 03:15
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963036548
+#EXTINF:-1 tvg-name="英超 曼城VS富勒姆 全场回放 03:15" group-title="待自查",英超 曼城VS富勒姆 全场回放 03:15
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963036728
+#EXTINF:-1 tvg-name="英超 阿斯顿维拉VS布莱顿 全场回放（苗锟） 03:15" group-title="待自查",英超 阿斯顿维拉VS布莱顿 全场回放（苗锟） 03:15
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963036235
+#EXTINF:-1 tvg-name="英超 水晶宫VS伯恩利 全场回放 03:15" group-title="待自查",英超 水晶宫VS伯恩利 全场回放 03:15
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963036830
+#EXTINF:-1 tvg-name="意大利杯 博洛尼亚VS拉齐奥 全场回放（鲁靖明） 03:45" group-title="待自查",意大利杯 博洛尼亚VS拉齐奥 全场回放（鲁靖明） 03:45
+# 死-不稳 | seq -1 to -1
+http://8.137.212.122:12345/963036623
+#EXTINF:-1 tvg-name="CCTV-5+" group-title="待自查",CCTV-5+
+# 可疑-序列未推进 | seq 0 to 0
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS-HQ/G_CCTV-5PLUS-HQ.m3u8
+#EXTINF:-1 tvg-name="CCTV-16" group-title="待自查",CCTV-16
+# 可疑-序列未推进 | seq 0 to 0
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-16-HQ/G_CCTV-16-HQ.m3u8
+#EXTINF:-1 tvg-name="河南卫视" group-title="待自查",河南卫视
+# 死-不稳 | seq -1 to -1
+http://113.96.132.22/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=80d94d7728411ed2c78bba4fa5c4b8b3&wsTime=1798286784&wsSession=54c82087ab07b4958bd235ec-179827238493568&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168295647433642575
+#EXTINF:-1 tvg-name="三沙卫视" group-title="待自查",三沙卫视
+# 可疑-序列未推进 | seq 0 to 0
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SANSHA-HQ/G_SANSHA-HQ.m3u8
+#EXTINF:-1 tvg-name="延边卫视" group-title="待自查",延边卫视
+# 可疑-序列未推进 | seq 701141 to 701141
+http://222.90.21.30:9901/hls/67/index.m3u8
+#EXTINF:-1 tvg-name="延边卫视" group-title="待自查",延边卫视
+# 可疑-序列未推进 | seq 0 to 0
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YANBIAN/G_YANBIAN.m3u8
+#EXTINF:-1 tvg-name="康巴卫视" group-title="待自查",康巴卫视
+# 可疑-序列未推进 | seq 0 to 0
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_KANGBA/G_KANGBA.m3u8
+#EXTINF:-1 tvg-name="安多卫视" group-title="待自查",安多卫视
+# 死-不稳 | seq -1 to -1
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANDUO/G_ANDUO.m3u8
+#EXTINF:-1 tvg-name="农林卫视" group-title="待自查",农林卫视
+# 死-不稳 | seq -1 to 0
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NONGLIN/G_NONGLIN.m3u8
+#EXTINF:-1 tvg-name="优漫卡通" group-title="待自查",优漫卡通
+# 可疑-序列未推进 | seq 0 to 0
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YOUMAN/G_YOUMAN.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" group-title="待自查",浙江卫视
+# 可疑-序列未推进 | seq 207436639 to 207436639
+http://l.cztvcloud.com/channels/lantian/SXpinghu3/720p.m3u8
+#EXTINF:-1 tvg-name="之江纪录" group-title="待自查",之江纪录
+# 可疑-序列未推进 | seq 287140036 to 287140036
+http://ali-m-l.cztv.com/channels/lantian/channel12/1080p.m3u8
+#EXTINF:-1 tvg-name="普陀电视台" group-title="待自查",普陀电视台
+# 可疑-序列未推进 | seq 299722022 to 299722022
+http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8
+#EXTINF:-1 tvg-name="庆元综合" group-title="待自查",庆元综合
+# 可疑-序列未推进 | seq 319838975 to 319838975
+http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed[浙江]洞头综合频道
+#EXTINF:-1 tvg-name="CCTV-4" group-title="待自查",CCTV-4
+# 死-不稳 | seq -1 to 13053
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv4o
+#EXTINF:-1 tvg-name="CETV-2" group-title="待自查",CETV-2
+# 死-不稳 | seq -1 to -1
+http://116.52.173.166:1234/923287211
+#EXTINF:-1 tvg-name="老故事" group-title="待自查",老故事
+# 可疑-序列未推进 | seq 50863 to 32997
+http://173.208.212.130:8181/1080p/cwjd.m3u8
+#EXTINF:-1 tvg-name="老故事" group-title="待自查",老故事
+# 可疑-序列未推进 | seq 50863 to 32998
+http://38.75.136.137:98/gslb/dsdqbv/cwjd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="待自查",内蒙古卫视
+# 死-不稳 | seq -1 to -1
+https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
+#EXTINF:-1 tvg-name="厦门卫视" group-title="待自查",厦门卫视
+# 死-不稳 | seq -1 to 984626
+http://222.90.21.30:9901/hls/68/index.m3u8
+#EXTINF:-1 tvg-name="连云港新闻综合" group-title="待自查",连云港新闻综合
+# 死-不稳 | seq -1 to -1
+http://keke.kandiantv.cn/migu720p.php?id=639731715
+#EXTINF:-1 tvg-name="文物宝库" group-title="待自查",文物宝库
+# 死-不稳 | seq -1 to -1
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=dba0cae4ff0380548f5d925d75d13c8b&wsTime=1770213463
+#EXTINF:-1 tvg-name="寰宇新闻" group-title="待自查",寰宇新闻
+# 死-不稳 | seq -1 to 94554508
+http://xtvantsc.xyz/litv_ts.php?id=litv-longturn14
+#EXTINF:-1 tvg-name="天津影视" group-title="待自查",天津影视
+# 死-不稳 | seq -1 to 352923
+http://ak.cj022.com:10080/hls/4/index.m3u8
+#EXTINF:-1 tvg-name="江苏影视" group-title="待自查",江苏影视
+# 死-不稳 | seq -1 to -1
+http://keke.kandiantv.cn/migu720p.php?id=626064697
+#EXTINF:-1 tvg-name="港台電視31" group-title="待自查",港台電視31
+# 死-不稳 | seq -1 to -1
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 tvg-name="TVB星河" group-title="待自查",TVB星河
+# 死-不稳 | seq -1 to -1
+https://tv.jpower.cc.cd/cdn.qd.je/163189/tvbxh
+#EXTINF:-1 tvg-name="台視新聞" group-title="待自查",台視新聞
+# 死-不稳 | seq -1 to 1798251972
+http://50.7.38.210:8072/ttvnews_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=391680939e45cff3dafd9a2dca2a06a8&st2=1607355890&
+#EXTINF:-1 tvg-name="原住民族電視台" group-title="待自查",原住民族電視台
+# 死-不稳 | seq -1 to -1
+https://tv.jpower.cc.cd/streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+#EXTINF:-1 tvg-name="灵璧综合" group-title="待自查",灵璧综合
+# 死-不稳 | seq -1 to -1
+http://live.cms.anhuinews.com/video/s10003-lbtv/index.m3u8?zanhd#http://live.cms.anhuinews.com/video/s10003-lbtv/index.m3u8
+#EXTINF:-1 tvg-name="灵璧综合" group-title="待自查",灵璧综合
+# 死-不稳 | seq -1 to 2825180
+http://live.cms.anhuinews.com/video/s10003-lbtv/index.m3u8
+#EXTINF:-1 tvg-name="靖天资讯" group-title="待自查",靖天资讯
+# 死-不稳 | seq -1 to 94554509
+https://tmxk.pp.ua/litv.php?token=tmxk&id=4gtv-4gtv065
+#EXTINF:-1 tvg-name="靖天映画" group-title="待自查",靖天映画
+# 死-不稳 | seq -1 to 94554509
+https://tmxk.pp.ua/litv.php?token=tmxk&id=4gtv-4gtv055
+#EXTINF:-1 tvg-name="湖北卫视" group-title="待自查",湖北卫视
+# 死-不稳 | seq -1 to -1
+http://ylt.7766.org:333/hls/47/index.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="待自查",黑龙江卫视
+# 死-不稳 | seq -1 to 2219
+http://ylt.7766.org:333/hls/44/index.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="待自查",黑龙江卫视
+# 死-不稳 | seq -1 to 10266591
+http://tpc.x3322.net:9901/tsfile/live/0143_1.m3u8
+#EXTINF:-1 tvg-name="河南卫视" group-title="待自查",河南卫视
+# 死-不稳 | seq -1 to 1798288513
+http://113.96.132.22/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=41bec8be8cb6e30e86084e6e2d5bff85&wsTime=1798293762&wsSession=54c82087ab07b4958bd235ec-179827936320573&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168295647433642575
+#EXTINF:-1 tvg-name="青海卫视" group-title="待自查",青海卫视
+# 死-不稳 | seq -1 to -1
+http://tpc.x3322.net:9901/tsfile/live/0140_1.m3u8
+#EXTINF:-1 tvg-name="山东卫视" group-title="待自查",山东卫视
+# 死-不稳 | seq -1 to 2219
+http://ylt.7766.org:333/hls/42/index.m3u8
+#EXTINF:-1 tvg-name="山东卫视" group-title="待自查",山东卫视
+# 死-不稳 | seq -1 to 10266905
+http://tpc.x3322.net:9901/tsfile/live/0131_1.m3u8
+#EXTINF:-1 tvg-name="四川卫视" group-title="待自查",四川卫视
+# 死-不稳 | seq -1 to 7098
+http://223.112.114.228:50080/newlive/live/hls/181/live.m3u8
+#EXTINF:-1 tvg-name="新疆卫视" group-title="待自查",新疆卫视
+# 死-不稳 | seq -1 to 310403
+http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd%3Bhttp%3A%2F%2F218.84.12.186%3A8001%2Fhls%2Fmain%2Fplaylist.m3u8zxinjd=
+#EXTINF:-1 tvg-name="翡翠台" group-title="待自查",翡翠台
+# 死-不稳 | seq -1 to 1053
+http://211.97.63.3:3443/hls/541/index.m3u8
+#EXTINF:-1 tvg-name="开化国家公园" group-title="待自查",开化国家公园
+# 死-不稳 | seq -1 to -1
+http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8
+#EXTINF:-1 tvg-name="湖南娱乐频道" group-title="待自查",湖南娱乐频道
+# 死-不稳 | seq -1 to 55197839
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4MzA3NzIxJnV1aWQ9YzIxZTI4NzRkY2ExNDgxOTgxOTIwNzIzNDQzZTIwMGQmcz0xODFkMmVkNzA3YzlmOTNiOWY0YTY4ZjZiOWRhY2EzNiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNYLMPP360.m3u8
+#EXTINF:-1 tvg-name="湖南都市" group-title="待自查",湖南都市
+# 死-不稳 | seq -1 to 55504997
+http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODMwNzcxMiZ1dWlkPWRmZjIzYjZkYzZkMDQ1NDJhMjhmOTNlZjIxOGYwZWM2JnM9NmM0Yzc4ZTA5OTk4ZTM4OTc5ZTY0NGViNmJhOTlhOWEmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSMPP360.m3u8
+#EXTINF:-1 tvg-name="RT Doc-Русский（俄语纪录）" group-title="待自查",RT Doc-Русский（俄语纪录）
+# 死-不稳 | seq -1 to 121995
+https://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8
+#EXTINF:-1 tvg-name="Bloomberg Asia" group-title="待自查",Bloomberg Asia
+# 死-不稳 | seq -1 to -1
+https://epg.pw/stream/d2edf469b9079064a283f4b0811cbf6f2597ebbb3d08dcf77036a4b5a791b7cf.m3u8
+#EXTINF:-1 tvg-name="RT Arabic（阿语）" group-title="待自查",RT Arabic（阿语）
+# 死-不稳 | seq -1 to -1
+https://rt-arb.rttv.com/dvr/rtarab/playlist_4500Kb.m3u8
+#EXTINF:-1 tvg-name="音乐_捷克_Ocko" group-title="待自查",音乐_捷克_Ocko
+# 死-不稳 | seq -1 to 67547332
+https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist/cze/live_hq.m3u8
+#EXTINF:-1 tvg-name="音乐_捷克_Ocko Expres" group-title="待自查",音乐_捷克_Ocko Expres
+# 死-不稳 | seq -1 to 67494904
+https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist/cze/live_hq.m3u8
+#EXTINF:-1 tvg-name="CCTV4" group-title="待自查",CCTV4
+# 死-不稳 | seq -1 to 205784
+http://104.152.209.49:8181/720p/cctv4.m3u8
+#EXTINF:-1 tvg-name="CCTV4" group-title="待自查",CCTV4
+# 死-不稳 | seq -1 to -1
+https://global.cgtn.cicc.media.caton.cloud/master/cgtn-america.m3u8
+#EXTINF:-1 tvg-name="CCTV11" group-title="待自查",CCTV11
+# 死-不稳 | seq -1 to 206236
+http://107.150.60.122/live/cctv11hd.m3u8
+#EXTINF:-1 tvg-name="CCTV12" group-title="待自查",CCTV12
+# 死-不稳 | seq -1 to -1
+http://104.152.209.49:8181/720p/cctv12.m3u8
+#EXTINF:-1 tvg-name="CCTV13" group-title="待自查",CCTV13
+# 可疑-序列未推进 | seq 267287238 to 267287238
+http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
+#EXTINF:-1 tvg-name="CCTV16" group-title="待自查",CCTV16
+# 死-不稳 | seq 2501144 to -1
+http://116.77.33.98:44330/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="CCTV20241" group-title="待自查",CCTV20241
+# 可疑-序列未推进 | seq 0 to 0
+https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8
+#EXTINF:-1 tvg-name="东方卫视" group-title="待自查",东方卫视
+# 死-不稳 | seq -1 to -1
+http://218.13.170.98:9901/tsfile/live/1010_1.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" group-title="待自查",浙江卫视
+# 死-不稳 | seq -1 to -1
+http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" group-title="待自查",浙江卫视
+# 死-不稳 | seq -1 to 359977910
+https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
+#EXTINF:-1 tvg-name="浙江卫视" group-title="待自查",浙江卫视
+# 可疑-序列未推进 | seq 359977910 to 359977910
+http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" group-title="待自查",浙江卫视
+# 可疑-序列未推进 | seq 359977910 to 359977910
+https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" group-title="待自查",浙江卫视
+# 可疑-序列未推进 | seq 359975998 to 359975998
+http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" group-title="待自查",江苏卫视
+# 死-不稳 | seq -1 to -1
+http://218.13.170.98:9901/tsfile/live/1003_1.m3u8
+#EXTINF:-1 tvg-name="兵团卫视" group-title="待自查",兵团卫视
+# 死-不稳 | seq -1 to -1
+http://218.13.170.98:9901/tsfile/live/0115_1.m3u8
+#EXTINF:-1 tvg-name="内蒙古卫视" group-title="待自查",内蒙古卫视
+# 可疑-序列未推进 | seq 360252370 to 360252370
+https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+#EXTINF:-1 tvg-name="甘肃卫视" group-title="待自查",甘肃卫视
+# 死-不稳 | seq 16092103 to -1
+http://119.39.9.8:9901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="西藏卫视" group-title="待自查",西藏卫视
+# 死-不稳 | seq -1 to -1
+http://218.13.170.98:9901/tsfile/live/0111_1.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="待自查",黑龙江卫视
+# 可疑-序列未推进 | seq 249679148 to 249679148
+http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
+#EXTINF:-1 tvg-name="CNA" group-title="待自查",CNA
+# 死-不稳 | seq -1 to -1
+http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
+#EXTINF:-1 tvg-name="民视" group-title="待自查",民视
+# 可疑-序列未推进 | seq 268 to 268
+http://37.27.111.214:8080/live/6/hls.m3u8
+#EXTINF:-1 tvg-name="中天新闻" group-title="待自查",中天新闻
+# 可疑-序列未推进 | seq 0 to 0
+http://111.0.115.129:8081/live/222ztxw.m3u8
+#EXTINF:-1 tvg-name="中天新闻" group-title="待自查",中天新闻
+# 可疑-序列未推进 | seq 81659 to 81659
+http://111.0.115.129:8081/live/000ztxw.m3u8
+#EXTINF:-1 tvg-name="Tennis Channel" group-title="待自查",Tennis Channel
+# 死-不稳 | seq -1 to -1
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
+#EXTINF:-1 tvg-name="浙江少儿" group-title="待自查",浙江少儿
+# 可疑-序列未推进 | seq 360257101 to 360257101
+http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?fbl=
+#EXTINF:-1 tvg-name="浙江少儿" group-title="待自查",浙江少儿
+# 可疑-序列未推进 | seq 360257099 to 360257099
+http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8?a=1000&amp;d=83b26bacf5397c013aff782b2c4287d0&amp;k=c99bdac76cff6ddc27e750ba689b7d5b&amp;t=1704368408
+#EXTINF:-1 tvg-name="浙江少儿" group-title="待自查",浙江少儿
+# 可疑-序列未推进 | seq 360257101 to 360257101
+https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江少儿" group-title="待自查",浙江少儿
+# 可疑-序列未推进 | seq 360257099 to 360257099
+http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8
+#EXTINF:-1 tvg-name="CNN International (720p)" group-title="待自查",CNN International (720p)
+# 死-不稳 | seq -1 to 15605522
+https://ds2c506obo7m8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7zjq3tdqasbg8/51afc09f-23c7-44d8-b866-8c4669d00460/1.m3u8
+#EXTINF:-1 tvg-name="Sky News (1080p)" group-title="待自查",Sky News (1080p)
+# 死-不稳 | seq 9240924 to -1
+https://d25w9q07b2mtmw.cloudfront.net/live/master_5.m3u8
+#EXTINF:-1 tvg-name="CNN" group-title="待自查",CNN
+# 死-不稳 | seq -1 to -1
+https://jmp2.uk/stvp-GBBD8000016N
+#EXTINF:-1 tvg-name="CNN" group-title="待自查",CNN
+# 死-不稳 | seq -1 to -1
+https://jmp2.uk/stvp-DEBD800001S4
+#EXTINF:-1 tvg-name="CNN" group-title="待自查",CNN
+# 死-不稳 | seq -1 to -1
+https://jmp2.uk/stvp-ATBD800001VA
+#EXTINF:-1 tvg-name="CCTV3" group-title="待自查",CCTV3
+# 死-不稳 | seq -1 to 194
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476883.m3u8
+#EXTINF:-1 tvg-name="CCTV4" group-title="待自查",CCTV4
+# 死-不稳 | seq -1 to -1
+http://116.52.173.166:1234/608807416
+#EXTINF:-1 tvg-name="CCTV4" group-title="待自查",CCTV4
+# 死-不稳 | seq -1 to -1
+http://116.52.173.166:1234/608807419
+#EXTINF:-1 tvg-name="CCTV5" group-title="待自查",CCTV5
+# 死-不稳 | seq -1 to -1
+http://139.155.176.95:1905/641886683
+#EXTINF:-1 tvg-name="CCTV5" group-title="待自查",CCTV5
+# 死-不稳 | seq -1 to -1
+http://116.52.173.166:1234/641886683
+#EXTINF:-1 tvg-name="CCTV5" group-title="待自查",CCTV5
+# 死-不稳 | seq -1 to -1
+http://go.kdsvip.top/ysp/cctv5
+#EXTINF:-1 tvg-name="CCTV5+" group-title="待自查",CCTV5+
+# 死-不稳 | seq -1 to -1
+http://121.29.157.84:7788/641886773
+#EXTINF:-1 tvg-name="CCTV6" group-title="待自查",CCTV6
+# 可疑-序列未推进 | seq 11692 to 11692
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476890.m3u8
+#EXTINF:-1 tvg-name="CCTV8" group-title="待自查",CCTV8
+# 死-不稳 | seq -1 to 10887
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476892.m3u8
+#EXTINF:-1 tvg-name="CCTV9" group-title="待自查",CCTV9
+# 死-不稳 | seq -1 to -1
+http://139.155.176.95:1905/673168140
+#EXTINF:-1 tvg-name="CCTV9" group-title="待自查",CCTV9
+# 死-不稳 | seq -1 to -1
+http://cdn5.163189.xyz/163189/cctv9
+#EXTINF:-1 tvg-name="CCTV11" group-title="待自查",CCTV11
+# 死-不稳 | seq -1 to -1
+http://www.ikerobot.com:1234/667987558
+#EXTINF:-1 tvg-name="CCTV12" group-title="待自查",CCTV12
+# 死-不稳 | seq -1 to -1
+http://116.52.173.166:1234/673168185
+#EXTINF:-1 tvg-name="CCTV12" group-title="待自查",CCTV12
+# 死-不稳 | seq -1 to 92313
+http://go.kdsvip.top/ysp/cctv12
+#EXTINF:-1 tvg-name="CCTV14" group-title="待自查",CCTV14
+# 死-不稳 | seq -1 to -1
+http://116.52.173.166:1234/624878440
+#EXTINF:-1 tvg-name="CCTV14" group-title="待自查",CCTV14
+# 死-不稳 | seq -1 to 23119871
+http://124.165.251.82:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1
+#EXTINF:-1 tvg-name="CCTV15" group-title="待自查",CCTV15
+# 死-不稳 | seq -1 to -1
+http://116.52.173.166:1234/673168223
+#EXTINF:-1 tvg-name="东方卫视" group-title="待自查",东方卫视
+# 死-不稳 | seq -1 to -1
+http://116.52.173.166:1234/651632648
+#EXTINF:-1 tvg-name="东方卫视" group-title="待自查",东方卫视
+# 可疑-序列未推进 | seq 3400129 to 3400129
+http://45.192.97.170:8880/play/1856.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" group-title="待自查",浙江卫视
+# 可疑-序列未推进 | seq 359977909 to 359977909
+http://ali-m-l.cztv.com/channels/lantian/channel001/720p.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" group-title="待自查",江苏卫视
+# 死-不稳 | seq -1 to -1
+http://116.52.173.166:1234/623899368
+#EXTINF:-1 tvg-name="江苏卫视" group-title="待自查",江苏卫视
+# 死-不稳 | seq -1 to -1
+http://8.138.7.223/tv/jsws4k.php
+#EXTINF:-1 tvg-name="安徽卫视" group-title="待自查",安徽卫视
+# 死-不稳 | seq -1 to 4739
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708868.m3u8
+#EXTINF:-1 tvg-name="北京卫视" group-title="待自查",北京卫视
+# 死-不稳 | seq -1 to -1
+http://116.52.173.166:1234/630287636
+#EXTINF:-1 tvg-name="广东卫视" group-title="待自查",广东卫视
+# 死-不稳 | seq -1 to -1
+http://139.155.176.95:1905/608831231
+#EXTINF:-1 tvg-name="江西卫视" group-title="待自查",江西卫视
+# 死-不稳 | seq -1 to -1
+http://139.155.176.95:1905/783847495
+#EXTINF:-1 tvg-name="江西卫视" group-title="待自查",江西卫视
+# 死-不稳 | seq -1 to 51340
+http://go.kdsvip.top/ysp/jxws
+#EXTINF:-1 tvg-name="河北卫视" group-title="待自查",河北卫视
+# 死-不稳 | seq -1 to -1
+http://116.52.173.166:1234/962042070
+#EXTINF:-1 tvg-name="湖北卫视" group-title="待自查",湖北卫视
+# 死-不稳 | seq -1 to -1
+http://116.52.173.166:1234/947472496
+#EXTINF:-1 tvg-name="辽宁卫视" group-title="待自查",辽宁卫视
+# 可疑-序列未推进 | seq 3568 to 3568
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708828.m3u8
+#EXTINF:-1 tvg-name="重庆卫视" group-title="待自查",重庆卫视
+# 死-不稳 | seq -1 to -1
+http://116.52.173.166:1234/738910914
+#EXTINF:-1 tvg-name="陕西卫视" group-title="待自查",陕西卫视
+# 死-不稳 | seq -1 to -1
+http://139.155.176.95:1905/738910838
+#EXTINF:-1 tvg-name="陕西卫视" group-title="待自查",陕西卫视
+# 死-不稳 | seq -1 to -1
+http://116.52.173.166:1234/738910838
+#EXTINF:-1 tvg-name="青海卫视" group-title="待自查",青海卫视
+# 死-不稳 | seq -1 to -1
+http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/947472506
+#EXTINF:-1 tvg-name="三沙卫视" group-title="待自查",三沙卫视
+# 死-不稳 | seq -1 to 599429476
+http://123.207.224.130:123/hainan/hainan.php?id=ssws
+#EXTINF:-1 tvg-name="CHC影迷电影" group-title="待自查",CHC影迷电影
+# 死-不稳 | seq -1 to -1
+http://116.52.173.166:1234/952383261
+#EXTINF:-1 tvg-name="凤凰资讯" group-title="待自查",凤凰资讯
+# 死-不稳 | seq -1 to -1
+https://playtv-live.ifeng.com/live/06OLEEWQKN4.m3u8
+#EXTINF:-1 tvg-name="凤凰资讯" group-title="待自查",凤凰资讯
+# 死-不稳 | seq -1 to -1
+http://playtv-live.ifeng.com:80/live/06OLEEWQKN4.m3u8
+#EXTINF:-1 tvg-name="TVB明珠" group-title="待自查",TVB明珠
+# 死-不稳 | seq -1 to 1798288537
+http://122.152.202.33/s/81a8a44f/index.m3u8?id=23
+#EXTINF:-1 tvg-name="TVB无线新闻" group-title="待自查",TVB无线新闻
+# 死-不稳 | seq -1 to 1798288542
+http://122.152.202.33/s/81a8a44f/index.m3u8?id=21
+#EXTINF:-1 tvg-name="中视新闻" group-title="待自查",中视新闻
+# 死-不稳 | seq -1 to -1
+https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV09.m3u8
+#EXTINF:-1 tvg-name="浙江钱江" group-title="待自查",浙江钱江
+# 可疑-序列未推进 | seq 359977933 to 359977933
+http://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?zzhed
+#EXTINF:-1 tvg-name="浙江钱江" group-title="待自查",浙江钱江
+# 可疑-序列未推进 | seq 359977933 to 359977933
+http://ali-m-l.cztv.com/channels/lantian/channel002/720p.m3u8
+#EXTINF:-1 tvg-name="浙江钱江" group-title="待自查",浙江钱江
+# 死-不稳 | seq -1 to -1
+http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
+#EXTINF:-1 tvg-name="浙江钱江" group-title="待自查",浙江钱江
+# 死-不稳 | seq -1 to 359977933
+http://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江钱江" group-title="待自查",浙江钱江
+# 可疑-序列未推进 | seq 359977933 to 359977933
+http://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?fbl=
+#EXTINF:-1 tvg-name="浙江钱江" group-title="待自查",浙江钱江
+# 可疑-序列未推进 | seq 359977933 to 359977933
+https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8\r\n
+#EXTINF:-1 tvg-name="浙江生活" group-title="待自查",浙江生活
+# 可疑-序列未推进 | seq 287140060 to 287140060
+http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8
+#EXTINF:-1 tvg-name="浙江生活" group-title="待自查",浙江生活
+# 可疑-序列未推进 | seq 287140083 to 287140083
+http://45.192.97.170:8880/play/11763.m3u8
+#EXTINF:-1 tvg-name="浙江生活" group-title="待自查",浙江生活
+# 可疑-序列未推进 | seq 359977906 to 359977906
+http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8
+#EXTINF:-1 tvg-name="浙江生活" group-title="待自查",浙江生活
+# 可疑-序列未推进 | seq 359975996 to 359975996
+http://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8
+#EXTINF:-1 tvg-name="浙江生活" group-title="待自查",浙江生活
+# 可疑-序列未推进 | seq 359977908 to 359977908
+https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8\r\n
+#EXTINF:-1 tvg-name="浙江生活" group-title="待自查",浙江生活
+# 可疑-序列未推进 | seq 359977908 to 359977908
+http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江教育" group-title="待自查",浙江教育
+# 可疑-序列未推进 | seq 359977931 to 359977931
+https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8?
+#EXTINF:-1 tvg-name="浙江教育" group-title="待自查",浙江教育
+# 可疑-序列未推进 | seq 287140060 to 287140060
+http://45.192.97.170:8880/play/11765.m3u8
+#EXTINF:-1 tvg-name="浙江新闻" group-title="待自查",浙江新闻
+# 可疑-序列未推进 | seq 287140051 to 287140051
+http://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8
+#EXTINF:-1 tvg-name="浙江新闻" group-title="待自查",浙江新闻
+# 可疑-序列未推进 | seq 360252370 to 360252370
+http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?zzhed
+#EXTINF:-1 tvg-name="浙江新闻" group-title="待自查",浙江新闻
+# 可疑-序列未推进 | seq 360252370 to 360252370
+https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?
+#EXTINF:-1 tvg-name="浙江新闻" group-title="待自查",浙江新闻
+# 可疑-序列未推进 | seq 360252370 to 360252370
+http://45.192.97.170:8880/play/11753.m3u8
+#EXTINF:-1 tvg-name="浙江新闻" group-title="待自查",浙江新闻
+# 可疑-序列未推进 | seq 287140055 to 287140055
+https://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江新闻" group-title="待自查",浙江新闻
+# 可疑-序列未推进 | seq 287140051 to 287140051
+https://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8
+#EXTINF:-1 tvg-name="浙江新闻" group-title="待自查",浙江新闻
+# 可疑-序列未推进 | seq 287140051 to 287140051
+http://45.192.97.170:8880/play/11751.m3u8
+#EXTINF:-1 tvg-name="浙江新闻" group-title="待自查",浙江新闻
+# 可疑-序列未推进 | seq 360252370 to 360252370
+http://45.192.97.170:8880/play/11752.m3u8
+#EXTINF:-1 tvg-name="浙江新闻" group-title="待自查",浙江新闻
+# 死-不稳 | seq -1 to 360252369
+http://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8
+#EXTINF:-1 tvg-name="浙江教科" group-title="待自查",浙江教科
+# 死-不稳 | seq -1 to 186415972
+https://ali-m-l.cztv.com/channels/lantian/channel005/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江教科" group-title="待自查",浙江教科
+# 可疑-序列未推进 | seq 186415972 to 186415972
+https://ali-m-l.cztv.com/channels/lantian/channel005/1080p.m3u8?
+#EXTINF:-1 tvg-name="之江纪录" group-title="待自查",之江纪录
+# 可疑-序列未推进 | seq 287140032 to 287140032
+https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8
+#EXTINF:-1 tvg-name="之江纪录" group-title="待自查",之江纪录
+# 可疑-序列未推进 | seq 360252198 to 360252198
+http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江国际" group-title="待自查",浙江国际
+# 可疑-序列未推进 | seq 360257096 to 360257096
+https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?
+#EXTINF:-1 tvg-name="浙江国际" group-title="待自查",浙江国际
+# 可疑-序列未推进 | seq 287140087 to 287140087
+https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江国际" group-title="待自查",浙江国际
+# 可疑-序列未推进 | seq 360257096 to 360257096
+http://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8
+#EXTINF:-1 tvg-name="浙江国际" group-title="待自查",浙江国际
+# 可疑-序列未推进 | seq 360257096 to 360257096
+http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江国际" group-title="待自查",浙江国际
+# 可疑-序列未推进 | seq 360257096 to 360257096
+http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?zzhed
+#EXTINF:-1 tvg-name="浙江国际" group-title="待自查",浙江国际
+# 可疑-序列未推进 | seq 360257096 to 360257096
+http://45.192.97.170:8880/play/11768.m3u8
+#EXTINF:-1 tvg-name="浙江国际" group-title="待自查",浙江国际
+# 可疑-序列未推进 | seq 360257096 to 360257096
+http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8
+#EXTINF:-1 tvg-name="浙江国际" group-title="待自查",浙江国际
+# 可疑-序列未推进 | seq 360257096 to 360257096
+http://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8?a=1000&d=4e3d476240659192311f471b7b63aec2&k=d26568bae9dd23dd781c769c148459b2&t=1683180450
+#EXTINF:-1 tvg-name="金华新闻综合" group-title="待自查",金华新闻综合
+# 可疑-序列未推进 | seq 381712292 to 381712292
+https://l.cztvcloud.com/channels/lantian/sxchannel07/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江留学" group-title="待自查",浙江留学
+# 可疑-序列未推进 | seq 188098763 to 188098763
+https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江民生休闲" group-title="待自查",浙江民生休闲
+# 可疑-序列未推进 | seq 359977923 to 359977923
+http://45.192.97.170:8880/play/11760.m3u8
+#EXTINF:-1 tvg-name="浙江民生休闲" group-title="待自查",浙江民生休闲
+# 可疑-序列未推进 | seq 359977923 to 359977923
+http://45.192.97.170:8880/play/11762.m3u8
+#EXTINF:-1 tvg-name="浙江民生休闲" group-title="待自查",浙江民生休闲
+# 可疑-序列未推进 | seq 287140053 to 287140053
+http://45.192.97.170:8880/play/11761.m3u8
+#EXTINF:-1 tvg-name="浙江民生休闲" group-title="待自查",浙江民生休闲
+# 可疑-序列未推进 | seq 359977923 to 359977923
+http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江民生休闲" group-title="待自查",浙江民生休闲
+# 可疑-序列未推进 | seq 287140053 to 287140053
+http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8
+#EXTINF:-1 tvg-name="浙江民生休闲" group-title="待自查",浙江民生休闲
+# 死-不稳 | seq -1 to 359976009
+http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8
+#EXTINF:-1 tvg-name="浙江数码时代" group-title="待自查",浙江数码时代
+# 死-不稳 | seq -1 to 287140032
+http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="浙江数码时代" group-title="待自查",浙江数码时代
+# 可疑-序列未推进 | seq 360252198 to 360252198
+http://45.192.97.170:8880/play/11754.m3u8
+#EXTINF:-1 tvg-name="浙江数码时代" group-title="待自查",浙江数码时代
+# 可疑-序列未推进 | seq 360252198 to 360252198
+https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8\r\n
+#EXTINF:-1 tvg-name="浙江教科影院" group-title="待自查",浙江教科影院
+# 可疑-序列未推进 | seq 359977931 to 359977931
+http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8?zzhed
+#EXTINF:-1 tvg-name="浙江教科影视" group-title="待自查",浙江教科影视
+# 可疑-序列未推进 | seq 359976018 to 359976018
+http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8
+#EXTINF:-1 tvg-name="浙江教科影视" group-title="待自查",浙江教科影视
+# 可疑-序列未推进 | seq 287140105 to 287140105
+http://45.192.97.170:8880/play/11767.m3u8
+#EXTINF:-1 tvg-name="浙江公共新闻" group-title="待自查",浙江公共新闻
+# 可疑-序列未推进 | seq 287140055 to 287140055
+http://45.192.97.170:8880/play/11769.m3u8
+#EXTINF:-1 tvg-name="浙江公共新闻" group-title="待自查",浙江公共新闻
+# 可疑-序列未推进 | seq 287140055 to 287140055
+http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8
+#EXTINF:-1 tvg-name="浙江遂昌" group-title="待自查",浙江遂昌
+# 可疑-序列未推进 | seq 321921449 to 321921449
+http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+#EXTINF:-1 tvg-name="遂昌综合" group-title="待自查",遂昌综合
+# 可疑-序列未推进 | seq 321921449 to 321921449
+http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed;http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8zzhed
+#EXTINF:-1 tvg-name="苍南新闻综合" group-title="待自查",苍南新闻综合
+# 可疑-序列未推进 | seq 295613361 to 295613361
+http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8
+#EXTINF:-1 tvg-name="苍南新闻综合" group-title="待自查",苍南新闻综合
+# 可疑-序列未推进 | seq 295613361 to 295613361
+http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="洞头综合" group-title="待自查",洞头综合
+# 可疑-序列未推进 | seq 296250990 to 296250990
+http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+#EXTINF:-1 tvg-name="洞头综合" group-title="待自查",洞头综合
+# 可疑-序列未推进 | seq 296250990 to 296250990
+http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="永嘉新闻综合" group-title="待自查",永嘉新闻综合
+# 可疑-序列未推进 | seq 277435057 to 277435057
+http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="永嘉新闻综合" group-title="待自查",永嘉新闻综合
+# 可疑-序列未推进 | seq 277435057 to 277435057
+http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8?zzhed&quot
+#EXTINF:-1 tvg-name="武义新闻综合" group-title="待自查",武义新闻综合
+# 死-不稳 | seq -1 to 278881567
+http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed\r\n
+#EXTINF:-1 tvg-name="普陀新闻综合" group-title="待自查",普陀新闻综合
+# 可疑-序列未推进 | seq 299722022 to 299722022
+http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="普陀新闻综合" group-title="待自查",普陀新闻综合
+# 可疑-序列未推进 | seq 299722022 to 299722022
+http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+#EXTINF:-1 tvg-name="文成综合" group-title="待自查",文成综合
+# 可疑-序列未推进 | seq 350756407 to 350756407
+http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="文成综合" group-title="待自查",文成综合
+# 可疑-序列未推进 | seq 350756407 to 350756407
+http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?fbl=
+#EXTINF:-1 tvg-name="开化国家公园" group-title="待自查",开化国家公园
+# 可疑-序列未推进 | seq 314498229 to 314498229
+http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8
+#EXTINF:-1 tvg-name="开化国家公园" group-title="待自查",开化国家公园
+# 可疑-序列未推进 | seq 314498229 to 314498229
+http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed
+#EXTINF:-1 tvg-name="庆元综合" group-title="待自查",庆元综合
+# 可疑-序列未推进 | seq 319838975 to 319838975
+http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed
+#EXTINF:-1 tvg-name="庆元综合" group-title="待自查",庆元综合
+# 可疑-序列未推进 | seq 319838975 to 319838975
+http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="庆元综合" group-title="待自查",庆元综合
+# 可疑-序列未推进 | seq 319838975 to 319838975
+http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+#EXTINF:-1 tvg-name="嵊泗综合" group-title="待自查",嵊泗综合
+# 可疑-序列未推进 | seq 247764604 to 247764604
+http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8
+#EXTINF:-1 tvg-name="余杭综合" group-title="待自查",余杭综合
+# 可疑-序列未推进 | seq 315944682 to 315944682
+http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl
+#EXTINF:-1 tvg-name="余姚综合" group-title="待自查",余姚综合
+# 可疑-序列未推进 | seq 298054998 to 298054998
+http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?
+#EXTINF:-1 tvg-name="余姚综合" group-title="待自查",余姚综合
+# 可疑-序列未推进 | seq 298054998 to 298054998
+http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+#EXTINF:-1 tvg-name="余姚综合" group-title="待自查",余姚综合
+# 可疑-序列未推进 | seq 298054998 to 298054998
+http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl
+#EXTINF:-1 tvg-name="余姚姚江文化" group-title="待自查",余姚姚江文化
+# 可疑-序列未推进 | seq 298054998 to 298054998
+https://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
+#EXTINF:-1 tvg-name="余姚姚江文化" group-title="待自查",余姚姚江文化
+# 可疑-序列未推进 | seq 249679148 to 249679148
+http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8zzhed
+#EXTINF:-1 tvg-name="中国蓝新闻" group-title="待自查",中国蓝新闻
+# 可疑-序列未推进 | seq 188098763 to 188098763
+https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8?
+#EXTINF:-1 tvg-name="浙江影视" group-title="待自查",浙江影视
+# 可疑-序列未推进 | seq 186415972 to 186415972
+http://45.192.97.170:8880/play/11750.m3u8
+#EXTINF:-1 tvg-name="之江记录" group-title="待自查",之江记录
+# 死-不稳 | seq -1 to 360252198
+http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8?
+#EXTINF:-1 tvg-name="YMG未来" group-title="待自查",YMG未来
+# 可疑-序列未推进 | seq 320654569 to 320654569
+http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?
+#EXTINF:-1 tvg-name="余杭新闻" group-title="待自查",余杭新闻
+# 可疑-序列未推进 | seq 315944682 to 315944682
+http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="余杭未来" group-title="待自查",余杭未来
+# 可疑-序列未推进 | seq 377802086 to 377802086
+http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?
+#EXTINF:-1 tvg-name="兰溪新闻" group-title="待自查",兰溪新闻
+# 可疑-序列未推进 | seq 377802086 to 377802086
+http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="平湖民生" group-title="待自查",平湖民生
+# 可疑-序列未推进 | seq 295465397 to 295465397
+http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="开化公园" group-title="待自查",开化公园
+# 可疑-序列未推进 | seq 314498229 to 314498229
+http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="开化新闻" group-title="待自查",开化新闻
+# 可疑-序列未推进 | seq 314497780 to 314497780
+http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="普陀新闻" group-title="待自查",普陀新闻
+# 可疑-序列未推进 | seq 299722022 to 299722022
+http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="苍南新闻" group-title="待自查",苍南新闻
+# 可疑-序列未推进 | seq 295613361 to 295613361
+http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8?zzhed?
+#EXTINF:-1 tvg-name="萧山综合" group-title="待自查",萧山综合
+# 可疑-序列未推进 | seq 152132578 to 152132578
+http://l.cztvcloud.com/channels/lantian/SXxiaoshan3/720p.m3u8
+#EXTINF:-1 tvg-name="文成二套" group-title="待自查",文成二套
+# 可疑-序列未推进 | seq 298005379 to 298005379
+http://l.cztvcloud.com/channels/lantian/SXwencheng2/720p.m3u8
+#EXTINF:-1 tvg-name="杭州余杭平安" group-title="待自查",杭州余杭平安
+# 可疑-序列未推进 | seq 230561574 to 230561574
+http://l.cztvcloud.com/channels/lantian/SXyuhang2/720p.m3u8
+#EXTINF:-1 tvg-name="菏泽新闻综合" group-title="待自查",菏泽新闻综合
+# 死-不稳 | seq -1 to -1
+http://live.hznet.tv:1935/live/live1/500k/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="菏泽经济生活" group-title="待自查",菏泽经济生活
+# 死-不稳 | seq -1 to 5003
+http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8?shandd
+#EXTINF:-1 tvg-name="淮安新闻综合" group-title="待自查",淮安新闻综合
+# 死-不稳 | seq -1 to -1
+http://139.155.176.95:1905/639731826
+#EXTINF:-1 tvg-name="淮安新闻综合" group-title="待自查",淮安新闻综合
+# 死-不稳 | seq -1 to -1
+http://www.ikerobot.com:1234/639731826
+#EXTINF:-1 tvg-name="海南少儿" group-title="待自查",海南少儿
+# 死-不稳 | seq -1 to 11751532
+http://hainan.lbds.us.ci/?id=7
+#EXTINF:-1 tvg-name="安顺新闻" group-title="待自查",安顺新闻
+# 死-不稳 | seq -1 to -1
+http://hplayer1.juyun.tv/camera/154379194.m3u8
+#EXTINF:-1 tvg-name="安顺新闻" group-title="待自查",安顺新闻
+# 死-不稳 | seq -1 to -1
+https://hplayer1.juyun.tv/camera/154379194.m3u8
+#EXTINF:-1 tvg-name="河北｜衡山" group-title="待自查",河北｜衡山
+# 死-不稳 | seq 5006 to -1
+http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8
+#EXTINF:-1 tvg-name="汶川新闻综合" group-title="待自查",汶川新闻综合
+# 可疑-序列未推进 | seq 2785 to 2785
+http://live.iwcmt.cn:90/live/zhxw.m3u8
+#EXTINF:-1 tvg-name="汶川新闻综合" group-title="待自查",汶川新闻综合
+# 可疑-序列未推进 | seq 2785 to 2785
+http://live.iwcmt.cn:90/live/zhxw.m3u8?zsicd
+#EXTINF:-1 tvg-name="泸县新闻综合" group-title="待自查",泸县新闻综合
+# 死-不稳 | seq 15825006 to -1
+http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8
+#EXTINF:-1 tvg-name="泸县新闻综合" group-title="待自查",泸县新闻综合
+# 死-不稳 | seq -1 to 15825006
+http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8?zsicd
+#EXTINF:-1 tvg-name="荥经综合" group-title="待自查",荥经综合
+# 可疑-序列未推进 | seq 8978534 to 8978534
+http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8
+#EXTINF:-1 tvg-name="滨海综艺" group-title="待自查",滨海综艺
+# 死-不稳 | seq -1 to -1
+https://traffic.jbh.tjbh.com/live/bhtv20/playlist.m3u8
+#EXTINF:-1 tvg-name="春晚2025" group-title="待自查",春晚2025
+# 可疑-序列未推进 | seq 0 to 0
+https://res.cctvnews.cctv.com/video/3005/record/cctv/merge1/133396667284143308839013005/8fbd6180bdef4da19f6155cf6b4652e1-4.m3u8
