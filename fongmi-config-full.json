@@ -1973,28 +1973,16 @@
   ],
   "lives": [
     {
-      "name": "全部直播·232组·25039条",
-      "url": "file:///sdcard/Download/MediaTV/MediaTV-geo-all.m3u"
-    },
-    {
       "name": "中国含港台·9716条·直连",
       "url": "file:///sdcard/Download/MediaTV/MediaTV-geo-cn.m3u"
     },
     {
+      "name": "全部直播·232组·25039条",
+      "url": "file:///sdcard/Download/MediaTV/MediaTV-geo-all.m3u"
+    },
+    {
       "name": "海外·15323条·需代理",
       "url": "file:///sdcard/Download/MediaTV/MediaTV-geo-intl.m3u"
-    },
-    {
-      "name": "远程·全部（raw）",
-      "url": "https://raw.githubusercontent.com/zjhstack/mytv-sources/main/live-geo.m3u"
-    },
-    {
-      "name": "远程·中国（raw）",
-      "url": "https://raw.githubusercontent.com/zjhstack/mytv-sources/main/live-geo-cn.m3u"
-    },
-    {
-      "name": "远程·海外需代理（raw）",
-      "url": "https://raw.githubusercontent.com/zjhstack/mytv-sources/main/live-geo-intl.m3u"
     }
   ],
   "flags": [],
