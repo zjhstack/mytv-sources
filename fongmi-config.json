@@ -7045,31 +7045,31 @@
     {
       "name": "MediaTV 直播细分 232组 25970条",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/zjhstack/mytv-sources@main/live-geo.m3u",
+      "url": "file:///sdcard/Download/MediaTV/MediaTV-geo-all.m3u",
       "ua": "okhttp/3.15"
     },
     {
       "name": "MediaTV 直播细分·中国港澳台",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/zjhstack/mytv-sources@main/live-geo-cn.m3u",
+      "url": "file:///sdcard/Download/MediaTV/MediaTV-geo-cn.m3u",
       "ua": "okhttp/3.15"
     },
     {
       "name": "MediaTV 直播细分·海外各国",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/zjhstack/mytv-sources@main/live-geo-intl.m3u",
+      "url": "file:///sdcard/Download/MediaTV/MediaTV-geo-intl.m3u",
       "ua": "okhttp/3.15"
     },
     {
       "name": "MediaTV 直播·全库 23392",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/zjhstack/mytv-sources@main/live-merged-epg.m3u",
+      "url": "file:///sdcard/Download/MediaTV/MediaTV-live-23392.m3u",
       "ua": "okhttp/3.15"
     },
     {
       "name": "MediaTV 直播·央视卫视精选 4606",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/zjhstack/mytv-sources@main/live-tv-4054.m3u",
+      "url": "file:///sdcard/Download/MediaTV/MediaTV-live-tv-4606.m3u",
       "ua": "okhttp/3.15"
     }
   ],
