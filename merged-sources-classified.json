@@ -2499,6 +2499,36 @@
       "quickSearch": 1,
       "filterable": 1,
       "playerType": 2
+    },
+    {
+      "key": "s251",
+      "name": "01 综合影视｜39.105.18.5:5565",
+      "type": 1,
+      "api": "http://39.105.18.5:5565/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s252",
+      "name": "01 综合影视｜8.134.205.252:39466",
+      "type": 1,
+      "api": "http://8.134.205.252:39466/pz/sx4k.php/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s253",
+      "name": "01 综合影视｜FFZY·裸域",
+      "type": 1,
+      "api": "https://www.ffzy.tv/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
     }
   ]
 }
