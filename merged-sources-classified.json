@@ -1472,6 +1472,16 @@
     },
     {
       "key": "s148",
+      "name": "01 综合影视｜天翼资源",
+      "type": 1,
+      "api": "https://tyyszyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s149",
       "name": "01 综合影视｜无尽资源",
       "type": 1,
       "api": "https://api.wujinapi.com/api.php/provide/vod",
@@ -1481,7 +1491,7 @@
       "playerType": 2
     },
     {
-      "key": "s149",
+      "key": "s150",
       "name": "01 综合影视｜无尽资源·cc",
       "type": 1,
       "api": "https://wsyzy.cc/api.php/provide/vod",
@@ -1491,7 +1501,7 @@
       "playerType": 2
     },
     {
-      "key": "s150",
+      "key": "s151",
       "name": "01 综合影视｜无尽资源·m3u8备路",
       "type": 1,
       "api": "https://api.wujinapi.com/api.php/provide/vod/from/wjm3u8",
@@ -1501,7 +1511,7 @@
       "playerType": 2
     },
     {
-      "key": "s151",
+      "key": "s152",
       "name": "01 综合影视｜无尽NET",
       "type": 1,
       "api": "https://api.wujinapi.net/api.php/provide/vod",
@@ -1511,7 +1521,7 @@
       "playerType": 2
     },
     {
-      "key": "s152",
+      "key": "s153",
       "name": "01 综合影视｜鸭鸭资源",
       "type": 1,
       "api": "https://cj.yayazy.net/api.php/provide/vod/",
@@ -1521,7 +1531,7 @@
       "playerType": 2
     },
     {
-      "key": "s153",
+      "key": "s154",
       "name": "01 综合影视｜鸭鸭资源1",
       "type": 1,
       "api": "https://yayazy1.com/api.php/provide/vod",
@@ -1531,7 +1541,7 @@
       "playerType": 2
     },
     {
-      "key": "s154",
+      "key": "s155",
       "name": "01 综合影视｜鸭鸭资源2",
       "type": 1,
       "api": "https://yayazy2.com/api.php/provide/vod/at/xml",
@@ -1541,7 +1551,7 @@
       "playerType": 2
     },
     {
-      "key": "s155",
+      "key": "s156",
       "name": "01 综合影视｜鸭鸭资源6·com",
       "type": 1,
       "api": "https://yayazy6.com/api.php/provide/vod",
@@ -1551,7 +1561,7 @@
       "playerType": 2
     },
     {
-      "key": "s156",
+      "key": "s157",
       "name": "01 综合影视｜鸭鸭资源8·com",
       "type": 1,
       "api": "https://yayazy8.com/api.php/provide/vod",
@@ -1561,7 +1571,7 @@
       "playerType": 2
     },
     {
-      "key": "s157",
+      "key": "s158",
       "name": "01 综合影视｜淫水机",
       "type": 1,
       "api": "https://www.xrbsp.com/api/xml.php",
@@ -1571,7 +1581,7 @@
       "playerType": 2
     },
     {
-      "key": "s158",
+      "key": "s159",
       "name": "01 综合影视｜优质资源",
       "type": 1,
       "api": "https://api.yyzy-tv.vip/inc/apijson.php",
@@ -1581,7 +1591,7 @@
       "playerType": 2
     },
     {
-      "key": "s159",
+      "key": "s160",
       "name": "01 综合影视｜优质资源┃刺桐",
       "type": 1,
       "api": "https://api.yyzy-tv.vip/inc/api_mac10_all.php",
@@ -1591,7 +1601,7 @@
       "playerType": 2
     },
     {
-      "key": "s160",
+      "key": "s161",
       "name": "01 综合影视｜api.11bat.com",
       "type": 1,
       "api": "http://api.11bat.com/api.php/provide/vod",
@@ -1601,7 +1611,7 @@
       "playerType": 2
     },
     {
-      "key": "s161",
+      "key": "s162",
       "name": "01 综合影视｜apilj.com",
       "type": 1,
       "api": "http://apilj.com/api.php/provide/vod",
@@ -1611,7 +1621,7 @@
       "playerType": 2
     },
     {
-      "key": "s162",
+      "key": "s163",
       "name": "01 综合影视｜🅱️非凡影集",
       "type": 1,
       "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/",
@@ -1621,7 +1631,17 @@
       "playerType": 2
     },
     {
-      "key": "s163",
+      "key": "s164",
+      "name": "01 综合影视｜bf资源",
+      "type": 1,
+      "api": "https://apibfzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s165",
       "name": "01 综合影视｜ffzy资源",
       "type": 1,
       "api": "http://ffzy.tv/api.php/provide/vod",
@@ -1631,7 +1651,17 @@
       "playerType": 2
     },
     {
-      "key": "s164",
+      "key": "s166",
+      "name": "01 综合影视｜huyaapi",
+      "type": 1,
+      "api": "https://www.huyaapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s167",
       "name": "01 综合影视｜iKun资源",
       "type": 1,
       "api": "https://ikunzy.cc/api.php/provide/vod",
@@ -1641,7 +1671,7 @@
       "playerType": 2
     },
     {
-      "key": "s165",
+      "key": "s168",
       "name": "01 综合影视｜IP站154",
       "type": 1,
       "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
@@ -1651,7 +1681,7 @@
       "playerType": 2
     },
     {
-      "key": "s166",
+      "key": "s169",
       "name": "01 综合影视｜jisuzy资源",
       "type": 1,
       "api": "https://www.jisuzy.tv/api.php/provide/vod",
@@ -1661,7 +1691,7 @@
       "playerType": 2
     },
     {
-      "key": "s167",
+      "key": "s170",
       "name": "01 综合影视｜jszy333资源",
       "type": 1,
       "api": "https://www.jszy333.com/api.php/provide/vod",
@@ -1671,7 +1701,7 @@
       "playerType": 2
     },
     {
-      "key": "s168",
+      "key": "s171",
       "name": "01 综合影视｜jszy666资源",
       "type": 1,
       "api": "https://www.jszy666.com/api.php/provide/vod",
@@ -1681,7 +1711,27 @@
       "playerType": 2
     },
     {
-      "key": "s169",
+      "key": "s172",
+      "name": "01 综合影视｜lovedan",
+      "type": 1,
+      "api": "https://www.lovedan.net/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s173",
+      "name": "01 综合影视｜lz资源",
+      "type": 1,
+      "api": "https://lzzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s174",
       "name": "01 综合影视｜wsyzy资源",
       "type": 1,
       "api": "https://api.wsyzy.net/api.php/provide/vod",
@@ -1691,7 +1741,7 @@
       "playerType": 2
     },
     {
-      "key": "s170",
+      "key": "s175",
       "name": "01 综合影视｜www.iqiyizyapi.com",
       "type": 1,
       "api": "https://www.iqiyizyapi.com/api.php/provide/vod",
@@ -1701,7 +1751,7 @@
       "playerType": 2
     },
     {
-      "key": "s171",
+      "key": "s176",
       "name": "01 综合影视｜zuida资源",
       "type": 1,
       "api": "https://zuida.xyz/api.php/provide/vod",
@@ -1711,7 +1761,17 @@
       "playerType": 2
     },
     {
-      "key": "s172",
+      "key": "s177",
+      "name": "01 综合影视｜zuidapi",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s178",
       "name": "02 影院蓝光｜【Xboy】电影天堂",
       "type": 1,
       "api": "https://tv2.910501.xyz/clean/dyttzy/",
@@ -1721,7 +1781,7 @@
       "playerType": 2
     },
     {
-      "key": "s173",
+      "key": "s179",
       "name": "02 影院蓝光｜🧿艾旦┃蓝光",
       "type": 1,
       "api": "https://lovedan.net/api.php/provide/vod",
@@ -1731,7 +1791,7 @@
       "playerType": 2
     },
     {
-      "key": "s174",
+      "key": "s180",
       "name": "02 影院蓝光｜电影天堂·tv镜像",
       "type": 1,
       "api": "http://dyttzy.tv/api.php/provide/vod",
@@ -1741,7 +1801,7 @@
       "playerType": 2
     },
     {
-      "key": "s175",
+      "key": "s181",
       "name": "02 影院蓝光｜电影天堂·www.dyttzy3.tv",
       "type": 1,
       "api": "http://www.dyttzy3.tv/api.php/provide/vod",
@@ -1751,7 +1811,7 @@
       "playerType": 2
     },
     {
-      "key": "s176",
+      "key": "s182",
       "name": "02 影院蓝光｜电影天堂3·tv镜像",
       "type": 1,
       "api": "http://dyttzy3.tv/api.php/provide/vod",
@@ -1761,7 +1821,7 @@
       "playerType": 2
     },
     {
-      "key": "s177",
+      "key": "s183",
       "name": "02 影院蓝光｜电影天堂5·tv",
       "type": 1,
       "api": "https://dyttzy5.tv/api.php/provide/vod",
@@ -1771,7 +1831,7 @@
       "playerType": 2
     },
     {
-      "key": "s178",
+      "key": "s184",
       "name": "02 影院蓝光｜新4K 影视",
       "type": 1,
       "api": "http://cmsyun2.qijiyun.vip/api.php/provide/vod/",
@@ -1781,7 +1841,7 @@
       "playerType": 2
     },
     {
-      "key": "s179",
+      "key": "s185",
       "name": "02 影院蓝光｜影视 • 星光4K[直连]",
       "type": 1,
       "api": "https://xkykmovie.com/api/maccms",
@@ -1791,7 +1851,7 @@
       "playerType": 2
     },
     {
-      "key": "s180",
+      "key": "s186",
       "name": "05 成人擦边｜【资源站】番号资源站",
       "type": 1,
       "api": "http://fhapi9.com/api.php/provide/vod/",
@@ -1801,7 +1861,7 @@
       "playerType": 2
     },
     {
-      "key": "s181",
+      "key": "s187",
       "name": "05 成人擦边｜【资源站】黑料资源站",
       "type": 1,
       "api": "https://heiliaozyapi.com/api.php/provide/vod",
@@ -1811,7 +1871,7 @@
       "playerType": 2
     },
     {
-      "key": "s182",
+      "key": "s188",
       "name": "05 成人擦边｜【资源站2】老色X资源站",
       "type": 1,
       "api": "https://apilsbzy1.com/api.php/provide/vod/",
@@ -1821,7 +1881,7 @@
       "playerType": 2
     },
     {
-      "key": "s183",
+      "key": "s189",
       "name": "05 成人擦边｜【Inliang】成人06",
       "type": 1,
       "api": "http://apilj.com/api.php/provide/vod/at/json/",
@@ -1831,7 +1891,7 @@
       "playerType": 2
     },
     {
-      "key": "s184",
+      "key": "s190",
       "name": "05 成人擦边｜【LunaTV】🔞-老色逼-",
       "type": 1,
       "api": "https://apilsbzy1.com/api.php/provide/vod",
@@ -1841,7 +1901,7 @@
       "playerType": 2
     },
     {
-      "key": "s185",
+      "key": "s191",
       "name": "05 成人擦边｜【LunaTV】🔞白嫖资源",
       "type": 1,
       "api": "https://www.kxgav.com/api/json.php",
@@ -1851,7 +1911,7 @@
       "playerType": 2
     },
     {
-      "key": "s186",
+      "key": "s192",
       "name": "05 成人擦边｜【LunaTV】🔞滴滴资源",
       "type": 1,
       "api": "https://api.ddapi.cc/api.php/provide/vod",
@@ -1861,7 +1921,7 @@
       "playerType": 2
     },
     {
-      "key": "s187",
+      "key": "s193",
       "name": "05 成人擦边｜【LunaTV】🔞豆豆资源",
       "type": 1,
       "api": "https://api.douapi.cc/api.php/provide/vod",
@@ -1871,7 +1931,7 @@
       "playerType": 2
     },
     {
-      "key": "s188",
+      "key": "s194",
       "name": "05 成人擦边｜【LunaTV】🔞番号资源",
       "type": 1,
       "api": "http://fhapi9.com/api.php/provide/vod",
@@ -1881,7 +1941,7 @@
       "playerType": 2
     },
     {
-      "key": "s189",
+      "key": "s195",
       "name": "05 成人擦边｜【LunaTV】🔞小鸡资源",
       "type": 1,
       "api": "https://api.xiaojizy.live/provide/vod",
@@ -1891,7 +1951,7 @@
       "playerType": 2
     },
     {
-      "key": "s190",
+      "key": "s196",
       "name": "05 成人擦边｜【LunaTV】🔞jkun资源",
       "type": 1,
       "api": "https://jkunzyapi.com/api.php/provide/vod",
@@ -1901,7 +1961,7 @@
       "playerType": 2
     },
     {
-      "key": "s191",
+      "key": "s197",
       "name": "05 成人擦边｜【LunaTV2】🔞 CK-资源",
       "type": 1,
       "api": "https://ckzy.me/api.php/provide/vod",
@@ -1911,7 +1971,7 @@
       "playerType": 2
     },
     {
-      "key": "s192",
+      "key": "s198",
       "name": "05 成人擦边｜【LunaTV2】🔞-奥斯卡-",
       "type": 1,
       "api": "https://aosikazy.com/api.php/provide/vod",
@@ -1921,7 +1981,7 @@
       "playerType": 2
     },
     {
-      "key": "s193",
+      "key": "s199",
       "name": "05 成人擦边｜【LunaTV2】🔞-大奶子-",
       "type": 1,
       "api": "https://apidanaizi.com/api.php/provide/vod",
@@ -1931,7 +1991,7 @@
       "playerType": 2
     },
     {
-      "key": "s194",
+      "key": "s200",
       "name": "05 成人擦边｜【LunaTV2】🔞大地资源",
       "type": 1,
       "api": "https://dadiapi.com/feifei",
@@ -1941,7 +2001,7 @@
       "playerType": 2
     },
     {
-      "key": "s195",
+      "key": "s201",
       "name": "05 成人擦边｜【LunaTV2】🔞辣椒资源",
       "type": 1,
       "api": "https://apilj.com/api.php/provide/vod",
@@ -1951,7 +2011,7 @@
       "playerType": 2
     },
     {
-      "key": "s196",
+      "key": "s202",
       "name": "05 成人擦边｜【LunaTV2】🔞色猫资源",
       "type": 1,
       "api": "https://caiji.semaozy.net/inc/apijson_vod.php/provide/vod",
@@ -1961,7 +2021,7 @@
       "playerType": 2
     },
     {
-      "key": "s197",
+      "key": "s203",
       "name": "05 成人擦边｜【LunaTV2】🔞桃花资源",
       "type": 1,
       "api": "https://thzy1.me/api.php/provide/vod",
@@ -1971,7 +2031,7 @@
       "playerType": 2
     },
     {
-      "key": "s198",
+      "key": "s204",
       "name": "05 成人擦边｜🔞PGX电影",
       "type": 1,
       "api": "https://www.pgxdy.com/api/xml.php",
@@ -1981,7 +2041,7 @@
       "playerType": 2
     },
     {
-      "key": "s199",
+      "key": "s205",
       "name": "05 成人擦边｜成人06",
       "type": 1,
       "api": "http://apilj.com/api.php/provide/vod/at/json",
@@ -1991,7 +2051,7 @@
       "playerType": 2
     },
     {
-      "key": "s200",
+      "key": "s206",
       "name": "05 成人擦边｜成人24",
       "type": 1,
       "api": "http://shayuapi.com/api.php/provide/vod",
@@ -2001,7 +2061,7 @@
       "playerType": 2
     },
     {
-      "key": "s201",
+      "key": "s207",
       "name": "05 成人擦边｜番号资源(卡切)",
       "type": 1,
       "api": "http://fhapi9.com/api.php/provide/vod/at/json",
@@ -2011,7 +2071,7 @@
       "playerType": 2
     },
     {
-      "key": "s202",
+      "key": "s208",
       "name": "05 成人擦边｜黑料",
       "type": 1,
       "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
@@ -2021,7 +2081,7 @@
       "playerType": 2
     },
     {
-      "key": "s203",
+      "key": "s209",
       "name": "05 成人擦边｜金鹰资源·裸域tv",
       "type": 1,
       "api": "https://jinyingzy.tv/api.php/provide/vod",
@@ -2031,7 +2091,7 @@
       "playerType": 2
     },
     {
-      "key": "s204",
+      "key": "s210",
       "name": "05 成人擦边｜杏吧资源",
       "type": 1,
       "api": "https://xingba222.com/api.php/provide/vod/at/xml",
@@ -2041,7 +2101,7 @@
       "playerType": 2
     },
     {
-      "key": "s205",
+      "key": "s211",
       "name": "06 直播聚合｜api.juliang.live",
       "type": 1,
       "api": "https://api.juliang.live/api/provide/vod",
