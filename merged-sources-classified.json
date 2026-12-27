@@ -2229,6 +2229,276 @@
       "quickSearch": 1,
       "filterable": 1,
       "playerType": 2
+    },
+    {
+      "key": "s224",
+      "name": "01 综合影视｜快车资源",
+      "type": 1,
+      "api": "http://kuaichezy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s225",
+      "name": "01 综合影视｜IP资源23.224.101.30",
+      "type": 1,
+      "api": "http://23.224.101.30/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s226",
+      "name": "01 综合影视｜Zeqaht资源",
+      "type": 1,
+      "api": "https://api.zeqaht.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s227",
+      "name": "01 综合影视｜暴风备用S",
+      "type": 1,
+      "api": "https://beiyong.slapibf.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s228",
+      "name": "01 综合影视｜日日影视采集",
+      "type": 1,
+      "api": "https://bycj.rytvapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s229",
+      "name": "01 综合影视｜好华资源",
+      "type": 1,
+      "api": "https://haohuazy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s230",
+      "name": "01 综合影视｜好华资源2",
+      "type": 1,
+      "api": "https://haohuaziyuan.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s231",
+      "name": "01 综合影视｜黄石快看888",
+      "type": 1,
+      "api": "https://hsckzy888.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s232",
+      "name": "01 综合影视｜极品VIP1",
+      "type": 1,
+      "api": "https://jipinvip1.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s233",
+      "name": "01 综合影视｜极速资源2",
+      "type": 1,
+      "api": "https://jisuziyuan.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s234",
+      "name": "01 综合影视｜极速资源TV",
+      "type": 1,
+      "api": "https://jisuzy.tv/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s235",
+      "name": "01 综合影视｜极速资源666",
+      "type": 1,
+      "api": "https://jszy666.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s236",
+      "name": "01 综合影视｜量子资源2",
+      "type": 1,
+      "api": "https://lzizy2.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s237",
+      "name": "01 综合影视｜量子资源TV",
+      "type": 1,
+      "api": "https://lzzy.tv/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s238",
+      "name": "01 综合影视｜牛牛资源1",
+      "type": 1,
+      "api": "https://niuniuzy1.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s239",
+      "name": "01 综合影视｜牛牛资源3",
+      "type": 1,
+      "api": "https://niuniuzy3.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s240",
+      "name": "01 综合影视｜牛牛资源4",
+      "type": 1,
+      "api": "https://niuniuzy4.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s241",
+      "name": "01 综合影视｜牛牛资源5",
+      "type": 1,
+      "api": "https://niuniuzy5.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s242",
+      "name": "01 综合影视｜牛牛资源8",
+      "type": 1,
+      "api": "https://niuniuzy8.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s243",
+      "name": "01 综合影视｜OK资源网",
+      "type": 1,
+      "api": "https://okzyw.net/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s244",
+      "name": "01 综合影视｜速播资源",
+      "type": 1,
+      "api": "https://suboziyuan.net/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s245",
+      "name": "01 综合影视｜索尼资源",
+      "type": 1,
+      "api": "https://suonizy.cc/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s246",
+      "name": "01 综合影视｜太乙资源1",
+      "type": 1,
+      "api": "https://tyyszy1.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s247",
+      "name": "01 综合影视｜CK资源1",
+      "type": 1,
+      "api": "https://ckzy1.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s248",
+      "name": "01 综合影视｜HL资源",
+      "type": 1,
+      "api": "https://hlzy.my/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s249",
+      "name": "01 综合影视｜西番影视",
+      "type": 1,
+      "api": "https://xifanys.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "s250",
+      "name": "01 综合影视｜雅雅资源7",
+      "type": 1,
+      "api": "https://yayazy7.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
     }
   ]
 }
