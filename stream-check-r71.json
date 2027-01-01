@@ -1,0 +1,1774 @@
+[
+ {
+  "key": "s006",
+  "name": "01 其他资源站｜【资源站2】奥斯卡资源站",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s002",
+  "name": "01 其他资源站｜【牛虎】西瓜资源",
+  "sample": "出租车司机",
+  "url": "https://svip.xgplay20.com/play/62262_rfB8WcAQaZK_tJhFA9",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s007",
+  "name": "01 其他资源站｜【资源站2】番茄资源站",
+  "sample": "",
+  "url": "https://fqm3u8.cc/20261103/3990852283e67823/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s001",
+  "name": "01 其他资源站｜【牛虎】大众影视",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s003",
+  "name": "01 其他资源站｜【易鸣】U酷资源",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s004",
+  "name": "01 其他资源站｜【资源站】155资源站",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s009",
+  "name": "01 其他资源站｜【Inliang】♥滴滴(直连)",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s011",
+  "name": "01 其他资源站｜【LunaTV】🎬U酷影视",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s013",
+  "name": "01 其他资源站｜第一资源",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s023",
+  "name": "01 其他资源站｜api.11bat.com",
+  "sample": "",
+  "url": "https://2612.lajiao2026.com/20261231/pLtURzcD/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s026",
+  "name": "01 其他资源站｜IP站154",
+  "sample": "小明和外星阿绿的搞笑日常",
+  "url": "https://v.youku.com/v_show/id_XNjQ4OTI5MzAwOA==.html",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s025",
+  "name": "01 其他资源站｜iKun资源",
+  "sample": "2026 MBC歌谣大祭典",
+  "url": "https://bfikuncdn.com/20270101/VsQJBMuE/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s014",
+  "name": "01 其他资源站｜嘿嘿 ／ 采集",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s015",
+  "name": "01 其他资源站｜火速资源",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s016",
+  "name": "01 其他资源站｜墨斗资源",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s018",
+  "name": "01 其他资源站｜无尽资源·cc",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s031",
+  "name": "01 其他资源站｜新4K 影视",
+  "sample": "重生密碼",
+  "url": "http://lie.yuyun4kmaopan.qijiyun.vip/d/hcy/FtkzJnFk64dxjH1NlxjxM5KBFIea0OvVc/10%25204K%25E",
+  "verdict": "STREAM_video/x-matroska",
+  "code": 200
+ },
+ {
+  "key": "s035",
+  "name": "01 其他资源站｜IP资源23.224.101.30",
+  "sample": "兄妹",
+  "url": "https://v.lzcdn27.com/share/62183b6f8eac509a3806ee43fe6d3778",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s033",
+  "name": "01 其他资源站｜api.juliang.live",
+  "sample": "大富翁世界旅行2",
+  "url": "https://jimaoys90.com/public/playback/4c490df7d3c51b27f48b518e9b0cc473/smart.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s028",
+  "name": "01 其他资源站｜OK资源",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s036",
+  "name": "01 其他资源站｜Zeqaht资源",
+  "sample": "罗布奥特曼",
+  "url": "https://ppvod01.6g9ba6.com/splitOut/20270102/1464063/V20270102025135671281464063/index.m3u",
+  "verdict": "STREAM_ENOTFOUND",
+  "code": null
+ },
+ {
+  "key": "s029",
+  "name": "01 其他资源站｜wsyzy资源",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s037",
+  "name": "01 其他资源站｜日日影视采集",
+  "sample": "人生崩坏指南",
+  "url": "https://svip.ryiplay22.com/20270101/75_065fd9d0/index.m3u8",
+  "verdict": "STREAM_404",
+  "code": 404
+ },
+ {
+  "key": "s034",
+  "name": "01 其他资源站｜快车资源",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s038",
+  "name": "01 其他资源站｜好华资源",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s039",
+  "name": "01 其他资源站｜好华资源2",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s041",
+  "name": "01 其他资源站｜极速资源2",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s045",
+  "name": "01 其他资源站｜西番影视",
+  "sample": "2027浙江卫视跨年演唱会",
+  "url": "https://v.qq.com/x/cover/mzc002006ynr5d8/v41038ze4yk.html",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s042",
+  "name": "01 其他资源站｜OK资源网",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s005",
+  "name": "01 其他资源站｜【资源站】百花资源站 ·需代理",
+  "verdict": "DETAIL_ERR"
+ },
+ {
+  "key": "s046",
+  "name": "01 其他资源站｜39.105.18.5:5565",
+  "sample": "一千零一夜1990",
+  "url": "https://vip.dytt-network.com/20261224/43817_e86a584c/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s234",
+  "name": "01 其他资源站｜VN资源·vnzyz",
+  "sample": "",
+  "url": "https://qzpwa-hw.point-memory.com/20190317/huanya/s11/XQW/h_210sino00373/h_210sino00373/in",
+  "verdict": "STREAM_404",
+  "code": 404
+ },
+ {
+  "key": "s010",
+  "name": "01 其他资源站｜【Inliang】💕jkun(直连) ·需代理",
+  "sample": "辛尤里cos修女忏悔吧",
+  "url": "https://sryndbsfvd.com/20261231/vMyC04Ax/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s017",
+  "name": "01 其他资源站｜太乙资源 ·需代理",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s043",
+  "name": "01 其他资源站｜索尼资源",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s040",
+  "name": "01 其他资源站｜黄石快看888 ·需代理",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s022",
+  "name": "01 其他资源站｜玉兔资源 ·需代理",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s044",
+  "name": "01 其他资源站｜CK资源1",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s019",
+  "name": "01 其他资源站｜一号资源 ·需代理",
+  "sample": "我解甲归田后这江山乱了谁来救",
+  "url": "https://vod12.wgslsw.com/20270101/7EP7JJGKM993/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s226",
+  "name": "01 其他资源站｜魔都·moduapi ·需代理",
+  "sample": "你最后留下的歌",
+  "url": "https://play.modujx17.com/20270101/ztzoVlgl/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s237",
+  "name": "01 其他资源站｜电影资源·7772888 ·需代理",
+  "sample": "明日乐园",
+  "url": "https://vv.jisuzyv.com/play/b68zwE7e/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s236",
+  "name": "01 其他资源站｜淘片·taopianapi ·需代理",
+  "sample": "双城记 2026",
+  "url": "https://sd8.taopianplay1.com:43333/c56b1bc09da3/HD/2026-09-18/15/be3dcf758676/5b47b950e78f",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s051",
+  "name": "02 Xboy合集｜【Xboy】暴风资源",
+  "sample": "就算是哥哥有爱就没问题了对吧",
+  "url": "https://v.fengbao16.com/video/jiusuanshigegeyouaijiumeiwentiliaoduiba/08f711699557/index.m",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s049",
+  "name": "02 Xboy合集｜【Xboy】360资源",
+  "sample": "2026 MBC歌谣大祭典",
+  "url": "https://vod1.maowushi.com/20270101/iP37eyD3/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s050",
+  "name": "02 Xboy合集｜【Xboy】爱奇艺",
+  "sample": "复仇者联盟5",
+  "url": "https://play.ly166.com:65/videos/20270101/6b37cd5efc050207355b8c2a/62477e/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s052",
+  "name": "02 Xboy合集｜【Xboy】非凡影视",
+  "sample": "末世孤雄",
+  "url": "https://setup.ffzy-ting.com/share/e6bea2c1292f6aa9e142a8ba4f1e1c41",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s055",
+  "name": "02 Xboy合集｜【Xboy】红牛资源",
+  "sample": "孤独的美食家2027新春特别篇",
+  "url": "https://hn.bfvvs.com/play/e5y1Gnxe",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s053",
+  "name": "02 Xboy合集｜【Xboy】光速资源",
+  "sample": "恶魔纹章",
+  "url": "https://v.gsuus.com/play/dyP61kEb",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s054",
+  "name": "02 Xboy合集｜【Xboy】豪华资源",
+  "sample": "恶魔纹章",
+  "url": "https://play.hhuus.com/play/dBB8KEkd",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s057",
+  "name": "02 Xboy合集｜【Xboy】金鹰点播",
+  "sample": "恶魔纹章",
+  "url": "https://hd.kuktxu.com/play/aADQJO3e",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s058",
+  "name": "02 Xboy合集｜【Xboy】量子资源",
+  "sample": "人生崩坏指南",
+  "url": "https://v.lzv41.com/20270102/Pm8NDf1p/index.html",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s056",
+  "name": "02 Xboy合集｜【Xboy】极速资源",
+  "sample": "恶魔纹章",
+  "url": "https://vv.jisuzyv.com/play/bDkYMEya",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s008",
+  "name": "01 其他资源站｜【资源站2】辣椒资源站 ·需代理",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s060",
+  "name": "02 Xboy合集｜【Xboy】如意资源",
+  "sample": "人生崩坏指南",
+  "url": "https://svip.ryiplay22.com/20270101/75_065fd9d0/index.m3u8",
+  "verdict": "STREAM_404",
+  "code": 404
+ },
+ {
+  "key": "s059",
+  "name": "02 Xboy合集｜【Xboy】魔都资源",
+  "sample": "你最后留下的歌",
+  "url": "https://play.modujx17.com/20270101/ztzoVlgl/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s061",
+  "name": "02 Xboy合集｜【Xboy】速博资源",
+  "sample": "恶魔纹章",
+  "url": "https://play.xluuss.com/play/azpB2lZd",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s062",
+  "name": "02 Xboy合集｜【Xboy】新浪资源",
+  "sample": "恶魔纹章",
+  "url": "https://play.xluuss.com/play/azpB2lZd",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s065",
+  "name": "02 Xboy合集｜【Xboy】U酷资源",
+  "sample": "冷藏",
+  "url": "https://ukzy.ukubf8.com/share/GnN7PYDXee",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s070",
+  "name": "03 360系列｜【LunaTV2】🎬360 资源",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s066",
+  "name": "02 Xboy合集｜【Xboy】电影天堂",
+  "sample": "人生崩坏指南",
+  "url": "https://play.dyttzyv.com/share/290b0d6d460ed53447a23cd1980276ee",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s064",
+  "name": "02 Xboy合集｜【Xboy】iKun资源",
+  "sample": "2026 MBC歌谣大祭典",
+  "url": "https://bfikuncdn.com/20270101/VsQJBMuE/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s069",
+  "name": "03 360系列｜【Inliang】360资源",
+  "sample": "2026 MBC歌谣大祭典",
+  "url": "https://vod1.maowushi.com/20270101/iP37eyD3/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s068",
+  "name": "03 360系列｜【Inliang】🦚360┃采集",
+  "sample": "2026 MBC歌谣大祭典",
+  "url": "https://vod1.maowushi.com/20270101/iP37eyD3/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s072",
+  "name": "03 360系列｜360资源·net镜像",
+  "sample": "2026 MBC歌谣大祭典",
+  "url": "https://vod1.maowushi.com/20270101/iP37eyD3/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s071",
+  "name": "03 360系列｜360采集·荐片",
+  "sample": "2026 MBC歌谣大祭典",
+  "url": "https://vod1.maowushi.com/20270101/iP37eyD3/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s074",
+  "name": "03 360系列｜360资源1",
+  "sample": "2026 MBC歌谣大祭典",
+  "url": "https://vod1.maowushi.com/20270101/iP37eyD3/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s024",
+  "name": "01 其他资源站｜apilj.com ·需代理",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s075",
+  "name": "03 360系列｜360资源2",
+  "sample": "2026 MBC歌谣大祭典",
+  "url": "https://vod1.maowushi.com/20270101/iP37eyD3/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s081",
+  "name": "03 360系列｜360资源站",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s077",
+  "name": "03 360系列｜360资源4·com",
+  "sample": "2026 MBC歌谣大祭典",
+  "url": "https://vod1.maowushi.com/20270101/iP37eyD3/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s078",
+  "name": "03 360系列｜360资源6·com",
+  "sample": "2026 MBC歌谣大祭典",
+  "url": "https://vod1.maowushi.com/20270101/iP37eyD3/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s076",
+  "name": "03 360系列｜360资源3",
+  "sample": "2026 MBC歌谣大祭典",
+  "url": "https://vod1.maowushi.com/20270101/iP37eyD3/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s080",
+  "name": "03 360系列｜360资源9·com",
+  "sample": "2026 MBC歌谣大祭典",
+  "url": "https://vod1.maowushi.com/20270101/iP37eyD3/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s082",
+  "name": "03 360系列｜360zyzz资源新",
+  "verdict": "DETAIL_ERR"
+ },
+ {
+  "key": "s067",
+  "name": "03 360系列｜【Inliang】🍀｜360｜采集 ·需代理",
+  "sample": "2026 MBC歌谣大祭典",
+  "url": "https://vod1.maowushi.com/20270101/iP37eyD3/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s073",
+  "name": "03 360系列｜360资源·tv镜像 ·需代理",
+  "verdict": "DETAIL_ERR"
+ },
+ {
+  "key": "s079",
+  "name": "03 360系列｜360资源8·com ·需代理",
+  "verdict": "DETAIL_ERR"
+ },
+ {
+  "key": "s239",
+  "name": "03 360系列｜360·360zy3",
+  "sample": "2026 MBC歌谣大祭典",
+  "url": "https://vod1.maowushi.com/20270101/iP37eyD3/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s085",
+  "name": "04 非凡系列｜补源·ffzy3.tv",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s084",
+  "name": "04 非凡系列｜【Inliang】影视 • 非凡[直连]",
+  "sample": "末世孤雄",
+  "url": "https://setup.ffzy-ting.com/share/e6bea2c1292f6aa9e142a8ba4f1e1c41",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s083",
+  "name": "04 非凡系列｜【Inliang】非凡2",
+  "sample": "末世孤雄",
+  "url": "https://setup.ffzy-ting.com/share/e6bea2c1292f6aa9e142a8ba4f1e1c41",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s092",
+  "name": "04 非凡系列｜ffzy资源",
+  "sample": "末世孤雄",
+  "url": "https://setup.ffzy-ting.com/share/e6bea2c1292f6aa9e142a8ba4f1e1c41",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s087",
+  "name": "04 非凡系列｜非凡资源",
+  "sample": "末世孤雄",
+  "url": "https://setup.ffzy-ting.com/share/e6bea2c1292f6aa9e142a8ba4f1e1c41",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s089",
+  "name": "04 非凡系列｜非凡资源2",
+  "sample": "末世孤雄",
+  "url": "https://setup.ffzy-ting.com/share/e6bea2c1292f6aa9e142a8ba4f1e1c41",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s088",
+  "name": "04 非凡系列｜非凡资源·json备路",
+  "sample": "末世孤雄",
+  "url": "https://setup.ffzy-ting.com/share/e6bea2c1292f6aa9e142a8ba4f1e1c41",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s091",
+  "name": "04 非凡系列｜🅱️非凡影集",
+  "sample": "末世孤雄",
+  "url": "https://setup.ffzy-ting.com/20270102/49684_e6bea2c1/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s090",
+  "name": "04 非凡系列｜非凡资源4",
+  "sample": "末世孤雄",
+  "url": "https://setup.ffzy-ting.com/share/e6bea2c1292f6aa9e142a8ba4f1e1c41",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s094",
+  "name": "05 牛牛系列｜【资源站2】牛牛资源",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s093",
+  "name": "04 非凡系列｜FFZY·裸域",
+  "sample": "末世孤雄",
+  "url": "https://setup.ffzy-ting.com/share/e6bea2c1292f6aa9e142a8ba4f1e1c41",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s097",
+  "name": "05 牛牛系列｜牛牛资源7·com",
+  "sample": "水滴之钻",
+  "url": "https://v16.gghijk.com/yyv16/202701/01/DF3f8aMrd122/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s098",
+  "name": "05 牛牛系列｜牛牛资源9·com",
+  "sample": "水滴之钻",
+  "url": "https://v16.gghijk.com/yyv16/202701/01/DF3f8aMrd122/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s096",
+  "name": "05 牛牛系列｜牛牛资源2·com",
+  "sample": "水滴之钻",
+  "url": "https://v16.gghijk.com/yyv16/202701/01/DF3f8aMrd122/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s099",
+  "name": "05 牛牛系列｜牛牛资源1",
+  "sample": "水滴之钻",
+  "url": "https://v16.gghijk.com/yyv16/202701/01/DF3f8aMrd122/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s100",
+  "name": "05 牛牛系列｜牛牛资源3",
+  "sample": "水滴之钻",
+  "url": "https://v16.gghijk.com/yyv16/202701/01/DF3f8aMrd122/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s105",
+  "name": "06 急速极速｜极速资源",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s107",
+  "name": "06 急速极速｜急速资源1·com",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s102",
+  "name": "05 牛牛系列｜牛牛资源5",
+  "sample": "水滴之钻",
+  "url": "https://v16.gghijk.com/yyv16/202701/01/DF3f8aMrd122/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s103",
+  "name": "05 牛牛系列｜牛牛资源8",
+  "sample": "水滴之钻",
+  "url": "https://v16.gghijk.com/yyv16/202701/01/DF3f8aMrd122/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s104",
+  "name": "06 急速极速｜极速影视333·jszy333.com",
+  "sample": "恶魔纹章",
+  "url": "https://vv.jisuzyv.com/play/bDkYMEya",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s108",
+  "name": "06 急速极速｜jisuzy资源",
+  "sample": "恶魔纹章",
+  "url": "https://vv.jisuzyv.com/play/bDkYMEya",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s109",
+  "name": "06 急速极速｜jszy333资源",
+  "sample": "恶魔纹章",
+  "url": "https://vv.jisuzyv.com/play/bDkYMEya",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s111",
+  "name": "06 急速极速｜极速资源TV",
+  "sample": "恶魔纹章",
+  "url": "https://vv.jisuzyv.com/play/bDkYMEya",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s110",
+  "name": "06 急速极速｜jszy666资源 ·需代理",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s106",
+  "name": "06 急速极速｜急速资源 ·需代理",
+  "verdict": "DETAIL_ERR"
+ },
+ {
+  "key": "s112",
+  "name": "06 急速极速｜极速资源666",
+  "sample": "恶魔纹章",
+  "url": "https://vv.jisuzyv.com/play/bDkYMEya",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s137",
+  "name": "07 量子系列｜量子资源2",
+  "sample": "人生崩坏指南",
+  "url": "https://v.lzv41.com/20270102/Pm8NDf1p/index.html",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s138",
+  "name": "07 量子系列｜量子资源3·com",
+  "sample": "人生崩坏指南",
+  "url": "https://v.lzv41.com/20270102/Pm8NDf1p/index.html",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s139",
+  "name": "07 量子系列｜量子资源4·com",
+  "sample": "人生崩坏指南",
+  "url": "https://v.lzv41.com/20270102/Pm8NDf1p/index.html",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s095",
+  "name": "05 牛牛系列｜【Inliang】牛牛点播",
+  "verdict": "DETAIL_TIMEOUT"
+ },
+ {
+  "key": "s140",
+  "name": "07 量子系列｜量子资源5·com",
+  "sample": "人生崩坏指南",
+  "url": "https://v.lzv41.com/20270102/Pm8NDf1p/index.html",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s141",
+  "name": "07 量子系列｜量子资源8",
+  "sample": "人生崩坏指南",
+  "url": "https://v.lzv41.com/20270102/Pm8NDf1p/index.html",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s142",
+  "name": "07 量子系列｜lz资源",
+  "verdict": "DETAIL_ERR"
+ },
+ {
+  "key": "s143",
+  "name": "07 量子系列｜量子资源2",
+  "sample": "人生崩坏指南",
+  "url": "https://v.lzv41.com/20270102/Pm8NDf1p/index.html",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s129",
+  "name": "08 茅台系列｜【资源站2】茅台资源站",
+  "verdict": "DETAIL_ERR"
+ },
+ {
+  "key": "s144",
+  "name": "07 量子系列｜量子资源TV",
+  "sample": "人生崩坏指南",
+  "url": "https://v.lzv41.com/20270102/Pm8NDf1p/index.html",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s101",
+  "name": "05 牛牛系列｜牛牛资源4",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s130",
+  "name": "08 茅台系列｜茅台 采集",
+  "sample": "废物垫底皇子，反倒成为千古一帝第二季.2026",
+  "url": "https://vodcnd17.sbjxc.com/20261103/mgItvWif/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s131",
+  "name": "08 茅台系列｜茅台资源1",
+  "sample": "废物垫底皇子，反倒成为千古一帝第二季.2026",
+  "url": "https://vodcnd17.sbjxc.com/20261103/mgItvWif/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s113",
+  "name": "09 金鹰鲸鱼｜【牛虎】金鹰资源(切)",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s132",
+  "name": "08 茅台系列｜茅台资源2·com",
+  "sample": "废物垫底皇子，反倒成为千古一帝第二季.2026",
+  "url": "https://vodcnd17.sbjxc.com/20261103/mgItvWif/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s134",
+  "name": "08 茅台系列｜茅台资源4·com",
+  "sample": "废物垫底皇子，反倒成为千古一帝第二季.2026",
+  "url": "https://vodcnd17.sbjxc.com/20261103/mgItvWif/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s133",
+  "name": "08 茅台系列｜茅台资源3·com",
+  "sample": "废物垫底皇子，反倒成为千古一帝第二季.2026",
+  "url": "https://vodcnd17.sbjxc.com/20261103/mgItvWif/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s116",
+  "name": "09 金鹰鲸鱼｜【Inliang】金鹰资源",
+  "sample": "恶魔纹章",
+  "url": "https://hd.kuktxu.com/play/aADQJO3e",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s135",
+  "name": "08 茅台系列｜茅台资源6·com",
+  "sample": "废物垫底皇子，反倒成为千古一帝第二季.2026",
+  "url": "https://vodcnd17.sbjxc.com/20261103/mgItvWif/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s114",
+  "name": "09 金鹰鲸鱼｜【资源站】金鹰资源站",
+  "sample": "恶魔纹章",
+  "url": "https://hd.kuktxu.com/play/aADQJO3e",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s118",
+  "name": "09 金鹰鲸鱼｜金鹰云播·jinyingm3u8",
+  "sample": "恶魔纹章",
+  "url": "https://hd.kuktxu.com/play/aADQJO3e/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s117",
+  "name": "09 金鹰鲸鱼｜【LunaTV2】🎬金鹰点播",
+  "sample": "恶魔纹章",
+  "url": "https://hd.kuktxu.com/play/aADQJO3e",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s120",
+  "name": "09 金鹰鲸鱼｜鲸鱼资源",
+  "sample": "恶魔纹章",
+  "url": "https://hd.kuktxu.com/play/aADQJO3e",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s119",
+  "name": "09 金鹰鲸鱼｜金鹰资源 ·需代理",
+  "verdict": "DETAIL_ERR"
+ },
+ {
+  "key": "s115",
+  "name": "09 金鹰鲸鱼｜【allvin】金鹰资源 ·需代理",
+  "sample": "恶魔纹章",
+  "url": "https://hd.kuktxu.com/play/aADQJO3e",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s136",
+  "name": "08 茅台系列｜茅台资源7·com",
+  "sample": "废物垫底皇子，反倒成为千古一帝第二季.2026",
+  "url": "https://vodcnd17.sbjxc.com/20261103/mgItvWif/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s122",
+  "name": "10 天涯天翼｜【ysc】天涯资源",
+  "sample": "2026年SBS演艺大赏",
+  "url": "https://tyyszywvod2.com/videos/202701/01/6b37bdc4111492f4c5de3c49/2gfe6d/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s123",
+  "name": "10 天涯天翼｜天涯资源",
+  "sample": "2026年SBS演艺大赏",
+  "url": "https://tyyszywvod2.com/videos/202701/01/6b37bdc4111492f4c5de3c49/2gfe6d/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s124",
+  "name": "10 天涯天翼｜天涯资源3·com ·需代理",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s121",
+  "name": "10 天涯天翼｜【易鸣】天涯",
+  "sample": "2026年SBS演艺大赏",
+  "url": "https://tyyszywvod2.com/videos/202701/01/6b37bdc4111492f4c5de3c49/2gfe6d/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s145",
+  "name": "11 无尽系列｜【牛虎】♾️┃无尽┃采集",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s125",
+  "name": "10 天涯天翼｜天涯资源4·com",
+  "sample": "2026年SBS演艺大赏",
+  "url": "https://tyyszywvod2.com/videos/202701/01/6b37bdc4111492f4c5de3c49/2gfe6d/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s127",
+  "name": "10 天涯天翼｜天翼资源",
+  "sample": "2026年SBS演艺大赏",
+  "url": "https://tyyszywvod2.com/videos/202701/01/6b37bdc4111492f4c5de3c49/2gfe6d/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s149",
+  "name": "11 无尽系列｜无尽资源",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s147",
+  "name": "11 无尽系列｜【Inliang】无尽资源2",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s128",
+  "name": "10 天涯天翼｜太乙资源1",
+  "sample": "2026年SBS演艺大赏",
+  "url": "https://tyyszywvod2.com/videos/202701/01/6b37bdc4111492f4c5de3c49/2gfe6d/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s148",
+  "name": "11 无尽系列｜【Inliang】wujinapi无尽",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s126",
+  "name": "10 天涯天翼｜天涯资源5·com ·需代理",
+  "sample": "2026年SBS演艺大赏",
+  "url": "https://tyyszywvod2.com/videos/202701/01/6b37bdc4111492f4c5de3c49/2gfe6d/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s151",
+  "name": "11 无尽系列｜无尽NET",
+  "sample": "雪落京港",
+  "url": "https://v5.gghhij.com/wjv5/202701/01/Nxbg24dujg97/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s146",
+  "name": "11 无尽系列｜【Inliang】无尽资源(切)",
+  "sample": "雪落京港",
+  "url": "https://v5.gghhij.com/wjv5/202701/01/Nxbg24dujg97/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s150",
+  "name": "11 无尽系列｜无尽资源·m3u8备路",
+  "sample": "雪落京港",
+  "url": "https://v5.gghhij.com/wjv5/202701/01/Nxbg24dujg97/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s153",
+  "name": "12 闪电系列｜【Inliang】闪电资源(切)",
+  "sample": "越韵星河",
+  "url": "https://v16.qqqrst.com/yyv16/202701/01/tqKuXmNKVR21/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s154",
+  "name": "12 闪电系列｜【Inliang】閃電资源",
+  "sample": "越韵星河",
+  "url": "https://v16.qqqrst.com/yyv16/202701/01/tqKuXmNKVR21/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s152",
+  "name": "12 闪电系列｜【易鸣】闪电资源",
+  "sample": "越韵星河",
+  "url": "https://v16.qqqrst.com/yyv16/202701/01/tqKuXmNKVR21/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s157",
+  "name": "12 闪电系列｜闪电资源2",
+  "sample": "越韵星河",
+  "url": "https://v16.qqqrst.com/yyv16/202701/01/tqKuXmNKVR21/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s155",
+  "name": "12 闪电系列｜闪电资源·sdm3u8",
+  "sample": "越韵星河",
+  "url": "https://v16.qqqrst.com/yyv16/202701/01/tqKuXmNKVR21/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s156",
+  "name": "12 闪电系列｜闪电资源·shandianzy",
+  "sample": "越韵星河",
+  "url": "https://v16.qqqrst.com/yyv16/202701/01/tqKuXmNKVR21/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s161",
+  "name": "13 鸭鸭系列｜鸭鸭资源",
+  "sample": "时光深处的他",
+  "url": "https://v15.rstuuv.com/yyv15/202701/01/5jeYNuGcvC20/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s162",
+  "name": "13 鸭鸭系列｜鸭鸭资源1",
+  "sample": "时光深处的他",
+  "url": "https://v15.rstuuv.com/yyv15/202701/01/5jeYNuGcvC20/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s164",
+  "name": "13 鸭鸭系列｜鸭鸭资源6·com",
+  "sample": "时光深处的他",
+  "url": "https://v15.rstuuv.com/yyv15/202701/01/5jeYNuGcvC20/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s166",
+  "name": "13 鸭鸭系列｜雅雅资源7",
+  "sample": "时光深处的他",
+  "url": "https://v15.rstuuv.com/yyv15/202701/01/5jeYNuGcvC20/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s168",
+  "name": "14 暴风系列｜暴风备用",
+  "sample": "就算是哥哥有爱就没问题了对吧",
+  "url": "https://v.fengbao16.com/video/jiusuanshigegeyouaijiumeiwentiliaoduiba/08f711699557/index.m",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s165",
+  "name": "13 鸭鸭系列｜鸭鸭资源8·com",
+  "sample": "时光深处的他",
+  "url": "https://v15.rstuuv.com/yyv15/202701/01/5jeYNuGcvC20/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s169",
+  "name": "14 暴风系列｜暴风资源2",
+  "verdict": "DETAIL_ERR"
+ },
+ {
+  "key": "s167",
+  "name": "14 暴风系列｜【Inliang】♥森林(直连)",
+  "sample": "",
+  "url": "https://2612.senlin2026.com/20261231/hptcYtMg/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s170",
+  "name": "14 暴风系列｜bf资源",
+  "sample": "就算是哥哥有爱就没问题了对吧",
+  "url": "https://v.fengbao16.com/video/jiusuanshigegeyouaijiumeiwentiliaoduiba/08f711699557/index.m",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s173",
+  "name": "15 电影天堂｜电影天堂·tv镜像",
+  "sample": "人生崩坏指南",
+  "url": "https://play.dyttzyv.com/share/290b0d6d460ed53447a23cd1980276ee",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s172",
+  "name": "15 电影天堂｜【TVBoxORG】🍀┃天堂┃资源·1号VIP源",
+  "sample": "人生崩坏指南",
+  "url": "https://play.dyttzyv.com/share/290b0d6d460ed53447a23cd1980276ee",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s175",
+  "name": "15 电影天堂｜电影天堂3·tv镜像",
+  "sample": "人生崩坏指南",
+  "url": "https://play.dyttzyv.com/share/290b0d6d460ed53447a23cd1980276ee",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s176",
+  "name": "15 电影天堂｜电影天堂5·tv",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s174",
+  "name": "15 电影天堂｜电影天堂·www.dyttzy3.tv",
+  "sample": "人生崩坏指南",
+  "url": "https://play.dyttzyv.com/share/290b0d6d460ed53447a23cd1980276ee",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s171",
+  "name": "14 暴风系列｜暴风备用S ·需代理",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s158",
+  "name": "16 红牛系列｜🐂红牛┃采集",
+  "sample": "孤独的美食家2027新春特别篇",
+  "url": "https://hn.bfvvs.com/play/e5y1Gnxe",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s159",
+  "name": "16 红牛系列｜红牛资源·hnm3u8",
+  "sample": "孤独的美食家2027新春特别篇",
+  "url": "https://hn.bfvvs.com/play/e5y1Gnxe/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s177",
+  "name": "17 虎牙系列｜【资源站】虎牙资源站 ·需代理",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s160",
+  "name": "16 红牛系列｜红牛资源3·com",
+  "sample": "孤独的美食家2027新春特别篇",
+  "url": "https://hn.bfvvs.com/play/e5y1Gnxe",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s238",
+  "name": "16 红牛系列｜红牛·hongniuzy3",
+  "sample": "孤独的美食家2027新春特别篇",
+  "url": "https://hn.bfvvs.com/play/e5y1Gnxe",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s189",
+  "name": "18 速播资源｜速播资源",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s178",
+  "name": "17 虎牙系列｜虎牙·cc",
+  "sample": "恶魔纹章",
+  "url": "https://1080p.huyall.com/play/aADQJO3e",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s180",
+  "name": "17 虎牙系列｜huyaapi",
+  "sample": "恶魔纹章",
+  "url": "https://1080p.huyall.com/play/aADQJO3e",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s187",
+  "name": "18 速播资源｜【资源站2】速播资源站",
+  "sample": "恶魔纹章",
+  "url": "https://play.xluuss.com/play/azpB2lZd",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s179",
+  "name": "17 虎牙系列｜虎牙资源2 ·需代理",
+  "sample": "恶魔纹章",
+  "url": "https://1080p.huyall.com/play/aADQJO3e",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s181",
+  "name": "19 光速系列｜【资源站2】光速资源站",
+  "sample": "恶魔纹章",
+  "url": "https://v.gsuus.com/play/dyP61kEb",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s183",
+  "name": "19 光速系列｜光速资源",
+  "sample": "恶魔纹章",
+  "url": "https://v.gsuus.com/play/dyP61kEb",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s182",
+  "name": "19 光速系列｜【Inliang】❤光速资源",
+  "sample": "恶魔纹章",
+  "url": "https://v.gsuus.com/play/dyP61kEb/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s190",
+  "name": "21 爱奇艺资源｜【作者】爱奇艺资源",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s188",
+  "name": "18 速播资源｜速播资源·suboziyuan.com",
+  "sample": "恶魔纹章",
+  "url": "https://play.xluuss.com/play/azpB2lZd",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s191",
+  "name": "21 爱奇艺资源｜【LunaTV2】🎬-爱奇艺-",
+  "verdict": "DETAIL_ERR"
+ },
+ {
+  "key": "s184",
+  "name": "20 豆瓣资源｜【资源站】百度云资源站",
+  "sample": "欲罢不能：意大利篇第二季",
+  "url": "https://b3.bdzybf22.com/videos/202701/01/6b37c09268e1f82cc648c09f/36d5ae/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s186",
+  "name": "20 豆瓣资源｜豆瓣资源·m3u8备路",
+  "sample": "欲罢不能：意大利篇第二季",
+  "url": "https://b3.bdzybf22.com/videos/202701/01/6b37c09268e1f82cc648c09f/36d5ae/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s185",
+  "name": "20 豆瓣资源｜【TVBoxORG】🎏百度┃采集·ok线路1",
+  "sample": "欲罢不能：意大利篇第二季",
+  "url": "https://b3.bdzybf22.com/videos/202701/01/6b37c09268e1f82cc648c09f/36d5ae/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s194",
+  "name": "22 豪华资源｜【LunaTV2】🎬豪华资源",
+  "sample": "恶魔纹章",
+  "url": "https://play.hhuus.com/play/dBB8KEkd",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s192",
+  "name": "21 爱奇艺资源｜www.iqiyizyapi.com",
+  "sample": "复仇者联盟5",
+  "url": "https://play.ly166.com:65/videos/20270101/6b37cd5efc050207355b8c2a/62477e/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s193",
+  "name": "22 豪华资源｜【allvin】豪华资源",
+  "sample": "恶魔纹章",
+  "url": "https://play.hhuus.com/play/dBB8KEkd",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s195",
+  "name": "22 豪华资源｜豪华资源·m3u8备路",
+  "sample": "恶魔纹章",
+  "url": "https://play.hhuus.com/play/dBB8KEkd/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s199",
+  "name": "24 成人专区｜【资源站】大X子资源站",
+  "verdict": "DETAIL_ERR"
+ },
+ {
+  "key": "s200",
+  "name": "24 成人专区｜【资源站2】桃花资源站",
+  "sample": "即使如此仍愛著妻子 第1話【中字重製版】",
+  "url": "https://tjm3u8.cc/20270101/1ecaa809b18d7ba1/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s198",
+  "name": "23 最大资源｜zuidapi",
+  "sample": "水滴之钻",
+  "url": "https://v16.zuidazym3u8.com/yyv16/202701/01/DF3f8aMrd122/video/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s201",
+  "name": "24 成人专区｜【资源站2】杏吧资源站",
+  "sample": "",
+  "url": "https://v.xbcdn12.com/20261231/Yz83l8fm/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s203",
+  "name": "24 成人专区｜【资源站】黑料资源站",
+  "sample": "",
+  "url": "https://bf.qugt.com:65/videos/20261231/6b36d18ed96e87aea12da77a/2f6g00/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s202",
+  "name": "24 成人专区｜【资源站】番号资源站",
+  "sample": "",
+  "url": "https://2612.fhv2026.com/20261231/pLtURzcD/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s205",
+  "name": "24 成人专区｜【LunaTV】🔞滴滴资源",
+  "sample": "",
+  "url": "https://v.didibo2.com/20270101/pK9R8OoV/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s206",
+  "name": "24 成人专区｜【LunaTV】🔞豆豆资源",
+  "sample": "",
+  "url": "https://v.didibo2.com/20270101/38IkQBQQ/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s212",
+  "name": "24 成人专区｜【LunaTV2】🔞-大奶子-",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s207",
+  "name": "24 成人专区｜【LunaTV】🔞番号资源",
+  "sample": "",
+  "url": "https://2612.fhv2026.com/20261231/pLtURzcD/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s211",
+  "name": "24 成人专区｜【LunaTV2】🔞-奥斯卡-",
+  "sample": "",
+  "url": "https://ergeirfmdfas.com/20261231/emreuOgB/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s210",
+  "name": "24 成人专区｜【LunaTV2】🔞 CK-资源",
+  "sample": "73分钟性爱教学 巨根讲师",
+  "url": "https://ckzy3.com/20261009/3ca4188e396f0538/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s213",
+  "name": "24 成人专区｜【LunaTV2】🔞桃花资源",
+  "sample": "即使如此仍愛著妻子 第1話【中字重製版】",
+  "url": "https://tjm3u8.cc/20270101/1ecaa809b18d7ba1/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s215",
+  "name": "24 成人专区｜番号资源(卡切)",
+  "sample": "",
+  "url": "https://2612.fhv2026.com/20261231/pLtURzcD/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s196",
+  "name": "23 最大资源｜最大资源",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s216",
+  "name": "24 成人专区｜黑料",
+  "sample": "",
+  "url": "https://bf.qugt.com:65/videos/20261231/6b36d18ed96e87aea12da77a/2f6g00/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s197",
+  "name": "23 最大资源｜zuida资源",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s217",
+  "name": "24 成人专区｜金鹰资源·裸域tv",
+  "sample": "恶魔纹章",
+  "url": "https://hd.kuktxu.com/play/aADQJO3e",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s204",
+  "name": "24 成人专区｜【LunaTV】🔞-老色逼- ·需代理",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s209",
+  "name": "24 成人专区｜【LunaTV】🔞jkun资源 ·需代理",
+  "verdict": "DETAIL_ERR"
+ },
+ {
+  "key": "s214",
+  "name": "24 成人专区｜成人24",
+  "sample": "",
+  "url": "https://2612.sysl2026.com/20261231/dc4YMk7T/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s242",
+  "name": "52新源｜厂长资源·changzhang",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "r46_01_apiapibdzycom",
+  "name": "46新源｜百度",
+  "sample": "欲罢不能：意大利篇第二季",
+  "url": "https://b3.bdzybf22.com/videos/202701/01/6b37c09268e1f82cc648c09f/36d5ae/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s243",
+  "name": "52新源｜木子资源·mujiziyuan",
+  "verdict": "NO_ID"
+ },
+ {
+  "key": "s245",
+  "name": "03 360系列｜360资源10·备用",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s241",
+  "name": "52新源｜极简资源·jjzyapi",
+  "sample": "人生崩坏指南",
+  "url": "https://svip.jijiplay17.com/watch/cd/7353/ce107dc4/dd111bb68c0f211638",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s208",
+  "name": "24 成人专区｜【LunaTV】🔞小鸡资源 ·需代理",
+  "sample": "符文少女的一天3",
+  "url": "https://xjzym3u-api.cdn-xj.cc/mov/uphls/2026-12-21/mxxc1g0h/ay0jw9km.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s244",
+  "name": "52新源｜zitv资源",
+  "sample": "钱王传奇",
+  "url": "https://setup.ffzy-ting.com/20270101/49660_4c898465/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s248",
+  "name": "15 电影天堂｜电影天堂·dyttzyw",
+  "sample": "人生崩坏指南",
+  "url": "https://play.dyttzyv.com/share/290b0d6d460ed53447a23cd1980276ee",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s246",
+  "name": "09 金鹰鲸鱼｜金鹰备用·jyzy1",
+  "sample": "恶魔纹章",
+  "url": "https://hd.kuktxu.com/play/aADQJO3e",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s012",
+  "name": "01 其他资源站｜69mini资源",
+  "verdict": "NO_PLAY_URL"
+ },
+ {
+  "key": "s247",
+  "name": "09 金鹰鲸鱼｜虎牙资源·同源",
+  "sample": "恶魔纹章",
+  "url": "https://1080p.huyall.com/play/aADQJO3e",
+  "verdict": "PLAY_PAGE",
+  "code": 200
+ },
+ {
+  "key": "s249",
+  "name": "24 成人专区｜伦理8资源",
+  "sample": "G罩杯女神的极致泡泡浴",
+  "url": "https://ckzy3.com/20261009/c07910804a3d0d32/index.m3u8",
+  "verdict": "M3U8_OK",
+  "code": 200
+ },
+ {
+  "key": "s250",
+  "name": "24 成人专区｜极品资源",
+  "verdict": "DETAIL_ERR"
+ },
+ {
+  "key": "s021",
+  "name": "01 其他资源站｜优质资源┃刺桐",
+  "verdict": "NO_ID"
+ },
+ {
+  "key": "s020",
+  "name": "01 其他资源站｜优质资源",
+  "verdict": "NO_ID"
+ },
+ {
+  "key": "s027",
+  "name": "01 其他资源站｜lovedan",
+  "verdict": "NO_ID"
+ },
+ {
+  "key": "s047",
+  "name": "01 其他资源站｜8.134.205.252:39466",
+  "verdict": "NO_PLAY_URL"
+ },
+ {
+  "key": "s030",
+  "name": "01 其他资源站｜🧿艾旦┃蓝光",
+  "verdict": "NO_ID"
+ },
+ {
+  "key": "s235",
+  "name": "01 其他资源站｜色猫资源·semaozy",
+  "verdict": "NO_ID"
+ },
+ {
+  "key": "s032",
+  "name": "01 其他资源站｜影视 • 星光4K[直连]",
+  "verdict": "NO_ID"
+ },
+ {
+  "key": "s048",
+  "name": "02 Xboy合集｜【Xboy】1080资源",
+  "verdict": "NO_ID"
+ },
+ {
+  "key": "s219",
+  "name": "24 成人专区｜极品VIP1",
+  "sample": "",
+  "url": "https://m2.jipinvipplay.com/20261231/cknCaHGI/index.m3u8",
+  "verdict": "STREAM_TIMEOUT",
+  "code": null
+ },
+ {
+  "key": "s063",
+  "name": "02 Xboy合集｜【Xboy】优质资源",
+  "verdict": "NO_ID"
+ },
+ {
+  "key": "s220",
+  "name": "24 成人专区｜HL资源",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s086",
+  "name": "04 非凡系列｜非凡┃采集",
+  "verdict": "NO_PLAY_URL"
+ },
+ {
+  "key": "s227",
+  "name": "01 其他资源站｜如意·rycjapi ·需代理",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s230",
+  "name": "01 其他资源站｜一号资源·apiyhzy ·需代理",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s232",
+  "name": "01 其他资源站｜索尼·suoniapi ·需代理",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s221",
+  "name": "04 非凡系列｜非凡·ffzy ·需代理",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s222",
+  "name": "04 非凡系列｜非凡·ffzy1 ·需代理",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s231",
+  "name": "06 急速极速｜极速·jszyapi ·需代理",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s163",
+  "name": "13 鸭鸭系列｜鸭鸭资源2",
+  "verdict": "NO_PLAY_URL"
+ },
+ {
+  "key": "s228",
+  "name": "07 量子系列｜量子·lziapi ·需代理",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s229",
+  "name": "07 量子系列｜量子·lzizy1 ·需代理",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s225",
+  "name": "08 茅台系列｜茅台·maotaizy ·需代理",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "r46_02_apiwujinapime",
+  "name": "46新源｜🦔无尽资源2",
+  "verdict": "LIST_ERR"
+ },
+ {
+  "key": "s218",
+  "name": "24 成人专区｜杏吧资源",
+  "verdict": "NO_PLAY_URL"
+ },
+ {
+  "key": "r46_03_apiwujinapime",
+  "name": "46新源｜🦔无尽资源3",
+  "verdict": "NO_PLAY_URL"
+ },
+ {
+  "key": "s223",
+  "name": "14 暴风系列｜暴风·bfzy ·需代理",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "r46_05_apiapibdzycom",
+  "name": "46新源｜百度资源1",
+  "verdict": "NO_PLAY_URL"
+ },
+ {
+  "key": "r46_04_apiapibdzycom",
+  "name": "46新源｜百度资源",
+  "verdict": "NO_PLAY_URL"
+ },
+ {
+  "key": "s224",
+  "name": "15 电影天堂｜电影天堂·dytt采集 ·需代理",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "s240",
+  "name": "24 成人专区｜大地资源·dadiapi ·需代理",
+  "verdict": "NO_PLAY_URL"
+ },
+ {
+  "key": "s233",
+  "name": "18 速播资源｜速播·subocaiji ·需代理",
+  "verdict": "LIST_TIMEOUT"
+ },
+ {
+  "key": "r46_06_apiguangsuapicom",
+  "name": "46新源｜光速资源",
+  "verdict": "NO_PLAY_URL"
+ },
+ {
+  "key": "r46_07_jyzyapicom",
+  "name": "46新源｜金鹰资源",
+  "verdict": "NO_PLAY_URL"
+ },
+ {
+  "key": "r46_08_sdzyapicom",
+  "name": "46新源｜闪电资源",
+  "verdict": "NO_PLAY_URL"
+ },
+ {
+  "key": "r46_09_ckzyme",
+  "name": "46新源｜CK资源",
+  "verdict": "NO_PLAY_URL"
+ }
+]
