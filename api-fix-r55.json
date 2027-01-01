@@ -1,0 +1,191 @@
+[
+ {
+  "key": "s004",
+  "name": "01 其他资源站｜【资源站】155资源站",
+  "old": "https://155api.com/api.php/provide/vod?ac=detail",
+  "cleaned": "https://155api.com/api.php/provide/vod",
+  "verdict": "both"
+ },
+ {
+  "key": "s013",
+  "name": "01 其他资源站｜第一资源",
+  "old": "https://caiji.diyizy.net/api.php/provide/vod?ac=videolist",
+  "cleaned": "https://caiji.diyizy.net/api.php/provide/vod",
+  "verdict": "both"
+ },
+ {
+  "key": "s072",
+  "name": "03 360系列｜360资源·net镜像",
+  "old": "https://360zy.net/api.php/provide/vod?ac=videolist",
+  "cleaned": "https://360zy.net/api.php/provide/vod",
+  "verdict": "both"
+ },
+ {
+  "key": "s074",
+  "name": "03 360系列｜360资源1",
+  "old": "https://360zy1.com/api.php/provide/vod?ac=videolist",
+  "cleaned": "https://360zy1.com/api.php/provide/vod",
+  "verdict": "oldonly"
+ },
+ {
+  "key": "s075",
+  "name": "03 360系列｜360资源2",
+  "old": "https://360zy2.com/api.php/provide/vod/at/josn",
+  "cleaned": "https://360zy2.com/api.php/provide/vod/at/json",
+  "verdict": "both"
+ },
+ {
+  "key": "s081",
+  "name": "03 360系列｜360资源站",
+  "old": "https://360zy5.com/api.php/provide/vod/at/josn",
+  "cleaned": "https://360zy5.com/api.php/provide/vod/at/json",
+  "verdict": "both"
+ },
+ {
+  "key": "s082",
+  "name": "03 360系列｜360zyzz资源新",
+  "old": "http://360zyzz.com/api.php/provide/vod/at/josn",
+  "cleaned": "http://360zyzz.com/api.php/provide/vod/at/json",
+  "verdict": "newonly"
+ },
+ {
+  "key": "s073",
+  "name": "03 360系列｜360资源·tv镜像 ·需代理",
+  "old": "https://360zy.tv/api.php/provide/vod/at/josn",
+  "cleaned": "https://360zy.tv/api.php/provide/vod/at/json",
+  "verdict": "both"
+ },
+ {
+  "key": "s079",
+  "name": "03 360系列｜360资源8·com ·需代理",
+  "old": "https://360zy8.com/api.php/provide/vod?ac=detail",
+  "cleaned": "https://360zy8.com/api.php/provide/vod",
+  "verdict": "oldonly"
+ },
+ {
+  "key": "s094",
+  "name": "05 牛牛系列｜【资源站2】牛牛资源",
+  "old": "https://api.niuniuzy.me/api.php/provide/vod?ac=detail",
+  "cleaned": "https://api.niuniuzy.me/api.php/provide/vod",
+  "verdict": "both"
+ },
+ {
+  "key": "s095",
+  "name": "05 牛牛系列｜【Inliang】牛牛点播",
+  "old": "https://api.niuniuzy.me/api.php/provide/vod/at/josn?ac=videolist",
+  "cleaned": "https://api.niuniuzy.me/api.php/provide/vod/at/json",
+  "verdict": "both"
+ },
+ {
+  "key": "s110",
+  "name": "06 急速极速｜jszy666资源 ·需代理",
+  "old": "https://www.jszy666.com/api.php/provide/vod/at/josn",
+  "cleaned": "https://www.jszy666.com/api.php/provide/vod/at/json",
+  "verdict": "both"
+ },
+ {
+  "key": "s142",
+  "name": "07 量子系列｜lz资源",
+  "old": "https://lzzyapi.com/api.php/provide/vod/at/josn",
+  "cleaned": "https://lzzyapi.com/api.php/provide/vod/at/json",
+  "verdict": "both"
+ },
+ {
+  "key": "s121",
+  "name": "10 天涯天翼｜【易鸣】天涯",
+  "old": "http://tyyszy.com/api.php/provide/vod/at/josn",
+  "cleaned": "http://tyyszy.com/api.php/provide/vod/at/json",
+  "verdict": "both"
+ },
+ {
+  "key": "s171",
+  "name": "14 暴风系列｜暴风备用S ·需代理",
+  "old": "https://beiyong.slapibf.com/api.php/provide/vod/at/josn",
+  "cleaned": "https://beiyong.slapibf.com/api.php/provide/vod/at/json",
+  "verdict": "both"
+ },
+ {
+  "key": "s179",
+  "name": "17 虎牙系列｜虎牙资源2 ·需代理",
+  "old": "https://huyazy.net/api.php/provide/vod/at/josn?ac=detail",
+  "cleaned": "https://huyazy.net/api.php/provide/vod/at/json",
+  "verdict": "oldonly"
+ },
+ {
+  "key": "s189",
+  "name": "18 速播资源｜速播资源",
+  "old": "https://suboziyuan.net/api.php/provide/vod?ac=videolist",
+  "cleaned": "https://suboziyuan.net/api.php/provide/vod",
+  "verdict": "oldonly"
+ },
+ {
+  "key": "s190",
+  "name": "21 爱奇艺资源｜【作者】爱奇艺资源",
+  "old": "https://iqiyizyapi.com/api.php/provide/vod?ac=videolist",
+  "cleaned": "https://iqiyizyapi.com/api.php/provide/vod",
+  "verdict": "both"
+ },
+ {
+  "key": "s191",
+  "name": "21 爱奇艺资源｜【LunaTV2】🎬-爱奇艺-",
+  "old": "https://iqiyizyapi.com/api.php/provide/vod/at/josn?ac=videolist",
+  "cleaned": "https://iqiyizyapi.com/api.php/provide/vod/at/json",
+  "verdict": "both"
+ },
+ {
+  "key": "s192",
+  "name": "21 爱奇艺资源｜www.iqiyizyapi.com",
+  "old": "https://www.iqiyizyapi.com/api.php/provide/vod/at/josn?ac=videolist",
+  "cleaned": "https://www.iqiyizyapi.com/api.php/provide/vod/at/json",
+  "verdict": "oldonly"
+ },
+ {
+  "key": "s201",
+  "name": "24 成人专区｜【资源站2】杏吧资源站",
+  "old": "https://json.xingba222.com/api.php/provide/vod?ac=videolist",
+  "cleaned": "https://json.xingba222.com/api.php/provide/vod",
+  "verdict": "both"
+ },
+ {
+  "key": "s202",
+  "name": "24 成人专区｜【资源站】番号资源站",
+  "old": "http://fhapi9.com/api.php/provide/vod?ac=videolist",
+  "cleaned": "http://fhapi9.com/api.php/provide/vod",
+  "verdict": "oldonly"
+ },
+ {
+  "key": "s214",
+  "name": "24 成人专区｜成人24",
+  "old": "http://shayuapi.com/api.php/provide/vod/at/json/?ac=detail",
+  "cleaned": "http://shayuapi.com/api.php/provide/vod/at/json",
+  "verdict": "both"
+ },
+ {
+  "key": "s215",
+  "name": "24 成人专区｜番号资源(卡切)",
+  "old": "http://fhapi9.com/api.php/provide/vod/at/json?ac=videolist",
+  "cleaned": "http://fhapi9.com/api.php/provide/vod/at/json",
+  "verdict": "oldonly"
+ },
+ {
+  "key": "s204",
+  "name": "24 成人专区｜【LunaTV】🔞-老色逼- ·需代理",
+  "old": "https://apilsbzy1.com/api.php/provide/vod?ac=videolist",
+  "cleaned": "https://apilsbzy1.com/api.php/provide/vod",
+  "verdict": "oldonly"
+ },
+ {
+  "key": "s220",
+  "name": "24 成人专区｜HL资源 ·需代理",
+  "old": "https://hlzy.my/api.php/provide/vod?ac=videolist",
+  "cleaned": "https://hlzy.my/api.php/provide/vod",
+  "verdict": "none"
+ },
+ {
+  "key": "r46_01_apiapibdzycom",
+  "name": "46新源｜百度",
+  "old": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
+  "cleaned": "https://api.apibdzy.com/api.php/provide/vod",
+  "verdict": "both"
+ }
+]
