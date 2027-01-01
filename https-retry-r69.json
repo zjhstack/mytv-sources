@@ -1,0 +1,190 @@
+{
+ "up": [
+  {
+   "key": "s034",
+   "name": "01 其他资源站｜快车资源",
+   "api": "http://kuaichezy.com/api.php/provide/vod",
+   "secureApi": "https://kuaichezy.com/api.php/provide/vod",
+   "url": "https://v16.kuaichezym3u8.com/yyv16/202701/01/DF3f8aMrd122/video/index.m3u8"
+  },
+  {
+   "key": "s122",
+   "name": "10 天涯天翼｜【ysc】天涯资源",
+   "api": "http://tyyszy.com/api.php/provide/vod/",
+   "secureApi": "https://tyyszy.com/api.php/provide/vod/",
+   "url": "https://tyyszywvod2.com/videos/202701/01/6b37bdc4111492f4c5de3c49/2gfe6d/index.m"
+  },
+  {
+   "key": "s124",
+   "name": "10 天涯天翼｜天涯资源3·com ·需代理",
+   "api": "http://tyyszy3.com/api.php/provide/vod",
+   "secureApi": "https://tyyszy3.com/api.php/provide/vod",
+   "url": "https://tyyszywvod2.com/videos/202701/01/6b37bdc4111492f4c5de3c49/2gfe6d/index.m"
+  },
+  {
+   "key": "s174",
+   "name": "15 电影天堂｜电影天堂·www.dyttzy3.tv",
+   "api": "http://www.dyttzy3.tv/api.php/provide/vod/",
+   "secureApi": "https://www.dyttzy3.tv/api.php/provide/vod/",
+   "url": "https://play.dyttzyv.com/share/290b0d6d460ed53447a23cd1980276ee"
+  },
+  {
+   "key": "s175",
+   "name": "15 电影天堂｜电影天堂3·tv镜像",
+   "api": "http://dyttzy3.tv/api.php/provide/vod",
+   "secureApi": "https://dyttzy3.tv/api.php/provide/vod",
+   "url": "https://play.dyttzyv.com/share/290b0d6d460ed53447a23cd1980276ee"
+  },
+  {
+   "key": "s177",
+   "name": "17 虎牙系列｜【资源站】虎牙资源站 ·需代理",
+   "api": "http://huyazy.net/api.php/provide/vod",
+   "secureApi": "https://huyazy.net/api.php/provide/vod/",
+   "url": "https://1080p.huyall.com/play/aADQJO3e"
+  },
+  {
+   "key": "s245",
+   "name": "03 360系列｜360资源10·备用",
+   "api": "http://360zy10.com/api.php/provide/vod/at/json/",
+   "secureApi": "https://360zy10.com/api.php/provide/vod/at/json/",
+   "url": "https://vod1.maowushi.com/20270101/iP37eyD3/index.m3u8"
+  },
+  {
+   "key": "s248",
+   "name": "15 电影天堂｜电影天堂·dyttzyw",
+   "api": "http://dyttzyw.com/api.php/provide/vod/",
+   "secureApi": "https://dyttzyw.com/api.php/provide/vod",
+   "url": "https://play.dyttzyv.com/share/290b0d6d460ed53447a23cd1980276ee"
+  }
+ ],
+ "stay": [
+  {
+   "key": "s023",
+   "name": "01 其他资源站｜api.11bat.com",
+   "api": "http://api.11bat.com/api.php/provide/vod",
+   "why": "CERT_HAS_EXPIRED"
+  },
+  {
+   "key": "s196",
+   "name": "23 最大资源｜最大资源",
+   "api": "http://zuidazy.me/api.php/provide/vod",
+   "why": "ECONNRESET"
+  },
+  {
+   "key": "s207",
+   "name": "24 成人专区｜【LunaTV】🔞番号资源",
+   "api": "http://fhapi9.com/api.php/provide/vod/at/json",
+   "why": "CERT_HAS_EXPIRED"
+  },
+  {
+   "key": "s214",
+   "name": "24 成人专区｜成人24",
+   "api": "http://shayuapi.com/api.php/provide/vod/at/json",
+   "why": "ECONNRESET"
+  },
+  {
+   "key": "s202",
+   "name": "24 成人专区｜【资源站】番号资源站",
+   "api": "http://fhapi9.com/api.php/provide/vod?ac=videolist",
+   "why": "CERT_HAS_EXPIRED"
+  },
+  {
+   "key": "s249",
+   "name": "24 成人专区｜伦理8资源",
+   "api": "http://lunli8.tv/api.php/provide/vod/",
+   "why": "ECONNRESET"
+  },
+  {
+   "key": "s215",
+   "name": "24 成人专区｜番号资源(卡切)",
+   "api": "http://fhapi9.com/api.php/provide/vod/at/json",
+   "why": "CERT_HAS_EXPIRED"
+  },
+  {
+   "key": "s012",
+   "name": "01 其他资源站｜69mini资源",
+   "api": "http://qp.69mini.com/api.php/provide/vod",
+   "why": "NO_PLAY_URL"
+  },
+  {
+   "key": "s235",
+   "name": "01 其他资源站｜色猫资源·semaozy",
+   "api": "http://caiji.semaozy.net/inc/api.php",
+   "why": "TIMEOUT"
+  },
+  {
+   "key": "s221",
+   "name": "04 非凡系列｜非凡·ffzy ·需代理",
+   "api": "http://cj.ffzyapi.com/api.php/provide/vod",
+   "why": "TIMEOUT"
+  },
+  {
+   "key": "s222",
+   "name": "04 非凡系列｜非凡·ffzy1 ·需代理",
+   "api": "http://ffzy1.tv/api.php/provide/vod",
+   "why": "TIMEOUT"
+  },
+  {
+   "key": "r46_08_sdzyapicom",
+   "name": "46新源｜闪电资源",
+   "api": "http://sdzyapi.com/api.php/provide/vod/at/xml",
+   "why": "TIMEOUT"
+  }
+ ],
+ "hopeless": [
+  {
+   "key": "s026",
+   "name": "01 其他资源站｜IP站154",
+   "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+   "why": "EPROTO"
+  },
+  {
+   "key": "s031",
+   "name": "01 其他资源站｜新4K 影视",
+   "api": "http://cmsyun2.qijiyun.vip/api.php/provide/vod/",
+   "why": "ECONNREFUSED"
+  },
+  {
+   "key": "s035",
+   "name": "01 其他资源站｜IP资源23.224.101.30",
+   "api": "http://23.224.101.30/api.php/provide/vod",
+   "why": "ECONNREFUSED"
+  },
+  {
+   "key": "s046",
+   "name": "01 其他资源站｜39.105.18.5:5565",
+   "api": "http://39.105.18.5:5565/api.php/provide/vod",
+   "why": "EPROTO"
+  },
+  {
+   "key": "s226",
+   "name": "01 其他资源站｜魔都·moduapi ·需代理",
+   "api": "http://caiji.moduapi.cc/api.php/provide/vod",
+   "why": "EPROTO"
+  },
+  {
+   "key": "s130",
+   "name": "08 茅台系列｜茅台 采集",
+   "api": "http://mtzy.me/api.php/provide/vod",
+   "why": "EPROTO"
+  },
+  {
+   "key": "s126",
+   "name": "10 天涯天翼｜天涯资源5·com ·需代理",
+   "api": "http://tyyszy5.com/api.php/provide/vod",
+   "why": "EPROTO"
+  },
+  {
+   "key": "s024",
+   "name": "01 其他资源站｜apilj.com ·需代理",
+   "api": "http://apilj.com/api.php/provide/vod/",
+   "why": "ENOTFOUND"
+  },
+  {
+   "key": "s047",
+   "name": "01 其他资源站｜8.134.205.252:39466",
+   "api": "http://8.134.205.252:39466/pz/sx4k.php/api.php/provide/vod",
+   "why": "EPROTO"
+  }
+ ]
+}
