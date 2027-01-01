@@ -1,0 +1,274 @@
+[
+ {
+  "key": "s021",
+  "name": "01 其他资源站｜优质资源┃刺桐",
+  "api": "https://api.yyzy-tv.vip/inc/api_mac10_all.php",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s020",
+  "name": "01 其他资源站｜优质资源",
+  "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s012",
+  "name": "01 其他资源站｜69mini资源",
+  "api": "http://qp.69mini.com/api.php/provide/vod",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s027",
+  "name": "01 其他资源站｜lovedan",
+  "api": "https://www.lovedan.net/api.php/provide/vod",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s032",
+  "name": "01 其他资源站｜影视 • 星光4K[直连]",
+  "api": "https://xkykmovie.com/api/maccms",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s030",
+  "name": "01 其他资源站｜🧿艾旦┃蓝光",
+  "api": "https://lovedan.net/api.php/provide/vod",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s047",
+  "name": "01 其他资源站｜8.134.205.252:39466",
+  "api": "http://8.134.205.252:39466/pz/sx4k.php/api.php/provide/vod",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s235",
+  "name": "01 其他资源站｜色猫资源·semaozy",
+  "api": "http://caiji.semaozy.net/inc/api.php",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s227",
+  "name": "01 其他资源站｜如意·rycjapi ·需代理",
+  "api": "https://cj.rycjapi.com/api.php/provide/vod",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s230",
+  "name": "01 其他资源站｜一号资源·apiyhzy ·需代理",
+  "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s048",
+  "name": "02 Xboy合集｜【Xboy】1080资源",
+  "api": "https://tv2.910501.xyz/clean/1080zyk/",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s232",
+  "name": "01 其他资源站｜索尼·suoniapi ·需代理",
+  "api": "https://suoniapi.com/api.php/provide/vod",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s063",
+  "name": "02 Xboy合集｜【Xboy】优质资源",
+  "api": "https://tv2.910501.xyz/clean/yzzy/",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s086",
+  "name": "04 非凡系列｜非凡┃采集",
+  "api": "https://api.ffzyapi.com/api.php/provide/vod/at/xml/",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s221",
+  "name": "04 非凡系列｜非凡·ffzy ·需代理",
+  "api": "http://cj.ffzyapi.com/api.php/provide/vod",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s222",
+  "name": "04 非凡系列｜非凡·ffzy1 ·需代理",
+  "api": "http://ffzy1.tv/api.php/provide/vod",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s231",
+  "name": "06 急速极速｜极速·jszyapi ·需代理",
+  "api": "https://jszyapi.com/api.php/provide/vod",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s228",
+  "name": "07 量子系列｜量子·lziapi ·需代理",
+  "api": "https://cj.lziapi.com/api.php/provide/vod",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s229",
+  "name": "07 量子系列｜量子·lzizy1 ·需代理",
+  "api": "https://lzizy1.com/api.php/provide/vod",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s225",
+  "name": "08 茅台系列｜茅台·maotaizy ·需代理",
+  "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s163",
+  "name": "13 鸭鸭系列｜鸭鸭资源2",
+  "api": "https://yayazy2.com/api.php/provide/vod/at/xml",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s223",
+  "name": "14 暴风系列｜暴风·bfzy ·需代理",
+  "api": "https://bfzyapi.com/api.php/provide/vod",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s224",
+  "name": "15 电影天堂｜电影天堂·dytt采集 ·需代理",
+  "api": "https://caiji.dyttzyapi.com/api.php/provide/vod",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s233",
+  "name": "18 速播资源｜速播·subocaiji ·需代理",
+  "api": "https://subocaiji.com/api.php/provide/vod",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s218",
+  "name": "24 成人专区｜杏吧资源",
+  "api": "https://xingba222.com/api.php/provide/vod/at/xml",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "r46_02_apiwujinapime",
+  "name": "46新源｜🦔无尽资源2",
+  "api": "https://api.wujinapi.me/api.php/provide/vod/at/xml",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "s240",
+  "name": "24 成人专区｜大地资源·dadiapi ·需代理",
+  "api": "https://dadiapi.com/api.php",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "r46_03_apiwujinapime",
+  "name": "46新源｜🦔无尽资源3",
+  "api": "https://api.wujinapi.me/api.php/provide/vod/from/wjm3u8/at/xml",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "r46_04_apiapibdzycom",
+  "name": "46新源｜百度资源",
+  "api": "https://api.apibdzy.com/api.php/provide/vod/from/dbm3u8/at/xml/",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "r46_05_apiapibdzycom",
+  "name": "46新源｜百度资源1",
+  "api": "https://api.apibdzy.com/api.php/provide/vod/at/xml",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "r46_06_apiguangsuapicom",
+  "name": "46新源｜光速资源",
+  "api": "https://api.guangsuapi.com/api.php/provide/vod/at/xml",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "r46_07_jyzyapicom",
+  "name": "46新源｜金鹰资源",
+  "api": "https://jyzyapi.com/provide/vod/at/xml/",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "r46_09_ckzyme",
+  "name": "46新源｜CK资源",
+  "api": "https://ckzy.me/api.php/provide/vod/at/xml",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ },
+ {
+  "key": "r46_08_sdzyapicom",
+  "name": "46新源｜闪电资源",
+  "api": "http://sdzyapi.com/api.php/provide/vod/at/xml",
+  "verdict": "SOFT_FAIL",
+  "apiFixed": "",
+  "url": ""
+ }
+]
