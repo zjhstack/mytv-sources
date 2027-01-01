@@ -1,0 +1,569 @@
+#EXTM3U
+#EXTINF:-1 group-title="01.央视",CGTN纪录
+http://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
+#EXTINF:-1 group-title="01.央视",CGTN - English
+https://english-livetx.cgtn.com/hls/yypdyyctzb_sd.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-15音乐
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CGTN阿语
+http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-6电影
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-3综艺
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV11
+http://183.62.8.58:50085/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-7国防军事
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CGTN Pусский
+https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8?
+#EXTINF:-1 group-title="01.央视",CCTV2
+http://183.62.8.58:50085/tsfile/live/faacts/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-9纪录
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-2财经
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-10科教
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-5+体育
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CGTN Francais
+https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV8
+http://183.62.8.58:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV7
+http://124.228.160.201:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV16
+http://183.11.239.36:808/hls/169/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV12
+http://183.62.8.58:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV15
+http://183.62.8.58:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV14
+http://118.122.144.115:8888/newlive/live/hls/15/live.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV10
+http://183.94.146.79:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV9
+http://183.11.239.36:808/hls/27/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-6
+https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv6_1/index.m3u8?BR=td
+#EXTINF:-1 group-title="01.央视",CCTV17
+http://36.110.54.118:866/hls/18/index.m3u8
+#EXTINF:-1 group-title="01.央视",CGTN
+https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-1综合
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-17
+http://183.62.8.58:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1
+#EXTINF:-1 group-title="01.央视",CCTV-10
+http://183.62.8.58:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1
+#EXTINF:-1 group-title="01.央视",CCTV4
+http://183.62.8.58:50085/tsfile/live/faacts/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV1
+http://221.226.51.220:50081/newlive/live/hls/1/live.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-3
+http://183.62.8.58:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1
+#EXTINF:-1 group-title="01.央视",CCTV-2
+http://183.62.8.58:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1
+#EXTINF:-1 group-title="01.央视",CETV4
+http://183.11.239.36:808/hls/79/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-08咪咕
+http://180.173.74.68:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",央视台球
+http://183.11.239.36:808/hls/73/index.m3u8
+#EXTINF:-1 group-title="01.央视",CGTN法语 [300秒解码通过 · 线路1]
+https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV6
+http://183.11.239.36:808/hls/94/index.m3u8
+#EXTINF:-1 group-title="01.央视",CETV早教
+http://183.11.239.36:808/hls/100/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-11
+http://182.91.124.224:8801/tsfile/live/1047_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-11戏曲
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-15
+http://183.62.8.58:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1
+#EXTINF:-1 group-title="01.央视",CCTV-4中文国际
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",央视文化精品
+http://183.11.239.36:808/hls/97/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-5
+http://110.53.235.13:19901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1
+#EXTINF:-1 group-title="01.央视",CCTV3
+http://118.122.144.115:8888/newlive/live/hls/3/live.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-5+
+http://118.193.115.2:9901/tsfile/live/0141_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="01.央视",CCTV-14
+http://182.91.124.224:8801/tsfile/live/1050_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-13咪咕
+http://180.173.74.68:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV 台球
+http://115.150.63.77:9902/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-11 (720p)
+http://221.226.51.220:50081/newlive/live/hls/12/live.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-16 奥林匹克
+http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV8电视剧
+http://hczn.x3322.net:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CGTN法语
+http://183.11.239.36:808/hls/82/index.m3u8
+#EXTINF:-1 group-title="01.央视",CGTN العربية‎
+https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV13
+https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-12咪咕
+http://180.173.74.68:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV5体育
+http://hczn.x3322.net:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-9 (576i)
+http://183.62.8.58:50085/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1
+#EXTINF:-1 group-title="01.央视",CCTV-12(IPTV)
+http://183.236.239.132:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",央视精品
+http://120.198.84.146:9901/tsfile/live/1075_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-05咪咕
+http://hczn.x3322.net:9901/tsfile/live/0005_1.m3u8
+#EXTINF:-1 group-title="01.央视",CETV1高清
+http://120.198.84.146:9901/tsfile/live/1038_1.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV6电影
+http://hczn.x3322.net:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-14 HD (1080p)
+http://120.40.39.246:352/newlive/live/hls/15/live.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV10科教
+http://hczn.x3322.net:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV3综艺
+http://hczn.x3322.net:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CGTN英语
+https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV4中文国际
+http://hczn.x3322.net:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-1
+http://110.53.235.13:19901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1
+#EXTINF:-1 group-title="01.央视",CETV2
+https://piccpndali.v.myalicdn.com/audio/cetv2_2.m3u8
+#EXTINF:-1 group-title="01.央视",CETV1
+http://183.11.239.36:808/hls/122/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV5
+http://59.172.112.202:8000/hls/5/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-11(IPTV)
+http://183.236.239.132:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV
+http://120.198.84.146:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV2财经
+http://hczn.x3322.net:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-15咪咕
+http://180.173.74.68:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-06咪咕
+http://180.173.74.68:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-7
+http://182.91.124.224:8801/tsfile/live/1043_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-4 America
+http://118.193.115.2:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1
+#EXTINF:-1 group-title="01.央视",CCTV5+
+http://118.122.144.115:8888/newlive/live/hls/6/live.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-09咪咕
+http://180.173.74.68:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-4K 超高清
+https://piccpndali.v.myalicdn.com/audio/cctv4k_2.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-12
+http://39.164.143.66:13994/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1
+#EXTINF:-1 group-title="01.央视",CCTV-11咪咕
+http://60.16.0.36:5757/hls/12/index.m3u8
+#EXTINF:-1 group-title="01.央视",央视精品1
+http://120.198.84.146:9901/tsfile/live/1075_1.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-07咪咕
+http://180.173.74.68:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-10咪咕
+http://180.173.74.68:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-13
+http://182.91.124.224:8801/tsfile/live/1049_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-17咪咕
+http://180.173.74.68:85/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-9
+http://182.91.124.224:8801/tsfile/live/1045_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-03咪咕
+http://180.173.74.68:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV梨园
+https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=27d4f8bc100f9dd14e7f95a6231f2c91&wsTime=1798178667
+#EXTINF:-1 group-title="01.央视",CCTV12社会与法
+http://112.92.129.95:9898/hls/30/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV9纪录
+http://112.92.129.95:9898/hls/27/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-8(IPTV)
+http://183.236.239.132:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-02咪咕
+http://180.173.74.68:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-1高清
+http://113.26.251.182:8009/hls/1/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-8
+http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1
+#EXTINF:-1 group-title="01.央视",CCTV-3(IPTV)
+http://183.236.239.132:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-2高清
+http://113.26.251.182:8009/hls/2/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-7(IPTV)
+http://183.236.239.132:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV15音乐
+http://112.92.129.95:9898/hls/33/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-音乐
+http://113.26.251.182:8009/hls/15/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-风云剧场
+http://dassby.qqff.top:99/live/风云剧场/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-4
+http://49.87.154.246:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1
+#EXTINF:-1 group-title="01.央视",CCTV-13(IPTV)
+http://183.236.239.132:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-15 (720p)
+http://222.223.41.27:8888/hls/15/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV 风云音乐
+http://60.16.0.36:5757/hls/59/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTVnews
+http://113.26.251.182:8009/hls/88/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-9(IPTV)
+http://183.236.239.132:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-1 综合
+https://piccpndali.v.myalicdn.com/audio/cctv1_2.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-16
+http://218.104.239.114:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1
+#EXTINF:-1 group-title="01.央视",CCTV风云足球
+http://112.92.129.96:9898/hls/114/index.m3u8
+#EXTINF:-1 group-title="01.央视",CGTN بالعربية
+http://61.138.99.166:10089/hls/25/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV1综合
+http://112.92.129.95:9898/hls/18/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-14少儿
+http://zzssw01.55555.io:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-1(IPTV)
+http://183.236.239.132:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-13 新闻
+http://113.25.252.226:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CGTN English
+http://61.138.99.166:10089/hls/20/index.m3u8
+#EXTINF:-1 group-title="01.央视",CGTN-纪录
+http://61.138.99.166:10089/hls/21/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-6(IPTV)
+http://183.236.239.132:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-10(IPTV)
+http://183.236.239.132:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV-7 国防军事
+http://120.198.95.220:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 group-title="01.央视",CCTV-3高清
+http://113.26.251.182:8009/hls/3/index.m3u8
+#EXTINF:-1 group-title="01.央视",CCTV-2(IPTV)
+http://183.236.239.132:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="01.央视",CCTV17农业农村
+http://183.129.255.66:8480/hls/18/index.m3u8
+#EXTINF:-1 group-title="50.卫视",河南卫视
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0139_2.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="50.卫视",凤凰卫视资讯台
+http://playtv-live.ifeng.com/live/06OLEEWQKN4_audio.m3u8
+#EXTINF:-1 group-title="50.卫视",甘肃卫视
+http://119.62.24.75:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="50.卫视",浙江卫视[1920*1080]
+https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+#EXTINF:-1 group-title="50.卫视",广东卫视
+http://124.228.160.201:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",四川卫视
+http://175.154.151.98:808/hls/26/index.m3u8
+#EXTINF:-1 group-title="50.卫视",深圳卫视
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0126_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="50.卫视",广西卫视
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0113_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="50.卫视",新疆卫视
+http://119.62.24.75:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="50.卫视",浙江卫视
+http://118.122.144.115:8888/newlive/live/hls/32/live.m3u8
+#EXTINF:-1 group-title="50.卫视",江西卫视
+http://183.62.8.58:50085/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",东南卫视
+http://124.228.160.201:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",山西卫视
+http://gaoyitv.6600.org:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="50.卫视",厦门卫视
+http://183.237.71.182:40000/hls/57/index.m3u8
+#EXTINF:-1 group-title="50.卫视",安徽卫视
+http://124.228.160.201:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",北京卫视
+http://120.198.84.146:9901/tsfile/live/1063_1.m3u8
+#EXTINF:-1 group-title="50.卫视",湖北卫视
+http://118.122.144.115:8888/newlive/live/hls/36/live.m3u8
+#EXTINF:-1 group-title="50.卫视",延边卫视
+http://srs.iyb983.cn/video/CYS/index.m3u8
+#EXTINF:-1 group-title="50.卫视",金鹰卡通卫视
+http://183.237.71.182:40000/hls/52/index.m3u8
+#EXTINF:-1 group-title="50.卫视",西藏卫视
+http://183.62.8.58:50085/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",青海卫视
+http://183.62.8.58:50085/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",湖南卫视
+http://222.90.21.30:9901/hls/18/index.m3u8
+#EXTINF:-1 group-title="50.卫视",💚湖南卫视
+http://218.77.84.102:85/tsfile/live/145/2001_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="50.卫视",农林卫视
+http://gxlive.snrtv.com/nlws-SD.m3u8
+#EXTINF:-1 group-title="50.卫视",吉林卫视
+http://183.62.8.58:50085/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",重庆卫视
+http://183.62.8.58:50085/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",辽宁卫视
+http://182.91.124.224:8801/tsfile/live/1070_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="50.卫视",💚陕西卫视
+http://222.90.21.30:9901/hls/46/index.m3u8
+#EXTINF:-1 group-title="50.卫视",东方卫视
+http://183.62.8.58:50085/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",山东卫视
+http://222.90.21.30:9901/hls/26/index.m3u8
+#EXTINF:-1 group-title="50.卫视",大湾区卫视
+http://120.238.94.82:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",宁夏卫视
+http://219.145.59.166:8888/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",江苏卫视
+http://118.122.144.115:8888/newlive/live/hls/20/live.m3u8
+#EXTINF:-1 group-title="50.卫视",兵团卫视
+http://183.62.8.58:50085/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",河北卫视
+http://219.145.59.166:8888/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",东方卫视咪咕
+http://180.173.74.68:85/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",贵州卫视
+http://183.11.239.36:808/hls/49/index.m3u8
+#EXTINF:-1 group-title="50.卫视",三沙卫视
+http://183.11.239.36:808/hls/76/index.m3u8
+#EXTINF:-1 group-title="50.卫视",吉林延边卫视
+http://183.11.239.36:808/hls/15/index.m3u8
+#EXTINF:-1 group-title="50.卫视",天津卫视
+http://182.91.124.224:8801/tsfile/live/1059_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="50.卫视",湖南卫视高清
+http://113.26.251.182:8009/hls/31/index.m3u8
+#EXTINF:-1 group-title="50.卫视",海南卫视
+http://113.195.172.192:1808/hls/55/index.m3u8
+#EXTINF:-1 group-title="50.卫视",云南卫视
+http://120.198.84.146:9901/tsfile/live/1045_1.m3u8
+#EXTINF:-1 group-title="50.卫视",黑龙江卫视
+http://120.198.84.146:9901/tsfile/live/1073_1.m3u8
+#EXTINF:-1 group-title="50.卫视",河南卫视4K
+http://60.13.52.236:65500/newlive/live/hls/39/live.m3u8
+#EXTINF:-1 group-title="50.卫视",💚重庆卫视
+http://zh.sqitv.com:888/hls/62/index.m3u8
+#EXTINF:-1 group-title="50.卫视",陕西卫视
+http://183.62.8.58:50085/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",山东卫视伴音
+https://piccpndali.v.myalicdn.com/audio/shandong_2.m3u8
+#EXTINF:-1 group-title="50.卫视",海峡卫视
+http://183.250.156.180:9999/newlive/live/hls/25/live.m3u8
+#EXTINF:-1 group-title="50.卫视",❤️山东卫视4K
+http://59.172.112.202:8000/hls/27/index.m3u8
+#EXTINF:-1 group-title="50.卫视",江苏卫视4K
+http://60.13.52.236:65500/newlive/live/hls/20/live.m3u8
+#EXTINF:-1 group-title="50.卫视",内蒙古卫视
+http://118.193.115.2:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",❤️北京卫视4K
+http://59.172.112.202:8000/hls/22/index.m3u8
+#EXTINF:-1 group-title="50.卫视",❤️广东卫视4K
+http://59.172.112.202:8000/hls/23/index.m3u8
+#EXTINF:-1 group-title="50.卫视",💚山东卫视
+http://zh.sqitv.com:888/hls/49/index.m3u8
+#EXTINF:-1 group-title="50.卫视",❤️江苏卫视4K
+http://59.172.112.202:8000/hls/20/index.m3u8
+#EXTINF:-1 group-title="50.卫视",江苏卫视咪咕
+http://180.173.74.68:85/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",天津卫视伴音
+https://piccpndali.v.myalicdn.com/audio/tianjin_2.m3u8
+#EXTINF:-1 group-title="50.卫视",湖北卫视高清
+http://113.26.251.182:8009/hls/39/index.m3u8
+#EXTINF:-1 group-title="50.卫视",江西卫视咪咕
+http://180.173.74.68:85/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",海南卫视咪咕
+http://180.173.74.68:85/tsfile/live/0114_6.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",香港卫视
+https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8
+#EXTINF:-1 group-title="50.卫视",北京卫视4K
+http://61.138.99.166:10080/hls/68/index.m3u8
+#EXTINF:-1 group-title="50.卫视",❤️浙江卫视4K
+http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+#EXTINF:-1 group-title="50.卫视",4266.41ms 黑龙江卫视
+http://120.238.94.82:9901/tsfile/live/1075_1.m3u8
+#EXTINF:-1 group-title="50.卫视",上海卫视
+http://zzssw01.55555.io:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",山西卫视高清
+http://113.26.251.182:8009/hls/19/index.m3u8
+#EXTINF:-1 group-title="50.卫视",湖北卫视伴音
+https://piccpndali.v.myalicdn.com/audio/hubei_2.m3u8
+#EXTINF:-1 group-title="50.卫视",山东卫视4K
+http://60.13.52.236:65500/newlive/live/hls/27/live.m3u8
+#EXTINF:-1 group-title="50.卫视",湖北卫视咪咕
+http://180.173.74.68:85/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",安徽卫视伴音
+https://piccpndali.v.myalicdn.com/audio/anhui_2.m3u8
+#EXTINF:-1 group-title="50.卫视",深圳卫视高清
+http://113.26.251.182:8009/hls/42/index.m3u8
+#EXTINF:-1 group-title="50.卫视",山东教育卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SDETV/G_SDETV.m3u8
+#EXTINF:-1 group-title="50.卫视",四川卫视伴音
+https://piccpndali.v.myalicdn.com/audio/sichuan_2.m3u8
+#EXTINF:-1 group-title="50.卫视",凤凰卫视
+http://120.238.94.82:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",安徽卫视高清
+http://113.26.251.182:8009/hls/50/index.m3u8
+#EXTINF:-1 group-title="50.卫视",北京卫视·卡酷少儿
+http://113.25.252.226:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="50.卫视",北京卫视超
+http://120.211.62.180:8000/hls/35/index.m3u8
+#EXTINF:-1 group-title="50.卫视",辽宁卫视高清
+http://113.26.251.182:8009/hls/43/index.m3u8
+#EXTINF:-1 group-title="50.卫视",凤凰卫视中文台
+http://36.36.200.197:44330/tsfile/live/1011_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="50.卫视",吉林卫视高清
+http://113.26.251.182:8009/hls/46/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",武术
+http://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=d25d69ffbdea03549a8e4fcb8f1b9ad7&wsTime=1798157065
+#EXTINF:-1 group-title="51.中国·专业频道",梨园频道
+https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=0eedfd6f622caf89205161428a417f3c&wsTime=1798268654
+#EXTINF:-1 group-title="51.中国·专业频道",梨园
+https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=9e91201087dd68dac737c6623d37d798&wsTime=1794978289
+#EXTINF:-1 group-title="51.中国·专业频道",太谷新闻综合
+http://p2.vzan.com/slowlive/596867413819827251/live.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",武术频道
+https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=7b1caa987ec1dc6dd58d248c6387ddb1&wsTime=1795111422
+#EXTINF:-1 group-title="51.中国·专业频道",少儿频道
+http://ali-xwl.cztv.com/live/channel081080Plxw.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",风云足球
+http://183.11.239.36:808/hls/11/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",新动漫
+http://120.198.84.146:9901/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="51.中国·专业频道",淘剧场
+http://36.110.54.118:866/hls/20/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",国学频道
+http://183.11.239.36:808/hls/23/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",新闻资讯
+http://gxlive.snrtv.com/sx1-SD.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",财富天下
+http://183.11.239.36:808/hls/75/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",金鹰卡通
+http://218.77.84.102:85/tsfile/live/153/2009_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="51.中国·专业频道",快乐购
+http://218.77.84.102:85/tsfile/live/155/2010_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="51.中国·专业频道",谍战剧场
+http://120.198.84.146:9901/tsfile/live/1076_1.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",昭化综合
+http://live.zhgbtv.cn:3100/hlsram/live0/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",体育休闲
+http://gxlive.snrtv.com/sx7-SD.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",金鹰纪实
+http://218.77.84.102:85/tsfile/live/152/2008_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="51.中国·专业频道",中央新影-老故事
+http://120.198.84.146:9901/tsfile/live/1077_1.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",徐水综合频道
+https://jwcdnqx.hebyun.com.cn/live/jiyunxushui123/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",汽摩
+http://183.11.239.36:808/hls/66/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",姚江文化
+http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?
+#EXTINF:-1 group-title="51.中国·专业频道",教科影院
+http://ali-xwl.cztv.com/live/channel041080Plxw.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",兵器科技
+http://115.150.63.77:9902/tsfile/live/1029_1.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",风云剧场
+http://183.11.239.36:808/hls/95/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",经济科教
+http://183.11.239.36:808/hls/4/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",卡酷少儿
+http://125.93.74.27:9002/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="51.中国·专业频道",全纪实
+http://110.53.235.13:19901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="51.中国·专业频道",动作电影
+http://113.195.172.192:1808/hls/15/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",家庭影院
+http://113.195.172.192:1808/hls/16/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",银龄频道
+http://gxlive.snrtv.com/sx3-SD.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",风云音乐
+http://183.11.239.36:808/hls/99/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",高尔夫，网球
+http://183.11.239.36:808/hls/174/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",新闻综合
+http://180.165.12.42:50001/tsfile/live/0001_17.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="51.中国·专业频道",重温经典
+http://110.53.235.13:10085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="51.中国·专业频道",经济生活
+http://ali-xwl.cztv.com/live/channel031080Plxw.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",早期教育
+http://120.198.84.146:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="51.中国·专业频道",求索纪录
+http://120.198.84.146:9901/tsfile/live/1097_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="51.中国·专业频道",第一剧场
+http://183.11.239.36:808/hls/98/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",魅力足球
+http://115.150.63.77:9902/tsfile/live/1030_1.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",卡酷动漫
+http://110.72.85.118:808/hls/138/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",怀旧剧场
+http://120.198.84.146:9901/tsfile/live/1001_1.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",南和综合频道[1024*576]
+https://jwcdnqx.hebyun.com.cn/live/NHTV1/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",生活时尚
+http://115.150.63.77:9902/tsfile/live/0001_45.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",CHC高清电影
+http://120.238.94.82:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="51.中国·专业频道",卡酷动画
+http://183.62.8.58:50085/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="51.中国·专业频道",快乐垂钓
+http://115.150.63.77:9902/tsfile/live/0001_42.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",中甲联赛
+http://120.198.84.146:9901/tsfile/live/1089_1.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",嘉佳卡通
+http://120.198.84.146:9901/tsfile/live/1070_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="51.中国·专业频道",CHC动作电影
+http://120.198.84.146:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="51.中国·专业频道",武术世界
+http://live.dxhmt.cn:9080/live/yshnpre.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",中央新影老故事
+http://120.198.84.146:9901/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="51.中国·专业频道",CHC家庭影院
+http://120.238.94.82:9901/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="51.中国·专业频道",清河经济综艺
+http://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",民生休闲
+http://ali-xwl.cztv.com/live/channel061080Plxw.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",绩溪新闻综合[1024*576]
+https://live.cnjxxw.com/hls/jxzh/playlist.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",南和影视频道[1024*576]
+https://jwcdnqx.hebyun.com.cn/live/NHTV2/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",兴隆综合
+https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",迁西综合频道
+https://jwcdnqx.hebyun.com.cn/live/qxzhpd/1500k/tzwj_video.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",岭南戏曲
+http://120.198.84.146:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="51.中国·专业频道",经典电影
+http://120.198.84.146:9901/tsfile/live/1016_1.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",CHC家庭影院高清
+http://113.26.251.182:8009/hls/82/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",影迷电影
+http://113.195.172.192:1808/hls/14/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",优漫卡通
+http://120.198.84.146:9901/tsfile/live/1067_1.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",收视指南
+http://120.198.84.146:9901/tsfile/live/1085_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="51.中国·专业频道",中学生
+http://120.198.84.146:9901/tsfile/live/1100_1.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",世界地理
+http://120.198.84.146:9901/tsfile/live/1099_1.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",长乐综合
+https://p8.vzan.com/slowlive/691013350462987151/live.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",中国天气
+http://112.92.129.96:9898/hls/95/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",睛彩竞技
+http://122.141.60.94:8888/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="51.中国·专业频道",点掌财经
+http://volcanopull.aniu.tv/live/aniu2/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",劲爆体育
+http://120.238.94.82:9901/tsfile/live/1086_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="51.中国·专业频道",游戏风云高清
+http://113.26.251.182:8009/hls/81/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",新视觉高清
+http://120.198.86.186:9901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="51.中国·专业频道",重温经典高清
+http://113.26.251.182:8009/hls/59/index.m3u8
+#EXTINF:-1 group-title="51.中国·专业频道",欢笑剧场高清
+http://120.198.86.186:9901/tsfile/live/1106_1.m3u8?key=txiptv&playlive=1&authid=0
