@@ -1,0 +1,3745 @@
+[
+ {
+  "api": "http://0hzy.cn:9990/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNREFUSED"
+ },
+ {
+  "api": "http://123.ok00.xyz/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://155api.com/api.php/provide/vod",
+  "ok": true,
+  "len": 12870,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":9866,\"limit\":20,\"total\":197312,\"list"
+ },
+ {
+  "api": "http://204240.top:8899/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 548
+ },
+ {
+  "api": "http://2345.tgzy.cc/api.php/provide/vod",
+  "ok": false,
+  "len": 5140,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\""
+ },
+ {
+  "api": "http://3.nxog.top/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 1670
+ },
+ {
+  "api": "http://360.tgzy.cc/api.php/provide/vod",
+  "ok": false,
+  "len": 5136,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\""
+ },
+ {
+  "api": "http://360zy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "http://360zy.net/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "http://360zy1.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://360zy8.com/api.php/provide/vod/",
+  "ok": true,
+  "len": 7014,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":3920,\"limit\":\"20\",\"total\":78390,\"lis"
+ },
+ {
+  "api": "http://3ketv.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://4kdog.tk/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://5.nxog.top/m/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 1670
+ },
+ {
+  "api": "http://51smt4.xyz/api.php/provide/vod",
+  "ok": false,
+  "len": 267,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!doctype html><meta charset=\"utf-8\"><script> const bytes = new TextEncoder().e"
+ },
+ {
+  "api": "http://520dml.xyz/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://521kanju.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://558zy.com/api.php/provide/vod",
+  "ok": false,
+  "len": 2244,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<html><head><link rel=\"icon\" href=\"data:,\"><meta charset=\"utf-8\"></head><body><a"
+ },
+ {
+  "api": "http://6.qqqtv.top/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://91md.me/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "http://99cms.jj99.icu:8199/api.php/app/provide/vod",
+  "ok": false,
+  "err": "ECONNREFUSED"
+ },
+ {
+  "api": "http://99cms.jj99.icu:8199/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNREFUSED"
+ },
+ {
+  "api": "http://99zy.pw/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://aliys.cn:90/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://anltv.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://aosikazy.com/api.php/provide/vod/",
+  "ok": true,
+  "len": 21715,
+  "cnt": 50,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":4487,\"limit\":50,\"total\":224324,\"list"
+ },
+ {
+  "api": "http://api.ffzyapi.com/api.php/provide/vod",
+  "ok": true,
+  "len": 6037,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":5001,\"limit\":\"20\",\"total\":100007,\"li"
+ },
+ {
+  "api": "https://ww17.fqzy.cc/api.php/provide/vod/",
+  "ok": false,
+  "len": 27651,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<html> <head ><style>*{margin: 0; padding: 0;}</style><meta name=\"viewport\" con"
+ },
+ {
+  "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+  "ok": true,
+  "len": 6860,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6124,\"limit\":\"20\",\"total\":122475,\"li"
+ },
+ {
+  "api": "http://api.nguonphim.tv/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://api.niuniuzy.me/api.php/provide/vod",
+  "ok": true,
+  "len": 6749,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6394,\"limit\":\"20\",\"total\":127866,\"li"
+ },
+ {
+  "api": "http://api.okzyw.net/api.php/provide/vod",
+  "ok": true,
+  "len": 6750,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6391,\"limit\":\"20\",\"total\":127807,\"li"
+ },
+ {
+  "api": "http://api.tyun77.cn/api.php/provide/vod",
+  "ok": false,
+  "len": 14,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "111.123.180.89"
+ },
+ {
+  "api": "http://api.wujinapi.cc/api.php/provide/vod",
+  "ok": true,
+  "len": 6763,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6434,\"limit\":\"20\",\"total\":128666,\"li"
+ },
+ {
+  "api": "http://api.wujinapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://api.xxcr.tk/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://api.zjys.vip/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://api.zuidapi.com/api.php/provide/vod",
+  "ok": true,
+  "len": 6809,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6394,\"limit\":\"20\",\"total\":127863,\"li"
+ },
+ {
+  "api": "http://apilsbzy1.com/api.php/provide/vod",
+  "ok": true,
+  "len": 8421,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":12091,\"limit\":\"20\",\"total\":241815,\"l"
+ },
+ {
+  "api": "http://app.7en7.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://app.ishen520.com/api.php/provide/vod",
+  "ok": false,
+  "len": 4682,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<html><html dir=\"ltr\"> <head><link rel=\"icon\" href=\"data:;base64,iVBORw0KGg"
+ },
+ {
+  "api": "http://app.ishen520.com/api.php/v1.vod/provide/vod",
+  "ok": false,
+  "len": 4682,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<html><html dir=\"ltr\"> <head><link rel=\"icon\" href=\"data:;base64,iVBORw0KGg"
+ },
+ {
+  "api": "http://app.qianju.cc/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://app.reboju.net/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://appimg.ssxmall.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://apple.xn--9kqr9lk79c.top/api.php/app/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://apple.xn--9kqr9lk79c.top/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://apple.xn--kwr743m.top/api.php/app/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://apple.xn--kwr743m.top/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://bak.dou.ddns-ip.net/api.php/provide/vod",
+  "ok": false,
+  "len": 0,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": ""
+ },
+ {
+  "api": "http://beiyong.slapibf.com/api.php/provide/vod",
+  "ok": false,
+  "err": "EAI_AGAIN"
+ },
+ {
+  "api": "http://bfzyapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://bt4.cc/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://bttcj.com/inc/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://bx.757888.xyz/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://bxtv.3a.ink/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNREFUSED"
+ },
+ {
+  "api": "http://by.bfzyapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "http://c.小胡.icu/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://caiji.diyizy.net/api.php/provide/vod",
+  "ok": true,
+  "len": 5980,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":2784,\"limit\":\"20\",\"total\":55664,\"lis"
+ },
+ {
+  "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://caiji.jjzyapi.com/api.php/provide/vod",
+  "ok": true,
+  "len": 6043,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":4273,\"limit\":\"20\",\"total\":85447,\"lis"
+ },
+ {
+  "api": "http://caiji.maotaizy.cc/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://caiji.nxflv.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "http://chaoqianys.top:91/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://cj.baozi66.top:66/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://cj.ffzyapi.com//api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://cj.huimaojia.com:12345/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://cj.leduocaiji.com/inc/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://cj.lziapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://cj.md214.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://cj.rycjapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://cms.feifan12.xyz/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNREFUSED"
+ },
+ {
+  "api": "http://cms.meijuchong.com/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP502",
+  "len": 458
+ },
+ {
+  "api": "http://cmstt.lfytv.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://cmsyun2.qijiyun.vip/api.php/app/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 548
+ },
+ {
+  "api": "http://cs.hgyx.vip/api/provide/vod",
+  "ok": false,
+  "err": "EAI_AGAIN"
+ },
+ {
+  "api": "http://cs.hgyx.vip/api2/provide/vod",
+  "ok": false,
+  "err": "EAI_AGAIN"
+ },
+ {
+  "api": "http://cygc.xyz:84/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://d.xzam.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://dadiapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://dapi.pntao.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://dy.xxga.tk/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://dyttzy5.tv/api.php/provide/vod",
+  "ok": true,
+  "len": 6498,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":4299,\"limit\":\"20\",\"total\":85970,\"lis"
+ },
+ {
+  "api": "http://eh.tvzy.cc/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://f2dcj6.com/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 548
+ },
+ {
+  "api": "http://ffzy5.tv/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://fhapi9.com/api.php/provide/vod",
+  "ok": true,
+  "len": 12093,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":12123,\"limit\":20,\"total\":242454,\"lis"
+ },
+ {
+  "api": "https://fszy1.com/api.php/provide/vod/",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 4051
+ },
+ {
+  "api": "http://hdmys1.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://hlzy.my/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://hongniuzy2.com/api.php/provide/vod/",
+  "ok": true,
+  "len": 5955,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6094,\"limit\":20,\"total\":121879,\"list"
+ },
+ {
+  "api": "http://i.ledu8.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://id190.tpddns.cn:81/mogai_api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://ikunzy.cc/api.php/provide/vod/",
+  "ok": true,
+  "len": 6957,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":3417,\"limit\":\"20\",\"total\":68325,\"lis"
+ },
+ {
+  "api": "http://iqiyizyapi.com/api.php/provide/vod",
+  "ok": false,
+  "len": 181,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<html> <head> <meta HTTP-EQUIV=\"REFRESH\" content=\"0; url=http://192.168.50.1:8"
+ },
+ {
+  "api": "http://jcspcj8.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "http://jinyingzy.com/api.php/provide/vod",
+  "ok": true,
+  "len": 7104,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6123,\"limit\":\"20\",\"total\":122458,\"li"
+ },
+ {
+  "api": "http://json.xingba222.com/api.php/provide/vod",
+  "ok": true,
+  "len": 13782,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6788,\"limit\":20,\"total\":135759,\"list"
+ },
+ {
+  "api": "http://jszyapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://judashen.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://jx.fuqizhishi.com:63/API.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://jx4.xyui.top:7001/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://jyzyapi.com/api.php/provide/vod",
+  "ok": true,
+  "len": 7104,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6123,\"limit\":\"20\",\"total\":122458,\"li"
+ },
+ {
+  "api": "http://jyzyapi.com/provide/vod",
+  "ok": true,
+  "len": 7025,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6123,\"limit\":\"20\",\"total\":122455,\"li"
+ },
+ {
+  "api": "http://jz.juzidy.vip/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://kkk.888.3116598.xyz/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "http://phara-tlb.com/zokvisitor/6dd74fd9-060f-11f2-9dd1-0affc6d9b4cf/72092e88-2c53-401c-b988-51ef43ce1034",
+  "ok": false,
+  "len": 3084,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!DOCTYPE html> <html> <head> <META http-equiv=\"refresh\" content=\"1;"
+ },
+ {
+  "api": "http://klyingshi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "http://kuakezy1.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://langchaozy11.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://lb.gbxy.net.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://lbapiby.com/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP502",
+  "len": 556
+ },
+ {
+  "api": "http://llzxcj.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://lovedan.net/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 5661
+ },
+ {
+  "api": "http://luobo.yugenye.site/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 976
+ },
+ {
+  "api": "http://luobu.yss6080.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://lz0716.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://lzizy1.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://lzzyapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "http://m.szyyds.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 41
+ },
+ {
+  "api": "http://m3u8.apiyhzy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://m51.gotto.top/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://m51.gotto.top/api.php/v1.vod/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://madouse.la/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://maoyanapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://mygzycj.com/api.php/provide/vod",
+  "ok": false,
+  "len": 500,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<html><head><title>Loading...</title></head><body><script type='text/javascript'"
+ },
+ {
+  "api": "http://lakberendezom.com/go/3115960",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "http://n293.ngys.xyz/mv/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://newtv.yanaifei.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://one3.emofun.top/mogai_api.php/v1.vod/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://phoebe.cf/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://182.43.124.7",
+  "ok": false,
+  "len": 3123,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\"> <meta"
+ },
+ {
+  "api": "http://r.zjj.life:88/mv/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://rctv.top/api.php/provide/vod/",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 0
+ },
+ {
+  "api": "http://s.weixine.net/api.php/app/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://s.weixine.net/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://182.43.124.7",
+  "ok": false,
+  "len": 3123,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\"> <meta"
+ },
+ {
+  "api": "http://shangjihuoke.com/api.php/provide/vod",
+  "ok": false,
+  "len": 1801,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<html><head><title>shangjihuoke.com</title><link rel=\"icon\" href=\"data:;base64,i"
+ },
+ {
+  "api": "http://shayuapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://shdmv.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://subocaiji.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://suboziyuan.net/api.php/provide/vod",
+  "ok": true,
+  "len": 6570,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6120,\"limit\":\"20\",\"total\":122393,\"li"
+ },
+ {
+  "api": "http://suoniapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://tcspvip.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://tt2022.ga/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://tttv.cf/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://tujutv.top/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://tv.hfys8.vip/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://tv.nxog.top/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "http://tv.rcz168.com/api.php/provide/vod",
+  "ok": false,
+  "len": 6990,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!-- 748743806357 --> <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset="
+ },
+ {
+  "api": "http://tv.tegouys.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://tv.tkys.tv/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://tv2.hykjtv.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 479
+ },
+ {
+  "api": "http://lakberendezom.com/go/3115960",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "http://tvht.lanrentk.cc/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://tyyszyapi.com/api.php/provide/vod",
+  "ok": true,
+  "len": 5967,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":3944,\"limit\":\"20\",\"total\":78874,\"lis"
+ },
+ {
+  "api": "http://v.cute6.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 548
+ },
+ {
+  "api": "http://v.i7yc.cn/api.php/provide/vod",
+  "ok": false,
+  "len": 336,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<script type=\"text/javascript\" src=\"/tz.js\"></script> <script> var _hmt = _h"
+ },
+ {
+  "api": "http://v.xgvod.top/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://vip.8kvod.com:888/8kvodapilgxc.php/provide/vod",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 548
+ },
+ {
+  "api": "http://vip.hhtv.vip:38801/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://vip857.top/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://vipcms.lyyytv.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 548
+ },
+ {
+  "api": "http://vipdytv.com/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 548
+ },
+ {
+  "api": "http://83.3411596.fbythqmv.cn:80/FXFRrf&ckh98v=uqnklht829842049&ext=14238",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "http://web.xhdj.vip/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://ww17.wmcj8.com/inc/api.php/provide/vod/",
+  "ok": false,
+  "len": 27633,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<html> <head ><style>*{margin: 0; padding: 0;}</style><meta name=\"viewport\" con"
+ },
+ {
+  "api": "http://woniudm.woniu.cyou:20000/api.php/provide/vod",
+  "ok": false,
+  "err": "ETIMEDOUT"
+ },
+ {
+  "api": "http://www.0009988.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://www.51kanju.cn/api.php/provide/vod",
+  "ok": false,
+  "len": 1771,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<html><head><title>51kanju.cn</title><link rel=\"icon\" href=\"data:;base64,iVBORw0"
+ },
+ {
+  "api": "http://www.889998.xyz/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP502",
+  "len": 16
+ },
+ {
+  "api": "http://www.ahjiuman.com/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 552
+ },
+ {
+  "api": "http://www.asmr19.in/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://www.blssv.com/api.php/provide/vod",
+  "ok": false,
+  "len": 5144,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\""
+ },
+ {
+  "api": "https://2026-10-10.urldance.com/8d/",
+  "ok": false,
+  "len": 12397,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!DOCTYPE html> <html lang=\"x-default\"> <head> <meta charset=\"UTF-8\"> "
+ },
+ {
+  "api": "http://www.cccvvv.top/api.php/iptv/vod/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://www.cccvvv.top/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://www.dy103.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://click-v4.junimedclk.com/click",
+  "ok": false,
+  "len": 0,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": ""
+ },
+ {
+  "api": "http://www.fuju2024.cc:8013/ruifenglb_api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://www.h1080p.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://www.hdyangtv.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://www.iqiyizyapi.com/api.php/provide/vod",
+  "ok": false,
+  "len": 185,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<html> <head> <meta HTTP-EQUIV=\"REFRESH\" content=\"0; url=http://192.168.50.1:8"
+ },
+ {
+  "api": "http://www.jingpinx.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOENT"
+ },
+ {
+  "api": "https://www.jisuziyuan.com/api.php/provide/vod/",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "http://www.kuaibozy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://www.lovedan.net/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 5661
+ },
+ {
+  "api": "http://www.pangmaotv.com/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP503",
+  "len": 152
+ },
+ {
+  "api": "http://www.pgy1.top/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.qilinzyz.com/api.php/provide/vod/",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "http://www.qunxinys.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://www.rrzyw.cc/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://www.subolg.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://www.subozy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://www.xyba.cn/api.php/provide/vod/",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 58296
+ },
+ {
+  "api": "http://www.yingpianba.com/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 138
+ },
+ {
+  "api": "http://www.ysjblog.top/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.zitv.cc/api.php/provide/vod/",
+  "ok": true,
+  "len": 5980,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":13253,\"limit\":\"20\",\"total\":265050,\"l"
+ },
+ {
+  "api": "http://www.zycaiji.net:7788/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://www.zzrhgg.com/api.php/provide/vod",
+  "ok": false,
+  "len": 2123,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<html><head><link rel=\"icon\" href=\"data:,\"><meta charset=\"utf-8\"></head><body><a"
+ },
+ {
+  "api": "http://wy.dqyhg.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://wzys.scp00.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://xh1.xn--yetu07f.icu/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://xiutan.shiyifacai.com/zuoan/api.php/app/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://xiutan.shiyifacai.com/zuoan/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://xxhhsc.top/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://xydm.baicai.buzz/api.php/provide/vod",
+  "ok": false,
+  "len": 0,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": ""
+ },
+ {
+  "api": "http://xzcjz.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://yingshi.qq120.top/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://yingshidaquan.live/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://yingszj.xn--654a.cc/api.php/app/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://yingszj.xn--654a.cc/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://yinliub.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://ys.58g8.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://ys.kudian6.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://ys.kzou.cn:67/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://zjr.jurentiaodeng.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://zl.devclh.top/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.backtorc.com/feed/click/",
+  "ok": false,
+  "len": 17,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "{\"success\":false}"
+ },
+ {
+  "api": "http://zy.jinchancaiji.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://zy.xiaomaomi.cc/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 548
+ },
+ {
+  "api": "http://zy.xiaomaomi.vip/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://zy.yilans.net:8090/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://2026-10-10.urldance.com/8d/",
+  "ok": false,
+  "len": 12397,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!DOCTYPE html> <html lang=\"x-default\"> <head> <meta charset=\"UTF-8\"> "
+ },
+ {
+  "api": "http://影视.龙伊.top/api.php/app/provide/vod",
+  "ok": false,
+  "err": "HTTP401",
+  "len": 75
+ },
+ {
+  "api": "http://影视.龙伊.top/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP401",
+  "len": 75
+ },
+ {
+  "api": "http://饭太硬.top/深色壁纸/api.php/provide/vod",
+  "ok": false,
+  "len": 5217,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\""
+ },
+ {
+  "api": "https://155api.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://360zy.com/api.php/seaxml/vod/provide/vod",
+  "ok": true,
+  "len": 7014,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":3920,\"limit\":\"20\",\"total\":78390,\"lis"
+ },
+ {
+  "api": "https://360zy.net/api.php/provide/vod",
+  "ok": true,
+  "len": 7014,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":3920,\"limit\":\"20\",\"total\":78390,\"lis"
+ },
+ {
+  "api": "https://360zy.tv/api.php/provide/vod",
+  "ok": true,
+  "len": 7014,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":3920,\"limit\":\"20\",\"total\":78390,\"lis"
+ },
+ {
+  "api": "https://360zy1.com/api.php/provide/vod",
+  "ok": true,
+  "len": 7014,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":3920,\"limit\":\"20\",\"total\":78390,\"lis"
+ },
+ {
+  "api": "https://360zy2.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://360zy5.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://360zy8.com/api.php/provide/vod",
+  "ok": true,
+  "len": 7014,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":3920,\"limit\":\"20\",\"total\":78390,\"lis"
+ },
+ {
+  "api": "https://360zyzz.com/api.php/provide/vod",
+  "ok": true,
+  "len": 7014,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":3915,\"limit\":\"20\",\"total\":78288,\"lis"
+ },
+ {
+  "api": "https://49zy1.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://49zyw.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ETIMEDOUT"
+ },
+ {
+  "api": "https://4k.ysctv.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNREFUSED"
+ },
+ {
+  "api": "https://5.180189.com/api.php/provide/vod",
+  "ok": false,
+  "len": 32,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "{\"ok\":0,\"msg\":\"未知接口：\"}"
+ },
+ {
+  "api": "https://555dy3.com/api.php/app/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 9687
+ },
+ {
+  "api": "https://88.180189.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://91md.me/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://Naixxzy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://a.7dyu.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://aosikazy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://aosikazy.com/apiphp/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 138
+ },
+ {
+  "api": "https://api-a.example.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api-b.example.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.apibdzy.com//api.php/provide/vod",
+  "ok": true,
+  "len": 6350,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":2519,\"limit\":\"20\",\"total\":50362,\"lis"
+ },
+ {
+  "api": "http://lakberendezom.com/go/3115960",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://api.bwzyz.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://api.changzhang.tv/api.php/provide/vod",
+  "ok": true,
+  "len": 7086,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6341,\"limit\":\"20\",\"total\":126806,\"li"
+ },
+ {
+  "api": "https://api.ckzy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "EPROTO"
+ },
+ {
+  "api": "https://api.dyttzy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.fczy888.me/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.foxzyapi.com/api.php/provide/vod",
+  "ok": false,
+  "len": 506,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<html><head><title>Loading...</title></head><body><script type='text/javascript'"
+ },
+ {
+  "api": "https://api.iku.cool/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.jmzy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.kczy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.kdapi.info/api.php/provide/vod",
+  "ok": false,
+  "len": 1536,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!-- 912179882379 --> <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset="
+ },
+ {
+  "api": "https://api.kuaifan.tv/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.kudian70.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.ltzyapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.lzizy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://api.maoyanapi.top/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://api.niuniuzy.me/api.php/provide/vod",
+  "ok": true,
+  "len": 6749,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6394,\"limit\":\"20\",\"total\":127866,\"li"
+ },
+ {
+  "api": "https://api.okzy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://ww38.ryzy.com/api.php/provide/vod/",
+  "ok": false,
+  "err": "HTTP502",
+  "len": 552
+ },
+ {
+  "api": "https://api.sdzy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.sexnguon.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNREFUSED"
+ },
+ {
+  "api": "https://api.souavzy.vip/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://api.souavzyw.net/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.sszyapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.tiankongapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://api.tomcaiji.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.tpzy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.tyun77.cn/api.php/provide/parseDicturl",
+  "ok": false,
+  "len": 44,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "{\"code\":1003,\"msg\":\"参数错误\",\"data\":\"\"}"
+ },
+ {
+  "api": "https://api.ukuapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://api.ukuzy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.wujinapi.cc/api.php/provide/vod",
+  "ok": true,
+  "len": 6763,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6434,\"limit\":\"20\",\"total\":128666,\"li"
+ },
+ {
+  "api": "https://api.wujinapi.me/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://api.wuxianzy.net/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.wwzy.tv/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://api.xinlangapi.com/xinlangapi.php/provide//vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://api.xinlangapi.com/xinlangapi.php/provide//vod/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://api.xinlangapi.me/xinlangapi.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://api.xiuseapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.xlzy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "EAI_AGAIN"
+ },
+ {
+  "api": "https://api.yikanapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.yinwoapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.yjzy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.ykapi.net/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://ww38.ylzy.me/api.php/provide/vod/",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://api.ylzy1.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.yulecj.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://api.yzzy-api.com/inc/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://api.yzzy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://apilj.com/api.php/provide/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://apilsbzy1.com/api.php/provide/vod",
+  "ok": true,
+  "len": 4974,
+  "cnt": 10,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":23469,\"limit\":\"10\",\"total\":234686,\"l"
+ },
+ {
+  "api": "https://apittzy.com/api.php/provide/vod",
+  "ok": false,
+  "len": 6990,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!-- 350185263041 --> <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset="
+ },
+ {
+  "api": "https://apiyutu.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://app.bfzyapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://app.douli.cc/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://app.feiyu5.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://app.netflixmi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://app.netflixmi.com/ruifenglb_api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://app.okmedcos.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://app.omofun.net/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://app.shuhai99.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://appx.uy07.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://backup.example.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://beiyong.slapibf.com/api.php/provide/vod",
+  "ok": false,
+  "err": "EAI_AGAIN"
+ },
+ {
+  "api": "https://bfzy2.tv/api.php/provide/vod",
+  "ok": true,
+  "len": 14074,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":8914,\"limit\":20,\"total\":178263,\"list"
+ },
+ {
+  "api": "https://cai.gbxy.net.cn/api.php/provide/vod",
+  "ok": false,
+  "len": 227,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!DOCTYPE html> <html><head> <meta charset=\"utf-8\"> <meta http-equiv=\"refresh\" c"
+ },
+ {
+  "api": "https://caiji.523zyw.com/inc/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNREFUSED"
+ },
+ {
+  "api": "https://caiji.dbzy.tv/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://caiji.dbzy5.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://caiji.diyizy.net/api.php/provide/vod",
+  "ok": true,
+  "len": 5980,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":2784,\"limit\":\"20\",\"total\":55664,\"lis"
+ },
+ {
+  "api": "https://caiji.kczyapi.com/api.php/provide/vod",
+  "ok": false,
+  "len": 5152,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\""
+ },
+ {
+  "api": "https://caiji.kuaichezy.org/api.php/provide/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+  "ok": false,
+  "err": "EPROTO"
+ },
+ {
+  "api": "https://caiji.naichaapi.com/inc/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://caiji.putaozy.net/inc/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://caiji.qhzyapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://caiji.semaozy.net/inc/api.php/provide/vod",
+  "ok": true,
+  "len": 903,
+  "cnt": 0,
+  "kind": "XML",
+  "head": "<?xml version=\"1.0\" encoding=\"utf-8\"?><rss version=\"5.1\"><list page=\"1\" pagecoun"
+ },
+ {
+  "api": "https://caiji.semaozy.net/inc/apijson_vod.php/provide/vod",
+  "ok": true,
+  "len": 1574,
+  "cnt": 0,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"\\u6570\\u636e\\u5217\\u8868\",\"page\":1,\"pagecount\":0,\"limit\":20,\"to"
+ },
+ {
+  "api": "https://caiji.xgzyapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://caiji.yueai55.cc:2277/yuelove.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://cdk.centos.chat/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://cj.ffzyapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://cj.jusj.top/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://cj.rytvapi.com/api.php/provide/vod",
+  "ok": true,
+  "len": 6708,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":4677,\"limit\":20,\"total\":93535,\"list\""
+ },
+ {
+  "api": "https://cj.vodimg.top/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP526",
+  "len": 16
+ },
+ {
+  "api": "https://cj.zitv.cc/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://cjhwba.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://collect.wolongzy.cc/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://collect.wolongzyw.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://cs.hgyx.vip/api2/api.php/provide/vod",
+  "ok": false,
+  "err": "EAI_AGAIN"
+ },
+ {
+  "api": "https://cs.hgyx.vip/api2/provide/vod",
+  "ok": false,
+  "err": "EAI_AGAIN"
+ },
+ {
+  "api": "https://dadiapi.com/api.php/provide/vod",
+  "ok": true,
+  "len": 12481,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":14207,\"limit\":20,\"total\":284129,\"lis"
+ },
+ {
+  "api": "https://damozy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNREFUSED"
+ },
+ {
+  "api": "https://dbzy.tv/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://dd.jzcbed.xyz/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://ddmf.net/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://ddys.hwzczx.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://demo.if101.tv/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://dy.7772888.xyz/api.php/tvbox/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 548
+ },
+ {
+  "api": "https://example.com/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 577
+ },
+ {
+  "api": "https://ffzy1.tv/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://ffzy5.tv/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://fhapi9.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://foxzy.net/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://fy.51qwkanpian.xyz/feiyun/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://gayapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://gfzycj.hnmj.vip/api.php/provide/vod",
+  "ok": false,
+  "len": 0,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": ""
+ },
+ {
+  "api": "https://gqc4.top/api.php/provide/vod",
+  "ok": false,
+  "len": 6,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "closed"
+ },
+ {
+  "api": "https://gqcyy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 130
+ },
+ {
+  "api": "https://www.indianparidhan.com/",
+  "ok": false,
+  "err": "EPROTO"
+ },
+ {
+  "api": "https://haiwaikan.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://heimuer.tv/api.php/provide/vod",
+  "ok": false,
+  "len": 5140,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\""
+ },
+ {
+  "api": "https://hhjx.hhplayer.com/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 19
+ },
+ {
+  "api": "https://hhjx.hhplayer.com/api.php;post;url=+var/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 19
+ },
+ {
+  "api": "https://hlzy.my/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://hong.hgyx.vip/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://hongniuzy2.com/api.php/provide/vod",
+  "ok": true,
+  "len": 5955,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6094,\"limit\":20,\"total\":121879,\"list"
+ },
+ {
+  "api": "https://182.43.124.7",
+  "ok": false,
+  "len": 3123,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\"> <meta"
+ },
+ {
+  "api": "https://huawei8.live/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://huyazy.net/api.php/provide/vod",
+  "ok": true,
+  "len": 6519,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6070,\"limit\":\"20\",\"total\":121397,\"li"
+ },
+ {
+  "api": "https://ww38.hw8.live/api.php/provide/vod/",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://ikaola.tv/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 5659
+ },
+ {
+  "api": "http://lakberendezom.com/go/3115960",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://ikunzy.cc/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://ikunzy.net/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://ikunzyapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://ikzy1.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://iqiyizyapi.com/api.php/provide/vod",
+  "ok": true,
+  "len": 6399,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":3662,\"limit\":\"20\",\"total\":73238,\"lis"
+ },
+ {
+  "api": "https://iqyi.xiaohuangrentv.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://jializyzapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://jkzy1.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://2026-10-10.urldance.com/7d/",
+  "ok": false,
+  "len": 12395,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!DOCTYPE html> <html lang=\"x-default\"> <head> <meta charset=\"UTF-8\"> "
+ },
+ {
+  "api": "https://json.xingba222.com/api.php/provide/vod",
+  "ok": true,
+  "len": 13782,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6788,\"limit\":20,\"total\":135759,\"list"
+ },
+ {
+  "api": "https://2026-10-10.urldance.com/7d/",
+  "ok": false,
+  "len": 12395,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!DOCTYPE html> <html lang=\"x-default\"> <head> <meta charset=\"UTF-8\"> "
+ },
+ {
+  "api": "https://jszy.tv/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://jzyapi.com/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://kekezy1.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://kkzy.me/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://kuaichezy.vip/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://kuaikan-api.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://kuaiyun-api.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://kudian10.com/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 548
+ },
+ {
+  "api": "https://kudianzy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://lb.ybnxcx.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://lbapi9.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://www.baidu.com/forbiddenip/forbidden.html",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 225
+ },
+ {
+  "api": "https://len.tv/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://leshiapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://leshizyapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://lzizy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://lzizy5.com/api.php/provide/vod",
+  "ok": true,
+  "len": 16008,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":8547,\"limit\":20,\"total\":170932,\"list"
+ },
+ {
+  "api": "https://lzzyapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://m3u8.bdxzyapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://m3u8.feisuzyapi.com/api.php/provide/vod",
+  "ok": false,
+  "len": 6990,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!-- 233036053113 --> <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset="
+ },
+ {
+  "api": "https://m3u8.songshuzy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://2026-10-10.urldance.com/8d/",
+  "ok": false,
+  "len": 12397,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!DOCTYPE html> <html lang=\"x-default\"> <head> <meta charset=\"UTF-8\"> "
+ },
+ {
+  "api": "https://m3u8.xiangkanapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://madoucun.com//api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://malimali3.com/api.php/provide/vod",
+  "ok": false,
+  "len": 5152,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\""
+ },
+ {
+  "api": "https://mdzyapi.com/api.php/provide/vod",
+  "ok": true,
+  "len": 6449,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":4709,\"limit\":\"20\",\"total\":94180,\"lis"
+ },
+ {
+  "api": "https://mgzyz1.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://miguo.pro/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://mozhuazy.com/api.php/provide/vod",
+  "ok": false,
+  "len": 6989,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!-- 25284925925 --> <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\""
+ },
+ {
+  "api": "https://mtzy.me/api.php/provide/vod",
+  "ok": false,
+  "err": "EPROTO"
+ },
+ {
+  "api": "https://mujiziyuan.com/api.php/provide/vod",
+  "ok": true,
+  "len": 5763,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"class\":[{\"type_id\":1,\"type_name\":\"电影\",\"type_pid\":0},{\"type_id\":2,\"type_name\":\""
+ },
+ {
+  "api": "https://mujiziyuan00.com/api.php/provide/vod",
+  "ok": true,
+  "len": 5763,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"class\":[{\"type_id\":1,\"type_name\":\"电影\",\"type_pid\":0},{\"type_id\":2,\"type_name\":\""
+ },
+ {
+  "api": "https://mujiziyuan01.com/api.php/provide/vod",
+  "ok": true,
+  "len": 5763,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"class\":[{\"type_id\":1,\"type_name\":\"电影\",\"type_pid\":0},{\"type_id\":2,\"type_name\":\""
+ },
+ {
+  "api": "https://mujiziyuan07.com/api.php/provide/vod",
+  "ok": true,
+  "len": 5763,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"class\":[{\"type_id\":1,\"type_name\":\"电影\",\"type_pid\":0},{\"type_id\":2,\"type_name\":\""
+ },
+ {
+  "api": "https://muxnb.muxvip.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://myd666.tv/lvdou_api.php/v1.vod/provide/vod",
+  "ok": false,
+  "len": 27894,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<html> <head ><style>*{margin: 0; padding: 0;}</style><meta name=\"viewport\" con"
+ },
+ {
+  "api": "https://mzkj.maccms.cf/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://naixxzy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://netflixdog.club/api.php/provide/vod",
+  "ok": false,
+  "len": 5156,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\""
+ },
+ {
+  "api": "https://oknnews.com/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 42744
+ },
+ {
+  "api": "https://okzyw.cc/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://okzyw9.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://p2100.net/api.php/provide/vod",
+  "ok": false,
+  "len": 6,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "closed"
+ },
+ {
+  "api": "https://pg.fenwe078.cf/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://play.fuqizhishi.com/juhe/API.php/provide/vod",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 4550
+ },
+ {
+  "api": "https://play.fuqizhishi.com/maotv/API.php/provide/vod",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 4550
+ },
+ {
+  "api": "https://provider-static.plex.tv/a/epg/channels/logos/gracenote/a1a2cdc3d6f0714c586e9959732580c7.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 243
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 263
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 263
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/29af70d1-d3ba-4a16-bc4d-bd99e7e7def4/hallmark-movies-and-more_color.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 263
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/2e3bf0d9-3ca6-4f65-b1d4-f180ef725d96/NewsWorld_logo_dark_-_Angela_Chan.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 243
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/3acd803e-a5e3-430c-a34e-508123d2bd95/TheConners_1500x1000_Logo_Dark.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 263
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/3ed082aa-5659-4fd0-8775-22613a65f924/HerSphere_1500x1000_Logo_Dark.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 263
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/5d4ac35c-dd3f-4f56-a272-41ebfe3477a9/american_crime_channel_dark_logo_-_Kam_JeyRDXV2.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 243
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/5d4f68c3-82af-45e7-b2c4-39aff69f3ce0/TNAWrestling_Plex_LogoforDarkBG_1500x1000_-_Alex_TushinghamRDX.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 243
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/6f31f52b-2b65-49eb-91e5-52e07edd1927/DesignatedSurvivor_Plex_1500x1000_Logo_Dark.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 263
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/712dae9e-9111-4bbc-8ea4-242e891ab5b3/snl-vault-fclogo-72-dpi-1500-x-1000-3-2-channel-logo-dark-plex-1.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 263
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/7685b801-1ef6-4098-947a-4ccada912e33/Electric_Now_Logo_For_Dark_Background_EN.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 263
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/773232e1-5c36-490b-922e-e5be8ec12eb2/celebrityd5796a3e14bf45513f7b3071b90d030.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 263
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/96dd0531-b500-4bd4-93ca-763cbf46defe/1500x1000_PFL_SHIELD_DARK_BG_-_Allie_Dinsmore.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 263
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 243
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/bcfb9977-809f-49ae-acc7-430f2c6ffb26/50CentAction_Logo_1500x1000_DarkBG_-_Chris_Connors.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 263
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/c6bfca5e-58fe-4ed4-a87d-5e2ccde7f085/Logo_Art_-_Popular_Science_Dark_Backgrounds.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 263
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/d64983e2-55b1-410b-9599-98a28f7b94ba/Logo_ElMueble_1500x1000_AllWhite_-_Belen_Bruno.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 243
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/dbbb9bca-0b08-43b5-a0e7-715df9a6dbfd/_ChannelLogo_1500x1000.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 243
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/dd4e5871-4347-49e3-9ea1-a8770ea9c518/RACER_Intl_logo_1500x1000.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 263
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 263
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/f162df8b-6532-43fe-9202-83a658090651/OuterSphere_1500x1000_Logo_Dark_-_Chris_Connors__1_.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 263
+ },
+ {
+  "api": "https://provider-static.plex.tv/epg/cms/production/f351d697-1e1f-4e7d-86c7-5995698e593f/CNN_Originals_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 243
+ },
+ {
+  "api": "https://pz.v88.qzz.io",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://lakberendezom.com/go/3115960",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://qpcj.69mini.com/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 548
+ },
+ {
+  "api": "https://sewozyapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://shayuapi.com/api.php/Seacms/vod/at/xml/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://shayuapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://siwazyw.cc/api.php/provide/vod",
+  "ok": false,
+  "len": 5144,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\""
+ },
+ {
+  "api": "https://sk100.tv/api.php/app/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://sk100.tv/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "http://64.90.0.215:15151/api.php/provide/vod/",
+  "ok": false,
+  "len": 43,
+  "cnt": 0,
+  "kind": "JSON",
+  "head": "{\"list\":[],\"code\":400,\"msg\":\"参数错误\"}"
+ },
+ {
+  "api": "https://suboziyuan.net/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://sugengzy.cn/api.php/provide/vod",
+  "ok": false,
+  "len": 580,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": " <script> (function(){ var bp = document.createElement('script'); var cu"
+ },
+ {
+  "api": "https://suonizy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://suonizy.net/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://szyyds.cn/api.php/provide/vod",
+  "ok": false,
+  "len": 3765481,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "����\u0000\u0010JFIF\u0000\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000��\u0000\u000eAdobe\u0000d\u0000\u0000\u0000\u0000\u0001�� XICC_PROFILE\u0000\u0001\u0001\u0000\u0000 HLino\u0002\u0010\u0000\u0000mntrRGB XYZ \u0007�"
+ },
+ {
+  "api": "https://tuapi.eees.cc/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://tv.jindcloud.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://tv2.hykjtv.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNREFUSED"
+ },
+ {
+  "api": "https://tvbox-hub.netlify.app/api.php/provide/vod",
+  "ok": false,
+  "len": 86,
+  "cnt": 0,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":1,\"limit\":\"0\",\"total\":0,\"list\":[]}"
+ },
+ {
+  "api": "https://ty.tyyszy5.com/api.php/provide/vod",
+  "ok": true,
+  "len": 5967,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":3944,\"limit\":\"20\",\"total\":78874,\"lis"
+ },
+ {
+  "api": "https://tyue.cc.cd",
+  "ok": false,
+  "len": 1331,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!DOCTYPE html> <html lang=\"zh-CN\"><head><meta charset=\"utf-8\"><title>TVBox Mesh"
+ },
+ {
+  "api": "https://tyyszy5.com/api.php/provide/vod",
+  "ok": false,
+  "err": "EPROTO"
+ },
+ {
+  "api": "https://v.lvdi.vip/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://lakberendezom.com/go/3115960",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://video.muxvip.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://video.xuanqi.pro/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 976
+ },
+ {
+  "api": "https://video.yingworld.vip/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://vipdytv.com/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 58296
+ },
+ {
+  "api": "https://vnzyz.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://vod.nqcode.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://vs.okcdn100.top/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 1036
+ },
+ {
+  "api": "https://vvdy.org/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://wabc.ml/mao/1.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://wabc.ml/mao/2.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://wolongzyw.com/api.php/provide/vod",
+  "ok": false,
+  "len": 6988,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!-- 6129859504 --> <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"u"
+ },
+ {
+  "api": "http://cdn-hsyq-static.shanhutech.cn/bizhi/staticwp/202501/b08a567cd818c197baa93989dda108b9--3144400250.jpg",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 442
+ },
+ {
+  "api": "https://wujinzy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://wuzy9.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.200121.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.2zdyy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.30dian.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://www.360zy.com/api.php/provide/vod",
+  "ok": true,
+  "len": 7014,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":3920,\"limit\":\"20\",\"total\":78390,\"lis"
+ },
+ {
+  "api": "https://www.39kan.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://forsale.dynadot.com/3ri.net",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 5306
+ },
+ {
+  "api": "https://www.42.la/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 564
+ },
+ {
+  "api": "https://www.77hanju.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://www.888dav.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://2026-10-10.urldance.com/8d/",
+  "ok": false,
+  "len": 12397,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!DOCTYPE html> <html lang=\"x-default\"> <head> <meta charset=\"UTF-8\"> "
+ },
+ {
+  "api": "https://www.aacc.tv/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.acfuns.net/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 548
+ },
+ {
+  "api": "https://www.aitee.cc/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://lakberendezom.com/go/3115960",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://www.cccvvv.top/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.cjzy.xyz:8888/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://www.ckzy.me/api.php/provide/vod",
+  "ok": true,
+  "len": 4835,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":395,\"limit\":\"20\",\"total\":7887,\"list\""
+ },
+ {
+  "api": "https://www.ckzy1.com/api.php/provide/vod",
+  "ok": true,
+  "len": 4835,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":395,\"limit\":\"20\",\"total\":7887,\"list\""
+ },
+ {
+  "api": "https://www.cmpzy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.cttv.vip/tp-api/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 548
+ },
+ {
+  "api": "https://www.d8bi.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 3
+ },
+ {
+  "api": "https://www.ddzyz1.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.dpp8.xyz/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.fantuan.tv/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.feisuzy.com/api.php/provide/vod",
+  "ok": false,
+  "len": 6990,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!-- 761618883880 --> <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset="
+ },
+ {
+  "api": "https://www.feisuzyapi.com/api.php/provide/vod",
+  "ok": false,
+  "len": 6990,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!-- 616897528352 --> <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset="
+ },
+ {
+  "api": "https://www.ff9.top/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNREFUSED"
+ },
+ {
+  "api": "https://www.foxhtv.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.haohuaziyuan.com/api.php/provide/vod",
+  "ok": true,
+  "len": 6752,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6079,\"limit\":\"20\",\"total\":121561,\"li"
+ },
+ {
+  "api": "https://www.haohuazy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://www.hlzy.my/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://www.inmi.app/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 8776
+ },
+ {
+  "api": "https://www.iqiyizyapi.com/api.php/provide/vod",
+  "ok": true,
+  "len": 6399,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":3662,\"limit\":\"20\",\"total\":73238,\"lis"
+ },
+ {
+  "api": "https://www.jiajia.pub/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.jingpinx.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOENT"
+ },
+ {
+  "api": "https://www.jipo.tv/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.jisuzy.com/api.php/provide/vod",
+  "ok": true,
+  "len": 6782,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6041,\"limit\":\"20\",\"total\":120804,\"li"
+ },
+ {
+  "api": "https://www.jszy666.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://www.kuaibozy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://www.kuin.one/api.php/app/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.kuin.one/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.libhd.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://etumaw.com/fk",
+  "ok": false,
+  "len": 17,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!-- inv_dis --> "
+ },
+ {
+  "api": "https://www.mdzyapi.com/api.php/provide/vod",
+  "ok": true,
+  "len": 6449,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":4709,\"limit\":\"20\",\"total\":94180,\"lis"
+ },
+ {
+  "api": "https://www.mjlnl.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.moduzy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "EPROTO"
+ },
+ {
+  "api": "https://www.niuniuzy8.com/api.php/provide/vod",
+  "ok": true,
+  "len": 6749,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6394,\"limit\":\"20\",\"total\":127866,\"li"
+ },
+ {
+  "api": "https://www.nntv.in/api.php/provide/vod",
+  "ok": false,
+  "len": 6,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "closed"
+ },
+ {
+  "api": "https://www.nntv.in/api.php/v1.vod/provide/vod",
+  "ok": false,
+  "err": "HTTP500",
+  "len": 8310
+ },
+ {
+  "api": "https://www.okcj.site/api/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.pangmaotv.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://www.pgcms10.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.pipamovie.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.prinevillesda.org/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://www.psinu.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.qgvod.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.qiqidys.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://www.qiqiguai.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.qlys.cc/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 548
+ },
+ {
+  "api": "https://www.qmjzys.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.rrvipw.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://www.siguyy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://www.siguyy.net/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.siwazyw.cc/api.php/provide/vod",
+  "ok": false,
+  "len": 5148,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\""
+ },
+ {
+  "api": "https://www.suboziyuan.com/api.php/provide/vod",
+  "ok": true,
+  "len": 6570,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6120,\"limit\":\"20\",\"total\":122393,\"li"
+ },
+ {
+  "api": "https://www.suboziyuan.net/api.php/provide/vod",
+  "ok": true,
+  "len": 6570,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6120,\"limit\":\"20\",\"total\":122393,\"li"
+ },
+ {
+  "api": "https://www.ttky8.com/api.php/provide/vod",
+  "ok": false,
+  "err": "EAI_AGAIN"
+ },
+ {
+  "api": "https://www.tvkuys.xyz/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 10
+ },
+ {
+  "api": "https://www.vp1127.com/api.php/provide/vod",
+  "ok": false,
+  "len": 504,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<html><head><title>Loading...</title></head><body><script type='text/javascript'"
+ },
+ {
+  "api": "https://www.wxtv.net/api.php/provide/vod",
+  "ok": false,
+  "len": 1761,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<html><head><title>wxtv.net</title><link rel=\"icon\" href=\"data:;base64,iVBORw0KG"
+ },
+ {
+  "api": "https://www.xhzy01.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.xiangjiaozyw.com/api.php/provide/vod",
+  "ok": false,
+  "len": 6990,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!-- 124488891176 --> <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset="
+ },
+ {
+  "api": "https://www.xxibaozyw.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://www.xy1080.net/api.php/provide/vod",
+  "ok": false,
+  "len": 5148,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\""
+ },
+ {
+  "api": "https://www.ylzy1.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.ysxq.cc/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP520",
+  "len": 16
+ },
+ {
+  "api": "https://www.zhanlangbu.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNREFUSED"
+ },
+ {
+  "api": "https://www.hugedomains.com/domain_profile.cfm",
+  "ok": false,
+  "err": "HTTP403",
+  "len": 5835
+ },
+ {
+  "api": "https://www.zycaiji.net:7788/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://wwzy.tv/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://xc.xixi2yy.xyz/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://xingba111.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://xingba222.com/api.php/provide/vod",
+  "ok": true,
+  "len": 13782,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6788,\"limit\":20,\"total\":135759,\"list"
+ },
+ {
+  "api": "https://xinliang.serv00.net/api.php/tvbox/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 2645
+ },
+ {
+  "api": "https://xjzyapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://xkanzy10.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://xn--0lqf28wu83a2uw595b.v.nxog.top/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 1670
+ },
+ {
+  "api": "https://xn--3lq960d.v.nxog.top/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 1670
+ },
+ {
+  "api": "https://xn--gppg-rp5imh.v.nxog.top/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 1670
+ },
+ {
+  "api": "https://xn--nvvn-rp5imh.v.nxog.top/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 1670
+ },
+ {
+  "api": "https://xn--occo-rp5imh.v.nxog.top/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 1670
+ },
+ {
+  "api": "https://xn--teet-rp5imh.v.nxog.top/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 1670
+ },
+ {
+  "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://xxavs.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://xy.183933.xyz/php/acfun.php/provide/vod",
+  "ok": false,
+  "len": 140,
+  "cnt": 0,
+  "kind": "JSON",
+  "head": "{ \"class\": [ { \"type_id\": \"https:\\/\\/www.acfun.cn\\/bangu"
+ },
+ {
+  "api": "https://xyezy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://xzcjz.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://xzybb1.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://yanetflix.me/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://yayayaaapp.ynf.icu/api.php/app/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://yayayaaapp.ynf.icu/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://yayazy2.com/api.php/provide/vod",
+  "ok": true,
+  "len": 6750,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6293,\"limit\":\"20\",\"total\":125859,\"li"
+ },
+ {
+  "api": "https://yayazy6.com/api.php/provide/vod",
+  "ok": true,
+  "len": 6750,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"数据列表\",\"page\":1,\"pagecount\":6293,\"limit\":\"20\",\"total\":125859,\"li"
+ },
+ {
+  "api": "https://yk.shaozeyy.com/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 552
+ },
+ {
+  "api": "https://youku.xm08.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 548
+ },
+ {
+  "api": "https://ys.cxkjg.cn/api/provide/vod",
+  "ok": false,
+  "err": "HTTP512",
+  "len": 2965
+ },
+ {
+  "api": "https://ys.md214.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://ys.zf520.cn/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://yue52.xyz/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://zhouyu86-bh1.pages.dev/api.php/provide/vod",
+  "ok": false,
+  "len": 251,
+  "cnt": 0,
+  "kind": "JSON",
+  "head": "{\"class\":[{\"type_id\":\"1\",\"type_name\":\"电影片\"},{\"type_id\":\"2\",\"type_name\":\"连续剧\"},{\""
+ },
+ {
+  "api": "https://ziyuan.juhesys.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://www.zjuba4.com/api.php/provide/vod/",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://182.43.124.7",
+  "ok": false,
+  "len": 3123,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"UTF-8\"> <meta"
+ },
+ {
+  "api": "https://zuidazy.co/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "https://zuidazy.me/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "http://click-v4.plarclck.com/click",
+  "ok": false,
+  "len": 0,
+  "cnt": 0,
+  "kind": "NONE",
+  "head": ""
+ },
+ {
+  "api": "https://zy.jinchancaiji.com/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "https://zy.xmm.hk/api.php/provide/vod",
+  "ok": false,
+  "err": "ENOTFOUND"
+ },
+ {
+  "api": "http://101.34.7.151:600/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://106.52.241.21:83/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://106.52.244.241/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNREFUSED"
+ },
+ {
+  "api": "http://106.53.99.30/tv/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://110.42.66.100:12678/api.php/provide/vod",
+  "ok": true,
+  "len": 5401,
+  "cnt": 20,
+  "kind": "JSON",
+  "head": "{\"code\":1,\"msg\":\"\\u6570\\u636e\\u5217\\u8868\",\"page\":1,\"pagecount\":1522,\"limit\":\"20"
+ },
+ {
+  "api": "http://111.230.51.151:2323/api.php/app/provide/vod",
+  "ok": false,
+  "err": "ECONNREFUSED"
+ },
+ {
+  "api": "http://111.230.51.151:2323/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNREFUSED"
+ },
+ {
+  "api": "http://119.29.1.173/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://121.205.88.71:218/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://122.228.84.103:5821/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://122.228.84.103:5822/api.php/app/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://122.228.84.103:5822/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://122.228.84.103:6117/api.php/app/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://122.228.84.103:6117/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://124.222.83.15:88/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://125.62.68.228/inc/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://141.147.146.105/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://154.12.90.7:86/api.php/app/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://175.178.7.35:2020/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://216.98.10.85/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNREFUSED"
+ },
+ {
+  "api": "http://38.12.25.109:158/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://39.105.18.5:5565/api.php/app/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 37000
+ },
+ {
+  "api": "http://42.51.37.161:2346/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://43.135.75.180:9999/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://43.136.176.188:92/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://43.248.100.147:9892/api.php/app/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://43.248.100.147:9892/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://45.125.46.41:4433/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNREFUSED"
+ },
+ {
+  "api": "http://47.102.85.40/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP503",
+  "len": 401
+ },
+ {
+  "api": "http://47.113.126.237:1234/api.php/provide/vod",
+  "ok": false,
+  "err": "HTTP404",
+  "len": 7411
+ },
+ {
+  "api": "http://47.97.68.224/api.php/provide/vod",
+  "ok": false,
+  "err": "ECONNREFUSED"
+ },
+ {
+  "api": "http://49.235.107.145:81/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://8.134.205.252:39466/pz/co4k.php/api.php/provide/vod",
+  "ok": true,
+  "len": 511,
+  "cnt": 0,
+  "kind": "JSON",
+  "head": "{\"class\":[{\"type_id\":\"1\",\"type_name\":\"电视剧\"},{\"type_id\":\"2\",\"type_name\":\"电影\"},{\"t"
+ },
+ {
+  "api": "http://8.138.7.223/add.mp4",
+  "ok": false,
+  "err": "ECONNRESET"
+ },
+ {
+  "api": "http://82.156.186.35:5678/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "http://82.156.40.118:1234/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ },
+ {
+  "api": "https://106.12.153.187/api.php/provide/vod",
+  "ok": false,
+  "err": "TIMEOUT"
+ }
+]
