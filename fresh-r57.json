@@ -1,0 +1,72 @@
+[
+ {
+  "domain": "360zy10.com",
+  "api": "http://360zy10.com/api.php/provide/vod/at/json/",
+  "fmt": "json",
+  "bytes": 6123,
+  "vid": "113237"
+ },
+ {
+  "domain": "jyzy1.com",
+  "api": "http://jyzy1.com/api.php/provide/vod/",
+  "fmt": "json",
+  "bytes": 6372,
+  "vid": "163569"
+ },
+ {
+  "domain": "jyzy3.com",
+  "api": "http://jyzy3.com/api.php/provide/vod/",
+  "fmt": "json",
+  "bytes": 6372,
+  "vid": "163569"
+ },
+ {
+  "domain": "jyzy2.com",
+  "api": "http://jyzy2.com/api.php/provide/vod/",
+  "fmt": "json",
+  "bytes": 6372,
+  "vid": "163569"
+ },
+ {
+  "domain": "dyttzyw.com",
+  "api": "http://dyttzyw.com/api.php/provide/vod/",
+  "fmt": "json",
+  "bytes": 5527,
+  "vid": "86316"
+ },
+ {
+  "domain": "hlzyapi.vip",
+  "api": "http://hlzyapi.vip/api.php/provide/vod/",
+  "fmt": "json",
+  "bytes": 10236,
+  "vid": "98299"
+ },
+ {
+  "domain": "iqiyizy.com",
+  "api": "http://iqiyizy.com/api.php/provide/vod/",
+  "fmt": "json",
+  "bytes": 5639,
+  "vid": "89933"
+ },
+ {
+  "domain": "lunli8.tv",
+  "api": "http://lunli8.tv/api.php/provide/vod/",
+  "fmt": "json",
+  "bytes": 32310,
+  "vid": "33281"
+ },
+ {
+  "domain": "jipinvip.com",
+  "api": "http://jipinvip.com/api.php/provide/vod/",
+  "fmt": "json",
+  "bytes": 8494,
+  "vid": "78740"
+ },
+ {
+  "domain": "huyaziyuan.net",
+  "api": "http://huyaziyuan.net/api.php/provide/vod/",
+  "fmt": "json",
+  "bytes": 5793,
+  "vid": "161724"
+ }
+]

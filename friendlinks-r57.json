@@ -1,0 +1,1142 @@
+{
+ "homeOk": 159,
+ "homeFail": 67,
+ "total": 226,
+ "cands": [
+  {
+   "domain": "niuniuzs.vip",
+   "count": 25,
+   "from": [
+    "01 其他资源站｜无尽资源·cc",
+    "01 其他资源站｜wsyzy资源",
+    "01 其他资源站｜OK资源网",
+    "01 其他资源站｜索尼资源",
+    "05 牛牛系列｜牛牛资源1",
+    "05 牛牛系列｜牛牛资源4",
+    "05 牛牛系列｜牛牛资源9·com",
+    "05 牛牛系列｜牛牛资源2·com",
+    "05 牛牛系列｜牛牛资源5",
+    "05 牛牛系列｜牛牛资源8",
+    "05 牛牛系列｜牛牛资源7·com",
+    "13 鸭鸭系列｜鸭鸭资源1",
+    "13 鸭鸭系列｜鸭鸭资源8·com",
+    "12 闪电系列｜闪电资源·shandianzy",
+    "23 最大资源｜zuida资源"
+   ],
+   "samples": [
+    "https://qp.niuniuzs.vip",
+    "https://qp.niuniuzs.vip/?play=snm3u8",
+    "https://qp.niuniuzs.vip/?play=zuidam3u8"
+   ]
+  },
+  {
+   "domain": "360bfqjxcfh.com",
+   "count": 24,
+   "from": [
+    "03 360系列｜360资源1",
+    "03 360系列｜【Inliang】360资源",
+    "03 360系列｜360资源4·com",
+    "03 360系列｜360资源3",
+    "03 360系列｜360资源6·com",
+    "03 360系列｜【Inliang】🍀｜360｜采集 ·需代理",
+    "03 360系列｜360·360zy3",
+    "03 360系列｜360资源8·com ·需代理"
+   ],
+   "samples": [
+    "https://360bfqjxcfh.com/player/?url="
+   ]
+  },
+  {
+   "domain": "maowushi.com",
+   "count": 20,
+   "from": [
+    "03 360系列｜【LunaTV2】🎬360 资源",
+    "03 360系列｜360资源1",
+    "03 360系列｜【Inliang】360资源",
+    "03 360系列｜360资源4·com",
+    "03 360系列｜360zyzz资源新",
+    "03 360系列｜360资源3",
+    "03 360系列｜360资源6·com",
+    "03 360系列｜【Inliang】🍀｜360｜采集 ·需代理",
+    "03 360系列｜360·360zy3",
+    "03 360系列｜360资源8·com ·需代理"
+   ],
+   "samples": [
+    "https://vod1.maowushi.com",
+    "https://vod2.maowushi.com"
+   ]
+  },
+  {
+   "domain": "jinyingzy.net",
+   "count": 18,
+   "from": [
+    "09 金鹰鲸鱼｜【牛虎】金鹰资源(切)",
+    "09 金鹰鲸鱼｜【LunaTV2】🎬金鹰点播",
+    "09 金鹰鲸鱼｜【资源站】金鹰资源站",
+    "09 金鹰鲸鱼｜金鹰云播·jinyingm3u8",
+    "09 金鹰鲸鱼｜【Inliang】金鹰资源",
+    "09 金鹰鲸鱼｜鲸鱼资源",
+    "09 金鹰鲸鱼｜金鹰资源 ·需代理",
+    "24 成人专区｜金鹰资源·裸域tv",
+    "46新源｜金鹰资源"
+   ],
+   "samples": [
+    "https://jinyingzy.net"
+   ]
+  },
+  {
+   "domain": "guangsuzy.com",
+   "count": 12,
+   "from": [
+    "19 光速系列｜【资源站2】光速资源站",
+    "19 光速系列｜光速资源",
+    "19 光速系列｜【Inliang】❤光速资源",
+    "46新源｜光速资源"
+   ],
+   "samples": [
+    "https://www.guangsuzy.com/help",
+    "https://guangsuzy.com"
+   ]
+  },
+  {
+   "domain": "ffzyplay.com",
+   "count": 11,
+   "from": [
+    "04 非凡系列｜【Inliang】非凡2",
+    "04 非凡系列｜【Inliang】影视 • 非凡[直连]",
+    "04 非凡系列｜补源·ffzy3.tv",
+    "04 非凡系列｜非凡资源4",
+    "04 非凡系列｜非凡资源·json备路",
+    "04 非凡系列｜非凡┃采集",
+    "04 非凡系列｜非凡资源2",
+    "04 非凡系列｜ffzy资源",
+    "04 非凡系列｜非凡资源",
+    "04 非凡系列｜🅱️非凡影集",
+    "04 非凡系列｜FFZY·裸域"
+   ],
+   "samples": [
+    "https://svip.ffzyplay.com/?url="
+   ]
+  },
+  {
+   "domain": "reurl.cc",
+   "count": 10,
+   "from": [
+    "01 其他资源站｜好华资源2",
+    "01 其他资源站｜好华资源",
+    "22 豪华资源｜【allvin】豪华资源",
+    "22 豪华资源｜豪华资源·m3u8备路",
+    "22 豪华资源｜【LunaTV2】🎬豪华资源"
+   ],
+   "samples": [
+    "https://reurl.cc/2Lb3lX"
+   ]
+  },
+  {
+   "domain": "360zy.vip",
+   "count": 10,
+   "from": [
+    "03 360系列｜【LunaTV2】🎬360 资源",
+    "03 360系列｜360资源1",
+    "03 360系列｜【Inliang】360资源",
+    "03 360系列｜360资源4·com",
+    "03 360系列｜360zyzz资源新",
+    "03 360系列｜360资源3",
+    "03 360系列｜360资源6·com",
+    "03 360系列｜【Inliang】🍀｜360｜采集 ·需代理",
+    "03 360系列｜360·360zy3",
+    "03 360系列｜360资源8·com ·需代理"
+   ],
+   "samples": [
+    "https://360zy.vip"
+   ]
+  },
+  {
+   "domain": "360zy.top",
+   "count": 10,
+   "from": [
+    "03 360系列｜【LunaTV2】🎬360 资源",
+    "03 360系列｜360资源1",
+    "03 360系列｜【Inliang】360资源",
+    "03 360系列｜360资源4·com",
+    "03 360系列｜360zyzz资源新",
+    "03 360系列｜360资源3",
+    "03 360系列｜360资源6·com",
+    "03 360系列｜【Inliang】🍀｜360｜采集 ·需代理",
+    "03 360系列｜360·360zy3",
+    "03 360系列｜360资源8·com ·需代理"
+   ],
+   "samples": [
+    "https://360zy.top"
+   ]
+  },
+  {
+   "domain": "360zy7.com",
+   "count": 10,
+   "from": [
+    "03 360系列｜【LunaTV2】🎬360 资源",
+    "03 360系列｜360资源1",
+    "03 360系列｜【Inliang】360资源",
+    "03 360系列｜360资源4·com",
+    "03 360系列｜360zyzz资源新",
+    "03 360系列｜360资源3",
+    "03 360系列｜360资源6·com",
+    "03 360系列｜【Inliang】🍀｜360｜采集 ·需代理",
+    "03 360系列｜360·360zy3",
+    "03 360系列｜360资源8·com ·需代理"
+   ],
+   "samples": [
+    "https://360zy7.com"
+   ]
+  },
+  {
+   "domain": "360zy10.com",
+   "count": 10,
+   "from": [
+    "03 360系列｜【LunaTV2】🎬360 资源",
+    "03 360系列｜360资源1",
+    "03 360系列｜【Inliang】360资源",
+    "03 360系列｜360资源4·com",
+    "03 360系列｜360zyzz资源新",
+    "03 360系列｜360资源3",
+    "03 360系列｜360资源6·com",
+    "03 360系列｜【Inliang】🍀｜360｜采集 ·需代理",
+    "03 360系列｜360·360zy3",
+    "03 360系列｜360资源8·com ·需代理"
+   ],
+   "samples": [
+    "https://360zy10.com"
+   ]
+  },
+  {
+   "domain": "360aikan.com",
+   "count": 10,
+   "from": [
+    "03 360系列｜【LunaTV2】🎬360 资源",
+    "03 360系列｜360资源1",
+    "03 360系列｜【Inliang】360资源",
+    "03 360系列｜360资源4·com",
+    "03 360系列｜360zyzz资源新",
+    "03 360系列｜360资源3",
+    "03 360系列｜360资源6·com",
+    "03 360系列｜【Inliang】🍀｜360｜采集 ·需代理",
+    "03 360系列｜360·360zy3",
+    "03 360系列｜360资源8·com ·需代理"
+   ],
+   "samples": [
+    "https://www.360aikan.com/"
+   ]
+  },
+  {
+   "domain": "zyjiexi.com",
+   "count": 10,
+   "from": [
+    "03 360系列｜【LunaTV2】🎬360 资源",
+    "03 360系列｜360资源1",
+    "03 360系列｜【Inliang】360资源",
+    "03 360系列｜360资源4·com",
+    "03 360系列｜360zyzz资源新",
+    "03 360系列｜360资源3",
+    "03 360系列｜360资源6·com",
+    "03 360系列｜【Inliang】🍀｜360｜采集 ·需代理",
+    "03 360系列｜360·360zy3",
+    "03 360系列｜360资源8·com ·需代理"
+   ],
+   "samples": [
+    "https://zyjiexi.com/player/?url="
+   ]
+  },
+  {
+   "domain": "naixxzy.com",
+   "count": 9,
+   "from": [
+    "01 其他资源站｜墨斗资源",
+    "03 360系列｜360资源1",
+    "03 360系列｜【Inliang】360资源",
+    "03 360系列｜360资源4·com",
+    "03 360系列｜360资源3",
+    "03 360系列｜360资源6·com",
+    "03 360系列｜【Inliang】🍀｜360｜采集 ·需代理",
+    "03 360系列｜360·360zy3",
+    "03 360系列｜360资源8·com ·需代理"
+   ],
+   "samples": [
+    "https://naixxzy.com"
+   ]
+  },
+  {
+   "domain": "jyzy1.com",
+   "count": 9,
+   "from": [
+    "09 金鹰鲸鱼｜【牛虎】金鹰资源(切)",
+    "09 金鹰鲸鱼｜【LunaTV2】🎬金鹰点播",
+    "09 金鹰鲸鱼｜【资源站】金鹰资源站",
+    "09 金鹰鲸鱼｜金鹰云播·jinyingm3u8",
+    "09 金鹰鲸鱼｜【Inliang】金鹰资源",
+    "09 金鹰鲸鱼｜鲸鱼资源",
+    "09 金鹰鲸鱼｜金鹰资源 ·需代理",
+    "24 成人专区｜金鹰资源·裸域tv",
+    "46新源｜金鹰资源"
+   ],
+   "samples": [
+    "https://jyzy1.com"
+   ]
+  },
+  {
+   "domain": "jyzy2.com",
+   "count": 9,
+   "from": [
+    "09 金鹰鲸鱼｜【牛虎】金鹰资源(切)",
+    "09 金鹰鲸鱼｜【LunaTV2】🎬金鹰点播",
+    "09 金鹰鲸鱼｜【资源站】金鹰资源站",
+    "09 金鹰鲸鱼｜金鹰云播·jinyingm3u8",
+    "09 金鹰鲸鱼｜【Inliang】金鹰资源",
+    "09 金鹰鲸鱼｜鲸鱼资源",
+    "09 金鹰鲸鱼｜金鹰资源 ·需代理",
+    "24 成人专区｜金鹰资源·裸域tv",
+    "46新源｜金鹰资源"
+   ],
+   "samples": [
+    "https://jyzy2.com"
+   ]
+  },
+  {
+   "domain": "jyzy3.com",
+   "count": 9,
+   "from": [
+    "09 金鹰鲸鱼｜【牛虎】金鹰资源(切)",
+    "09 金鹰鲸鱼｜【LunaTV2】🎬金鹰点播",
+    "09 金鹰鲸鱼｜【资源站】金鹰资源站",
+    "09 金鹰鲸鱼｜金鹰云播·jinyingm3u8",
+    "09 金鹰鲸鱼｜【Inliang】金鹰资源",
+    "09 金鹰鲸鱼｜鲸鱼资源",
+    "09 金鹰鲸鱼｜金鹰资源 ·需代理",
+    "24 成人专区｜金鹰资源·裸域tv",
+    "46新源｜金鹰资源"
+   ],
+   "samples": [
+    "https://jyzy3.com"
+   ]
+  },
+  {
+   "domain": "jinying.com",
+   "count": 9,
+   "from": [
+    "09 金鹰鲸鱼｜【牛虎】金鹰资源(切)",
+    "09 金鹰鲸鱼｜【LunaTV2】🎬金鹰点播",
+    "09 金鹰鲸鱼｜【资源站】金鹰资源站",
+    "09 金鹰鲸鱼｜金鹰云播·jinyingm3u8",
+    "09 金鹰鲸鱼｜【Inliang】金鹰资源",
+    "09 金鹰鲸鱼｜鲸鱼资源",
+    "09 金鹰鲸鱼｜金鹰资源 ·需代理",
+    "24 成人专区｜金鹰资源·裸域tv",
+    "46新源｜金鹰资源"
+   ],
+   "samples": [
+    "http://www.jinying.com"
+   ]
+  },
+  {
+   "domain": "quark.cn",
+   "count": 8,
+   "from": [
+    "01 其他资源站｜影视 • 星光4K[直连]"
+   ],
+   "samples": [
+    "https://pan.quark.cn/s/a38f79daade5",
+    "https://pan.quark.cn/s/511d76d0d75b",
+    "https://pan.quark.cn/s/57e98f1ffff3"
+   ]
+  },
+  {
+   "domain": "lziplayer.com",
+   "count": 8,
+   "from": [
+    "01 其他资源站｜IP资源23.224.101.30",
+    "07 量子系列｜量子资源3·com",
+    "07 量子系列｜量子资源2",
+    "07 量子系列｜量子资源5·com",
+    "07 量子系列｜量子资源8",
+    "07 量子系列｜量子资源TV",
+    "07 量子系列｜量子资源4·com"
+   ],
+   "samples": [
+    "https://lziplayer.com/?url=https://vip.lz-cdn14.com/20220827/9100_31da5344/index.m3u8"
+   ]
+  },
+  {
+   "domain": "360cjfl.com",
+   "count": 8,
+   "from": [
+    "03 360系列｜360资源1",
+    "03 360系列｜【Inliang】360资源",
+    "03 360系列｜360资源4·com",
+    "03 360系列｜360资源3",
+    "03 360系列｜360资源6·com",
+    "03 360系列｜【Inliang】🍀｜360｜采集 ·需代理",
+    "03 360系列｜360·360zy3",
+    "03 360系列｜360资源8·com ·需代理"
+   ],
+   "samples": [
+    "https://360cjfl.com/"
+   ]
+  },
+  {
+   "domain": "jisuzyjx.com",
+   "count": 8,
+   "from": [
+    "06 急速极速｜极速影视333·jszy333.com",
+    "06 急速极速｜极速资源",
+    "06 急速极速｜jszy333资源",
+    "06 急速极速｜极速资源TV",
+    "06 急速极速｜极速资源666",
+    "06 急速极速｜急速资源1·com",
+    "06 急速极速｜jisuzy资源",
+    "06 急速极速｜急速资源 ·需代理"
+   ],
+   "samples": [
+    "https://jisuzyjx.com/play/?url="
+   ]
+  },
+  {
+   "domain": "jisuzyjiexi.com",
+   "count": 8,
+   "from": [
+    "06 急速极速｜极速影视333·jszy333.com",
+    "06 急速极速｜极速资源",
+    "06 急速极速｜jszy333资源",
+    "06 急速极速｜极速资源TV",
+    "06 急速极速｜极速资源666",
+    "06 急速极速｜急速资源1·com",
+    "06 急速极速｜jisuzy资源",
+    "06 急速极速｜急速资源 ·需代理"
+   ],
+   "samples": [
+    "https://jisuzyjiexi.com/play/?url="
+   ]
+  },
+  {
+   "domain": "i7q.cn",
+   "count": 8,
+   "from": [
+    "06 急速极速｜极速影视333·jszy333.com",
+    "06 急速极速｜极速资源",
+    "06 急速极速｜jszy333资源",
+    "06 急速极速｜极速资源TV",
+    "06 急速极速｜极速资源666",
+    "06 急速极速｜急速资源1·com",
+    "06 急速极速｜jisuzy资源",
+    "06 急速极速｜急速资源 ·需代理"
+   ],
+   "samples": [
+    "http://i7q.cn/5x92Tl"
+   ]
+  },
+  {
+   "domain": "dyttzyw.com",
+   "count": 8,
+   "from": [
+    "15 电影天堂｜电影天堂3·tv镜像",
+    "15 电影天堂｜【TVBoxORG】🍀┃天堂┃资源·1号VIP源"
+   ],
+   "samples": [
+    "http://qiupian.dyttzyw.com/index.php/gbook/index.html",
+    "http://qiupian.dyttzyw.com/pic.html",
+    "http://qiupian.dyttzyw.com/yuming.html"
+   ]
+  },
+  {
+   "domain": "ikunzy.com",
+   "count": 7,
+   "from": [
+    "01 其他资源站｜iKun资源"
+   ],
+   "samples": [
+    "https://www.ikunzy.com/ikun/gonggao.html",
+    "https://ikunzy.com",
+    "https://www.ikunzy.com/ikun/help.html"
+   ]
+  },
+  {
+   "domain": "tyyswimg3.com",
+   "count": 7,
+   "from": [
+    "10 天涯天翼｜【易鸣】天涯",
+    "10 天涯天翼｜天翼资源",
+    "10 天涯天翼｜天涯资源",
+    "10 天涯天翼｜天涯资源3·com ·需代理",
+    "10 天涯天翼｜天涯资源4·com",
+    "10 天涯天翼｜天涯资源5·com ·需代理",
+    "10 天涯天翼｜太乙资源1"
+   ],
+   "samples": [
+    "https://tyyswimg3.com"
+   ]
+  },
+  {
+   "domain": "ldddh.com",
+   "count": 6,
+   "from": [
+    "01 其他资源站｜【资源站2】番茄资源站",
+    "01 其他资源站｜CK资源1",
+    "24 成人专区｜【资源站2】桃花资源站",
+    "24 成人专区｜【LunaTV2】🔞 CK-资源",
+    "24 成人专区｜【LunaTV2】🔞桃花资源",
+    "46新源｜CK资源"
+   ],
+   "samples": [
+    "https://ldddh.com/"
+   ]
+  },
+  {
+   "domain": "ppxzs.com",
+   "count": 6,
+   "from": [
+    "01 其他资源站｜无尽资源·cc",
+    "01 其他资源站｜wsyzy资源",
+    "12 闪电系列｜闪电资源·shandianzy",
+    "24 成人专区｜【资源站2】桃花资源站",
+    "24 成人专区｜【LunaTV2】🔞桃花资源"
+   ],
+   "samples": [
+    "https://ppxzs.com"
+   ]
+  },
+  {
+   "domain": "niuniuzs.com",
+   "count": 6,
+   "from": [
+    "01 其他资源站｜无尽资源·cc",
+    "01 其他资源站｜wsyzy资源",
+    "13 鸭鸭系列｜鸭鸭资源1",
+    "13 鸭鸭系列｜鸭鸭资源8·com",
+    "12 闪电系列｜闪电资源·shandianzy"
+   ],
+   "samples": [
+    "https://niuniuzs.com"
+   ]
+  },
+  {
+   "domain": "hongniuzy.com",
+   "count": 6,
+   "from": [
+    "16 红牛系列｜红牛资源3·com",
+    "16 红牛系列｜红牛资源·hnm3u8",
+    "16 红牛系列｜🐂红牛┃采集"
+   ],
+   "samples": [
+    "https://www.hongniuzy.com/thff.html",
+    "https://www.hongniuzy.com/index.php/gbook/index.html?ac=detail"
+   ]
+  },
+  {
+   "domain": "subozy.com",
+   "count": 6,
+   "from": [
+    "18 速播资源｜速播资源",
+    "18 速播资源｜速播资源·suboziyuan.com",
+    "18 速播资源｜【资源站2】速播资源站"
+   ],
+   "samples": [
+    "http://www.subozy.com"
+   ]
+  },
+  {
+   "domain": "zycms.cc",
+   "count": 6,
+   "from": [
+    "20 豆瓣资源｜【TVBoxORG】🎏百度┃采集·ok线路1",
+    "20 豆瓣资源｜【资源站】百度云资源站",
+    "20 豆瓣资源｜豆瓣资源·m3u8备路",
+    "46新源｜百度",
+    "46新源｜百度资源",
+    "46新源｜百度资源1"
+   ],
+   "samples": [
+    "https://zycms.cc"
+   ]
+  },
+  {
+   "domain": "uu77.win",
+   "count": 6,
+   "from": [
+    "20 豆瓣资源｜【TVBoxORG】🎏百度┃采集·ok线路1",
+    "20 豆瓣资源｜【资源站】百度云资源站",
+    "20 豆瓣资源｜豆瓣资源·m3u8备路",
+    "46新源｜百度",
+    "46新源｜百度资源",
+    "46新源｜百度资源1"
+   ],
+   "samples": [
+    "https://www.uu77.win/?id=416985426"
+   ]
+  },
+  {
+   "domain": "0122026.com",
+   "count": 6,
+   "from": [
+    "20 豆瓣资源｜【TVBoxORG】🎏百度┃采集·ok线路1",
+    "20 豆瓣资源｜【资源站】百度云资源站",
+    "20 豆瓣资源｜豆瓣资源·m3u8备路",
+    "46新源｜百度",
+    "46新源｜百度资源",
+    "46新源｜百度资源1"
+   ],
+   "samples": [
+    "https://0122026.com/#bd"
+   ]
+  },
+  {
+   "domain": "apibdzy.com",
+   "count": 6,
+   "from": [
+    "20 豆瓣资源｜【TVBoxORG】🎏百度┃采集·ok线路1",
+    "20 豆瓣资源｜【资源站】百度云资源站",
+    "20 豆瓣资源｜豆瓣资源·m3u8备路",
+    "46新源｜百度",
+    "46新源｜百度资源",
+    "46新源｜百度资源1"
+   ],
+   "samples": [
+    "http://help.apibdzy.com"
+   ]
+  },
+  {
+   "domain": "hlzyapi.vip",
+   "count": 6,
+   "from": [
+    "24 成人专区｜HL资源 ·需代理"
+   ],
+   "samples": [
+    "https://www.hlzyapi.vip/template/zzz/CAIJC",
+    "https://www.hlzyapi.vip/api.php/provide/vod/at/xml",
+    "https://www.hlzyapi.vip/api.php/provide/vod/?ac=list"
+   ]
+  },
+  {
+   "domain": "jp98.vip",
+   "count": 5,
+   "from": [
+    "01 其他资源站｜CK资源1",
+    "24 成人专区｜【资源站2】桃花资源站",
+    "24 成人专区｜【LunaTV2】🔞 CK-资源",
+    "24 成人专区｜【LunaTV2】🔞桃花资源",
+    "46新源｜CK资源"
+   ],
+   "samples": [
+    "https://jp98.vip/",
+    "https://jp98.vip"
+   ]
+  },
+  {
+   "domain": "hhjiexi.com",
+   "count": 5,
+   "from": [
+    "01 其他资源站｜好华资源2",
+    "01 其他资源站｜好华资源",
+    "22 豪华资源｜【allvin】豪华资源",
+    "22 豪华资源｜豪华资源·m3u8备路",
+    "22 豪华资源｜【LunaTV2】🎬豪华资源"
+   ],
+   "samples": [
+    "https://hhjiexi.com/play/?url="
+   ]
+  },
+  {
+   "domain": "hhzyjiexi.com",
+   "count": 5,
+   "from": [
+    "01 其他资源站｜好华资源2",
+    "01 其他资源站｜好华资源",
+    "22 豪华资源｜【allvin】豪华资源",
+    "22 豪华资源｜豪华资源·m3u8备路",
+    "22 豪华资源｜【LunaTV2】🎬豪华资源"
+   ],
+   "samples": [
+    "https://hhzyjiexi.com/play/?url="
+   ]
+  },
+  {
+   "domain": "zuidafile.com",
+   "count": 5,
+   "from": [
+    "23 最大资源｜zuida资源",
+    "23 最大资源｜zuidapi"
+   ],
+   "samples": [
+    "https://zuidafile.com/help",
+    "https://zuidafile.com/huoche.zip",
+    "https://zuidafile.com/jianzhan"
+   ]
+  },
+  {
+   "domain": "test.cn",
+   "count": 4,
+   "from": [
+    "01 其他资源站｜IP站154",
+    "01 其他资源站｜无尽资源·cc",
+    "01 其他资源站｜wsyzy资源",
+    "12 闪电系列｜闪电资源·shandianzy"
+   ],
+   "samples": [
+    "http://www.test.cn"
+   ]
+  },
+  {
+   "domain": "taiee.xyz",
+   "count": 4,
+   "from": [
+    "01 其他资源站｜太乙资源 ·需代理"
+   ],
+   "samples": [
+    "https://ww22.taiee.xyz/",
+    "https://ww99.taiee.xyz/"
+   ]
+  },
+  {
+   "domain": "360jiexi.com",
+   "count": 4,
+   "from": [
+    "03 360系列｜【LunaTV2】🎬360 资源",
+    "03 360系列｜360zyzz资源新"
+   ],
+   "samples": [
+    "https://www.360jiexi.com/player/?url=",
+    "https://bofang.360jiexi.com/?url="
+   ]
+  },
+  {
+   "domain": "huyaziyuan.com",
+   "count": 4,
+   "from": [
+    "17 虎牙系列｜【资源站】虎牙资源站 ·需代理",
+    "17 虎牙系列｜虎牙·cc"
+   ],
+   "samples": [
+    "https://huyaziyuan.com",
+    "http://www.huyaziyuan.com"
+   ]
+  },
+  {
+   "domain": "guangsujx.com",
+   "count": 4,
+   "from": [
+    "19 光速系列｜【资源站2】光速资源站",
+    "19 光速系列｜光速资源",
+    "19 光速系列｜【Inliang】❤光速资源",
+    "46新源｜光速资源"
+   ],
+   "samples": [
+    "https://www.guangsujx.com/m3u8/?url="
+   ]
+  },
+  {
+   "domain": "guangsuziyuan.com",
+   "count": 4,
+   "from": [
+    "19 光速系列｜【资源站2】光速资源站",
+    "19 光速系列｜光速资源",
+    "19 光速系列｜【Inliang】❤光速资源",
+    "46新源｜光速资源"
+   ],
+   "samples": [
+    "https://guangsuziyuan.com"
+   ]
+  },
+  {
+   "domain": "iqiyizy.com",
+   "count": 4,
+   "from": [
+    "21 爱奇艺资源｜【LunaTV2】🎬-爱奇艺-"
+   ],
+   "samples": [
+    "https://iqiyizy.com/index.php/label/caiji",
+    "https://www.iqiyizy.com/index.php/label/caiji",
+    "https://www.iqiyizy.com"
+   ]
+  },
+  {
+   "domain": "lunli8.tv",
+   "count": 3,
+   "from": [
+    "01 其他资源站｜CK资源1",
+    "24 成人专区｜【LunaTV2】🔞 CK-资源",
+    "46新源｜CK资源"
+   ],
+   "samples": [
+    "https://lunli8.tv/"
+   ]
+  },
+  {
+   "domain": "mtzy.me",
+   "count": 3,
+   "from": [
+    "08 茅台系列｜茅台资源2·com"
+   ],
+   "samples": [
+    "http://mtzy.me",
+    "https://mtzy.me"
+   ]
+  },
+  {
+   "domain": "hongniuzy1.com",
+   "count": 3,
+   "from": [
+    "16 红牛系列｜红牛资源3·com",
+    "16 红牛系列｜红牛资源·hnm3u8",
+    "16 红牛系列｜🐂红牛┃采集"
+   ],
+   "samples": [
+    "http://cj.hongniuzy1.com"
+   ]
+  },
+  {
+   "domain": "40238.com",
+   "count": 3,
+   "from": [
+    "16 红牛系列｜红牛资源3·com",
+    "16 红牛系列｜红牛资源·hnm3u8",
+    "16 红牛系列｜🐂红牛┃采集"
+   ],
+   "samples": [
+    "http://40238.com/"
+   ]
+  },
+  {
+   "domain": "subojiexi.com",
+   "count": 3,
+   "from": [
+    "18 速播资源｜速播资源",
+    "18 速播资源｜速播资源·suboziyuan.com",
+    "18 速播资源｜【资源站2】速播资源站"
+   ],
+   "samples": [
+    "https://subojiexi.com/play/?url="
+   ]
+  },
+  {
+   "domain": "zuidazy.vip",
+   "count": 3,
+   "from": [
+    "23 最大资源｜zuida资源"
+   ],
+   "samples": [
+    "https://zuidazy.vip/help/",
+    "https://zuidazy.vip/huoche.zip",
+    "https://zuidazy.vip/jianzhan"
+   ]
+  },
+  {
+   "domain": "iqiyipic.com",
+   "count": 3,
+   "from": [
+    "21 爱奇艺资源｜【LunaTV2】🎬-爱奇艺-"
+   ],
+   "samples": [
+    "https://www.iqiyipic.com/common/fix/128-128-logo.png",
+    "https://www.iqiyipic.com/common/images/PCW-114x114.png"
+   ]
+  },
+  {
+   "domain": "jipinvip.com",
+   "count": 3,
+   "from": [
+    "24 成人专区｜极品VIP1"
+   ],
+   "samples": [
+    "https://www.jipinvip.com/",
+    "https://jipinvip.com",
+    "https://jipinvip.com/"
+   ]
+  },
+  {
+   "domain": "doyinapi.com",
+   "count": 3,
+   "from": [
+    "24 成人专区｜HL资源 ·需代理"
+   ],
+   "samples": [
+    "https://api.doyinapi.com/api.php/provide/vod/at/xml",
+    "https://api.doyinapi.com/api.php/provide/vod/?ac=list",
+    "https://api.doyinapi.com"
+   ]
+  },
+  {
+   "domain": "askzyys.com",
+   "count": 2,
+   "from": [
+    "01 其他资源站｜【资源站2】奥斯卡资源站",
+    "24 成人专区｜【LunaTV2】🔞-奥斯卡-"
+   ],
+   "samples": [
+    "https://askzyys.com"
+   ]
+  },
+  {
+   "domain": "maccmsv10moban.com",
+   "count": 2,
+   "from": [
+    "01 其他资源站｜【资源站2】奥斯卡资源站",
+    "24 成人专区｜【LunaTV2】🔞-奥斯卡-"
+   ],
+   "samples": [
+    "https://maccmsv10moban.com/"
+   ]
+  },
+  {
+   "domain": "wsyzy.top",
+   "count": 2,
+   "from": [
+    "01 其他资源站｜无尽资源·cc",
+    "01 其他资源站｜wsyzy资源"
+   ],
+   "samples": [
+    "https://wsyzy.top/m3u8/?url="
+   ]
+  },
+  {
+   "domain": "wsyzy.vip",
+   "count": 2,
+   "from": [
+    "01 其他资源站｜无尽资源·cc",
+    "01 其他资源站｜wsyzy资源"
+   ],
+   "samples": [
+    "https://wsyzy.vip/m3u8/?url="
+   ]
+  },
+  {
+   "domain": "jiuyo.com",
+   "count": 2,
+   "from": [
+    "01 其他资源站｜无尽资源·cc",
+    "01 其他资源站｜wsyzy资源"
+   ],
+   "samples": [
+    "https://jiuyo.com"
+   ]
+  },
+  {
+   "domain": "ikunzyapi.com",
+   "count": 2,
+   "from": [
+    "01 其他资源站｜iKun资源"
+   ],
+   "samples": [
+    "https://ikunzyapi.com/api.php/provide/vod",
+    "https://ikunzyapi.com/api.php/seaxml/vod/at/xml"
+   ]
+  },
+  {
+   "domain": "ikdmjx.com",
+   "count": 2,
+   "from": [
+    "01 其他资源站｜iKun资源"
+   ],
+   "samples": [
+    "https://www.ikdmjx.com/?url=",
+    "https://bofang.ikdmjx.com/?url="
+   ]
+  },
+  {
+   "domain": "ikuncjfl.com",
+   "count": 2,
+   "from": [
+    "01 其他资源站｜iKun资源"
+   ],
+   "samples": [
+    "https://www.ikuncjfl.com/"
+   ]
+  },
+  {
+   "domain": "lzizy7.com",
+   "count": 2,
+   "from": [
+    "01 其他资源站｜IP资源23.224.101.30"
+   ],
+   "samples": [
+    "http://www.lzizy7.com/index.php/gbook/index.html"
+   ]
+  },
+  {
+   "domain": "suoniapi.com",
+   "count": 2,
+   "from": [
+    "01 其他资源站｜索尼资源"
+   ],
+   "samples": [
+    "https://suoniapi.com/api.php/provide/vod/from/snm3u8/at/xml",
+    "https://suoniapi.com/api.php/provide/vod/?ac=list"
+   ]
+  },
+  {
+   "domain": "helpyutu.com",
+   "count": 2,
+   "from": [
+    "01 其他资源站｜玉兔资源 ·需代理"
+   ],
+   "samples": [
+    "https://helpyutu.com"
+   ]
+  },
+  {
+   "domain": "tai2.lol",
+   "count": 2,
+   "from": [
+    "01 其他资源站｜太乙资源 ·需代理"
+   ],
+   "samples": [
+    "https://v.tai2.lol/"
+   ]
+  },
+  {
+   "domain": "streamberry.sbs",
+   "count": 2,
+   "from": [
+    "01 其他资源站｜太乙资源 ·需代理"
+   ],
+   "samples": [
+    "https://ww6.streamberry.sbs/"
+   ]
+  },
+  {
+   "domain": "hsckzy.vip",
+   "count": 2,
+   "from": [
+    "01 其他资源站｜黄石快看888 ·需代理"
+   ],
+   "samples": [
+    "https://hsckzy.vip/thls.html",
+    "http://hsckzy.vip"
+   ]
+  },
+  {
+   "domain": "bfzy.tv",
+   "count": 2,
+   "from": [
+    "14 暴风系列｜暴风资源2"
+   ],
+   "samples": [
+    "https://bfzy.tv/",
+    "https://bfzy.tv/gbook/index.html"
+   ]
+  },
+  {
+   "domain": "shankubf.com",
+   "count": 2,
+   "from": [
+    "12 闪电系列｜闪电资源·shandianzy"
+   ],
+   "samples": [
+    "https://www.shankubf.com/m3u8/?url="
+   ]
+  },
+  {
+   "domain": "iycms.com",
+   "count": 2,
+   "from": [
+    "12 闪电系列｜闪电资源·shandianzy"
+   ],
+   "samples": [
+    "https://www.iycms.com?shandianzy",
+    "https://www.iycms.com?kuaichezy"
+   ]
+  },
+  {
+   "domain": "dyttjiexi.com",
+   "count": 2,
+   "from": [
+    "15 电影天堂｜电影天堂3·tv镜像",
+    "15 电影天堂｜【TVBoxORG】🍀┃天堂┃资源·1号VIP源"
+   ],
+   "samples": [
+    "https://vod.dyttjiexi.com/?url="
+   ]
+  },
+  {
+   "domain": "huyaziyuan.net",
+   "count": 2,
+   "from": [
+    "17 虎牙系列｜【资源站】虎牙资源站 ·需代理",
+    "17 虎牙系列｜虎牙·cc"
+   ],
+   "samples": [
+    "https://huyaziyuan.net"
+   ]
+  },
+  {
+   "domain": "huyazy.com",
+   "count": 2,
+   "from": [
+    "17 虎牙系列｜【资源站】虎牙资源站 ·需代理",
+    "17 虎牙系列｜虎牙·cc"
+   ],
+   "samples": [
+    "https://huyazy.com"
+   ]
+  },
+  {
+   "domain": "zuidplay.com",
+   "count": 2,
+   "from": [
+    "23 最大资源｜zuida资源"
+   ],
+   "samples": [
+    "https://jx.zuidplay.com/m3u8Player/?url="
+   ]
+  },
+  {
+   "domain": "iqiyizyjx.com",
+   "count": 2,
+   "from": [
+    "21 爱奇艺资源｜【LunaTV2】🎬-爱奇艺-"
+   ],
+   "samples": [
+    "https://www.iqiyizyjx.com/?url="
+   ]
+  },
+  {
+   "domain": "xingba111.com",
+   "count": 2,
+   "from": [
+    "24 成人专区｜【资源站2】杏吧资源站",
+    "24 成人专区｜杏吧资源"
+   ],
+   "samples": [
+    "https://xingba111.com/template/help/bfq/mac_sex8zy.zip"
+   ]
+  },
+  {
+   "domain": "thm3u8.org",
+   "count": 2,
+   "from": [
+    "24 成人专区｜【资源站2】桃花资源站",
+    "24 成人专区｜【LunaTV2】🔞桃花资源"
+   ],
+   "samples": [
+    "https://thm3u8.org"
+   ]
+  },
+  {
+   "domain": "thm3u8.co",
+   "count": 2,
+   "from": [
+    "24 成人专区｜【资源站2】桃花资源站",
+    "24 成人专区｜【LunaTV2】🔞桃花资源"
+   ],
+   "samples": [
+    "https://thm3u8.co"
+   ]
+  },
+  {
+   "domain": "jipinvipdemo.com",
+   "count": 2,
+   "from": [
+    "24 成人专区｜极品VIP1"
+   ],
+   "samples": [
+    "https://jipinvipdemo.com"
+   ]
+  }
+ ]
+}

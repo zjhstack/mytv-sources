@@ -1,0 +1,92 @@
+[
+ {
+  "domain": "360zy10.com",
+  "api": "http://360zy10.com/api.php/provide/vod/at/json/",
+  "fmt": "json",
+  "playable": true,
+  "sample": "2026 MBC歌谣大祭典",
+  "firstUrl": "https://vod1.maowushi.com/20270101/iP37eyD3/index.m3u8",
+  "bytes": 6123
+ },
+ {
+  "domain": "jyzy1.com",
+  "api": "http://jyzy1.com/api.php/provide/vod/",
+  "fmt": "json",
+  "playable": true,
+  "sample": "恶魔纹章",
+  "firstUrl": "https://hd.kuktxu.com/play/aADQJO3e",
+  "bytes": 6372
+ },
+ {
+  "domain": "jyzy3.com",
+  "api": "http://jyzy3.com/api.php/provide/vod/",
+  "fmt": "json",
+  "playable": true,
+  "sample": "恶魔纹章",
+  "firstUrl": "https://hd.kuktxu.com/play/aADQJO3e",
+  "bytes": 6372
+ },
+ {
+  "domain": "jyzy2.com",
+  "api": "http://jyzy2.com/api.php/provide/vod/",
+  "fmt": "json",
+  "playable": true,
+  "sample": "恶魔纹章",
+  "firstUrl": "https://hd.kuktxu.com/play/aADQJO3e",
+  "bytes": 6372
+ },
+ {
+  "domain": "dyttzyw.com",
+  "api": "http://dyttzyw.com/api.php/provide/vod/",
+  "fmt": "json",
+  "playable": true,
+  "sample": "人生崩坏指南",
+  "firstUrl": "https://play.dyttzyv.com/share/290b0d6d460ed53447a23cd1980276ee",
+  "bytes": 5527
+ },
+ {
+  "domain": "hlzyapi.vip",
+  "api": "http://hlzyapi.vip/api.php/provide/vod/",
+  "fmt": "json",
+  "playable": false,
+  "sample": "如何成为鸭王",
+  "firstUrl": "",
+  "bytes": 10236
+ },
+ {
+  "domain": "iqiyizy.com",
+  "api": "http://iqiyizy.com/api.php/provide/vod/",
+  "fmt": "json",
+  "playable": false,
+  "sample": "",
+  "firstUrl": "",
+  "bytes": 0
+ },
+ {
+  "domain": "lunli8.tv",
+  "api": "http://lunli8.tv/api.php/provide/vod/",
+  "fmt": "json",
+  "playable": true,
+  "sample": "G罩杯女神的极致泡泡浴",
+  "firstUrl": "https://ckzy3.com/20261009/c07910804a3d0d32/index.m3u8",
+  "bytes": 32310
+ },
+ {
+  "domain": "jipinvip.com",
+  "api": "http://jipinvip.com/api.php/provide/vod/",
+  "fmt": "json",
+  "playable": true,
+  "sample": "QONP-826 青岛出差陌陌约的少妇三晚五次 内射露脸黑丝-福利姬",
+  "firstUrl": "https://m2.jipinvipplay.com/20261231/cknCaHGI/index.m3u8",
+  "bytes": 8494
+ },
+ {
+  "domain": "huyaziyuan.net",
+  "api": "http://huyaziyuan.net/api.php/provide/vod/",
+  "fmt": "json",
+  "playable": true,
+  "sample": "恶魔纹章",
+  "firstUrl": "https://1080p.huyall.com/play/aADQJO3e",
+  "bytes": 5793
+ }
+]
