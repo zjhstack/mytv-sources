@@ -2437,7 +2437,7 @@
    "key": "s240"
   },
   {
-   "key": "r46_apiapibdzycom",
+   "key": "r46_01_apiapibdzycom",
    "name": "46新源｜百度",
    "type": 1,
    "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
@@ -2447,7 +2447,7 @@
    "playerType": ""
   },
   {
-   "key": "r46_apiwujinapime",
+   "key": "r46_02_apiwujinapime",
    "name": "46新源｜🦔无尽资源2",
    "type": 1,
    "api": "https://api.wujinapi.me/api.php/provide/vod/at/xml",
@@ -2457,7 +2457,7 @@
    "playerType": ""
   },
   {
-   "key": "r46_apiwujinapime",
+   "key": "r46_03_apiwujinapime",
    "name": "46新源｜🦔无尽资源3",
    "type": 1,
    "api": "https://api.wujinapi.me/api.php/provide/vod/from/wjm3u8/at/xml/",
@@ -2467,7 +2467,7 @@
    "playerType": ""
   },
   {
-   "key": "r46_apiapibdzycom",
+   "key": "r46_04_apiapibdzycom",
    "name": "46新源｜百度资源",
    "type": 1,
    "api": "https://api.apibdzy.com/api.php/provide/vod/from/dbm3u8/at/xml/",
@@ -2477,7 +2477,7 @@
    "playerType": ""
   },
   {
-   "key": "r46_apiapibdzycom",
+   "key": "r46_05_apiapibdzycom",
    "name": "46新源｜百度资源1",
    "type": 1,
    "api": "https://api.apibdzy.com/api.php/provide/vod/at/xml",
@@ -2487,7 +2487,7 @@
    "playerType": ""
   },
   {
-   "key": "r46_apiguangsuapicom",
+   "key": "r46_06_apiguangsuapicom",
    "name": "46新源｜光速资源",
    "type": 1,
    "api": "https://api.guangsuapi.com/api.php/provide/vod/at/xml",
@@ -2497,7 +2497,7 @@
    "playerType": ""
   },
   {
-   "key": "r46_jyzyapicom",
+   "key": "r46_07_jyzyapicom",
    "name": "46新源｜金鹰资源",
    "type": 1,
    "api": "https://jyzyapi.com/provide/vod/at/xml/",
@@ -2507,7 +2507,7 @@
    "playerType": ""
   },
   {
-   "key": "r46_sdzyapicom",
+   "key": "r46_08_sdzyapicom",
    "name": "46新源｜闪电资源",
    "type": 1,
    "api": "http://sdzyapi.com/api.php/provide/vod/at/xml",
@@ -2517,7 +2517,7 @@
    "playerType": ""
   },
   {
-   "key": "r46_ckzyme",
+   "key": "r46_09_ckzyme",
    "name": "46新源｜CK资源",
    "type": 1,
    "api": "https://ckzy.me/api.php/provide/vod/at/xml",
