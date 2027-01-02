@@ -1,0 +1,35 @@
+name: build-meow-config
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/build-meow-config.yml'
+      - '.github/scripts/build_meow_config.py'
+      - 'merged-sources-classified-*.json'
+      - 'stream-check-r71.json'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Generate meow-config.json
+        run: python3 .github/scripts/build_meow_config.py
+
+      - name: Commit if changed
+        run: |
+          if [ -z "$(git status --porcelain meow-config.json)" ]; then
+            echo "meow-config.json unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add meow-config.json
+          git commit -m "auto: rebuild meow-config.json"
+          git push
